@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "NOV 28",
+ "source": "Al Jazeera, Reuters",
+ "date": "NOV 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Africa tests a new Ebola vaccine on children",
+   "highlight": [
+    "Ebola vaccine"
+   ],
+   "subline": "**A first for the continent,** and kids are included."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE FIRST",
+   "body": "Uganda has begun [[Africa's first trial]] of an **mRNA vaccine** against the Bundibugyo strain of Ebola, the state-run UVRI said."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY CHILDREN",
+   "body": "It will test the shots in children aged [[1 year and above]], a first for this vaccine. The plan is to enrol **224 volunteers**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY NOW",
+   "body": "The strain is behind a [[deadly outbreak]] in neighbouring DR Congo. Gavi has also committed to buy **1.5 million doses** of a second candidate."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEXT",
+   "body": "Gavi hopes trials wrap up in [[early 2027]]. It is a trial, not an approved vaccine yet."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Should vaccine trials start in the regions hit hardest? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda"
+}

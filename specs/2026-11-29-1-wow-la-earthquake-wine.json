@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "TODAY",
+ "source": "Guardian, BBC, Al Jazeera",
+ "date": "NOV 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "A 5.0 quake hit LA. Then 40+ more",
+   "highlight": [
+    "5.0"
+   ],
+   "subline": "**Pilots were told to abort landings.** Here's what happened Saturday."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "A **magnitude 5.0** earthquake struck near [[Manhattan Beach]], California, on Saturday morning, the USGS said."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THEN CAME MORE",
+   "body": "It triggered [[more than 40 aftershocks]]. The LA fire department went into earthquake mode and sent crews from **106 stations** to inspect buildings."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "AT THE AIRPORT",
+   "body": "Air traffic controllers ordered a **Delta plane** to [[abort its landing]] at LAX while the ground shook, Al Jazeera reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE DAMAGE",
+   "body": "No injuries or structural damage were reported at first. One shop lost [[thousands of dollars of wine]] when bottles shattered on the floor, the BBC reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Have you ever felt an earthquake? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine"
+}

@@ -1,0 +1,53 @@
+{
+ "category": "EXPLAINED",
+ "tag": "TODAY",
+ "source": "Guardian, Al Jazeera, BBC",
+ "date": "NOV 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-11-29/src/taipei.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "Taiwan just voted. Beijing noticed",
+   "highlight": [
+    "Beijing"
+   ],
+   "subline": "**What the local elections mean** for Taiwan and China.",
+   "credit": "Andrew Van Ova / CC BY 2.0 (Taipei, file photo)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "On Saturday Taiwan voted for [[22 mayors and county chiefs]]. The ruling DPP won **10** of them, up from **5** four years ago, the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "It is the DPP's [[best result in a decade]]. Local races are a mood test ahead of the **2028** presidential vote."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "BEIJING'S REACTION",
+   "body": "China responded by again insisting on [[\"reunification\"]]. Taipei urged Beijing to take a **pragmatic** approach and talk, Al Jazeera reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NOT A CLEAN SWEEP",
+   "body": "The opposition **held the Taipei mayoralty**, fending off a Beijing critic, the BBC reports. So the DPP gains were [[big but not total]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Do local elections tell us much about national politics? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election"
+}

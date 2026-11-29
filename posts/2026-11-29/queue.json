@@ -1,0 +1,180 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-11-29T07:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/1.jpg",
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/2.jpg",
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/3.jpg",
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/4.jpg",
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/5.jpg",
+    "posts/2026-11-29/CAROUSELS/1-wow-la-earthquake-wine/6.jpg"
+   ],
+   "caption": "A 5.0 earthquake just hit Los Angeles 🌍\n\nIt struck near Manhattan Beach on Saturday morning.\nMore than 40 aftershocks followed.\nA Delta plane was told to abort its landing at LAX.\nNo injuries or structural damage were reported at first.\n\nHave you ever felt an earthquake? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (28 Nov 2026), BBC (29 Nov 2026), Al Jazeera (29 Nov 2026)\n\n#zoomedout #news #worldnews #earthquake #losangeles #california #lax #usgs #manhattanbeach #breaking #usa",
+   "story_date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+     "published": "2026-11-28"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11X0dkTTREaEgxWms3ZTRqSTMtODIwTk1RRktVZU0zdWlkUGxJX1NRN3RZQmJFR1d1V19RQ0dLN3NFWUp6R2JVY2ZCMks0a3E2eXN1RVJBTXVrenM",
+     "published": "2026-11-29"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-11-29T10:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/1.jpg",
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/2.jpg",
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/3.jpg",
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/4.jpg",
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/5.jpg",
+    "posts/2026-11-29/CAROUSELS/2-explained-taiwan-election/6.jpg"
+   ],
+   "caption": "Taiwan just voted, and Beijing noticed 🇹🇼\n\nThe ruling DPP won 10 of 22 mayor and county races.\nFour years ago it won just 5.\nIt is the party's best local result in a decade.\nChina answered by insisting on \"reunification\" again.\n\nDo local elections tell us much about national politics? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (28 Nov 2026), Al Jazeera (29 Nov 2026), BBC (29 Nov 2026)\nPhotos: Andrew Van Ova / CC BY 2.0 (Taipei skyline, file photo)\n\n#zoomedout #news #worldnews #taiwan #china #taipei #elections #dpp #asia #geopolitics #explained",
+   "story_date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWVBDekVCcklUYnRWM2Z0a2ZBV0EwUGNpOFRqUHFjUjA0ZzRfVU9LLWZYak54Um5NQ283NXFVa2Q1QlEycWZ3QzJOSHdPMDFMaFBPSEZHd0Fsd2M",
+     "published": "2026-11-29"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-11-29T13:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/1.jpg",
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/2.jpg",
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/3.jpg",
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/4.jpg",
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/5.jpg",
+    "posts/2026-11-29/CAROUSELS/3-goodnews-ebola-vaccine-uganda/6.jpg"
+   ],
+   "caption": "Africa just began testing a new Ebola vaccine on children 💉\n\nUganda started the continent's first mRNA Ebola vaccine trial.\nIt targets the Bundibugyo strain behind the outbreak in DR Congo.\nIt will test children aged 1 and up, with 224 volunteers.\nIt is still a trial, not an approved vaccine.\n\nShould vaccine trials start where outbreaks hit hardest? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (28 Nov 2026), Reuters (28 Nov 2026)\n\n#zoomedout #news #worldnews #ebola #uganda #vaccine #mrna #health #africa #goodnews #science",
+   "story_date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+     "published": "2026-11-28"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wwRDlWSGVDUVNERWhibXE0dTg0M2tCelI1UUNsSk9KRklWbTMzNDF6cUM2OVFtbVZJbGFfOEVoaVIwYUFnenpOdHc1T1Zhdkk0UHh5NGxSbnZVZW5RMVBkWTU0TXRiVDRnUnJGOFFRdlRxem1sQ0liMEpjbnREdkFkS1VjNFRQU1FBTEdDSHlMMTlFS1NrY0pDTGVHMlhhSWfSAacBQVVfeXFMUC1Mc0k3Rks5ck02WU9heFZDSmVzZ1c5X2tOOTJQUjZ1eTViVVdzbDA2VDgxM253akV5dmVaRUMySG14djhDOXFPRGhNSl9COXAzNUE5U3hFMFhGVThweU9wbUpraWc4RjBpcXhHNWpfQzBzRU9SSXgteUpOZlp2VWJwdWlXT0dpaW55WVZNSVFJbTMyWE5rOHBqb3RvOGNyREFSSnN2WG8",
+     "published": "2026-11-28"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-11-29T16:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSELS/4-numbers-offline-world/1.jpg",
+    "posts/2026-11-29/CAROUSELS/4-numbers-offline-world/2.jpg",
+    "posts/2026-11-29/CAROUSELS/4-numbers-offline-world/3.jpg",
+    "posts/2026-11-29/CAROUSELS/4-numbers-offline-world/4.jpg",
+    "posts/2026-11-29/CAROUSELS/4-numbers-offline-world/5.jpg"
+   ],
+   "caption": "2.6 billion people still have no internet 🌐\n\nThat is about one in three humans (2024 data).\n5.5 billion people, 68% of the world, were online.\nIn high-income countries about 93% are online.\nIn low-income countries it is just 27%.\n\nWhat would you lose first without internet? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ITU, Facts and Figures 2024\n\n#zoomedout #news #worldnews #internet #technology #digitaldivide #itu #un #data #inequality #worldinnumbers",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ITU",
+     "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx",
+     "published": "2024"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-11-29T19:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/1.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/2.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/3.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/4.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/5.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/6.jpg",
+    "posts/2026-11-29/CAROUSELS/5-recap-day-in-5/7.jpg"
+   ],
+   "caption": "5 things you missed this weekend 🌍\n\n1. Victoria, Australia: the Liberal-National coalition won in a landslide.\n2. Duterte's ICC trial begins Monday.\n3. Belgium ordered Google to halt a data centre build.\n4. The UK's DWP confirmed a cyber-attack.\n5. El Niño floods hit Peru and Ecuador.\n\nWhich of these surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, Al Jazeera, BBC, CBS (28-29 Nov 2026)\n\n#zoomedout #news #worldnews #australia #duterte #icc #google #cyberattack #elnino #peru #ecuador",
+   "story_date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack",
+     "published": "2026-11-28"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-servic",
+     "published": "2026-11-28"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+     "published": "2026-11-28"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

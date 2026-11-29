@@ -1,0 +1,58 @@
+{
+ "category": "RECAP",
+ "tag": "NOV 28-29",
+ "source": "Guardian, Al Jazeera, BBC, CBS",
+ "date": "NOV 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed this weekend",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Australia, a trial, Belgium, a hack and floods.** The quick version."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | AUSTRALIA · NOV 29",
+   "body": "The Liberal-National coalition **won Victoria's state election** in a [[landslide]], taking at least 49 of 88 seats, Al Jazeera and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2 | PHILIPPINES · NOV 29",
+   "body": "Ex-president Rodrigo Duterte goes on [[trial at the ICC]] on Monday over his drug war, the first Asian leader to do so, the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | TECH · NOV 28",
+   "body": "Belgian authorities ordered **Google** to [[halt construction]] of a data centre that lacks a valid permit, the Guardian and BBC report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | UK · NOV 28",
+   "body": "The UK's Department for Work and Pensions confirmed a [[cyber-attack]] after benefits and pension services went offline, the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | S. AMERICA · NOV 28",
+   "body": "El Niño rains flooded **Peru and Ecuador**, forcing rescues; floods have killed at least [[34 people]] in Ecuador since August, Al Jazeera and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-29/CAROUSELS/5-recap-day-in-5"
+}
