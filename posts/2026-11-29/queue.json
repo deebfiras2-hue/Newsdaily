@@ -72,7 +72,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Graph API code 4 (application request limit reached, subcode 2207051) on media_publish; container 18133561612750849 created, not published",
+   "failed_at": "2026-11-29T18:03:54Z"
   },
   {
    "id": "c3",
