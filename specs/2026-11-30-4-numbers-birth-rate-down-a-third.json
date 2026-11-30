@@ -1,0 +1,52 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2024 DATA",
+ "source": "UN World Population Prospects 2024",
+ "date": "NOV 30, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The world's birth rate has fallen by a third",
+   "highlight": [
+    "a third"
+   ],
+   "subline": "**Children per woman: 3.31 in 1990, 2.25 in 2024.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE NUMBER",
+   "body": "In 1990 the average woman had [[3.31]] children. In 2024 it was [[2.25]], the UN estimates."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE LINE",
+   "body": "About **2.1** children per woman keeps a population steady. The world is only [[just above]] that line, and many countries are already below it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE EXTREME",
+   "body": "**South Korea** is below [[1 child per woman]], among the lowest in the world, depending on the source and year."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE FUTURE",
+   "body": "The UN projects world population will peak at about [[10.3 billion]] in the **mid-2080s**, then slowly shrink."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Do you think falling birth rates are a problem or a relief? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third"
+}

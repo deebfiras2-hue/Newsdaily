@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DID YOU KNOW",
+ "source": "NASA DART results; ESA Hera",
+ "date": "NOV 30, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Humans have already moved an asteroid",
+   "highlight": [
+    "moved an asteroid"
+   ],
+   "subline": "**A real planetary defence test** that worked."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TEST",
+   "body": "In 2022, NASA's DART spacecraft [[hit the asteroid Dimorphos]] on purpose, about **11 million km** from Earth. The rock is roughly 160 m wide and posed no threat."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE RESULT",
+   "body": "Dimorphos's orbit around its partner asteroid got [[about 32 minutes shorter]], from **11 h 55 min** to **11 h 23 min**, NASA measured."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "It was the first time humanity [[changed the motion]] of a celestial body. If a dangerous asteroid is found early, **this method could work**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THIS MONTH",
+   "body": "ESA's **Hera probe**, sent to study the aftermath, has [[sent back its first images]] of the asteroids in Nov 2026."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Should the world test more asteroid defences? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid"
+}

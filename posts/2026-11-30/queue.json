@@ -1,0 +1,171 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-11-30T07:00:00Z",
+   "files": [
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/1.jpg",
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/2.jpg",
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/3.jpg",
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/4.jpg",
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/5.jpg",
+    "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong/6.jpg"
+   ],
+   "caption": "First foreign astronaut ever on China's space station 🚀\n\nPakistan's Muhammad Zeeshan Ali has returned to Earth.\nHe is the first foreign astronaut to visit China's Tiangong station.\nHe is also Pakistan's first astronaut.\nHe spent about 5 days on board.\n\nShould more countries get a seat on space stations? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: DW (30 Nov 2026), Dawn (29 Nov 2026), Space.com (29 Nov 2026)\n\n#zoomedout #news #worldnews #space #pakistan #china #tiangong #astronaut #spaceexploration #shenzhou23 #breaking",
+   "story_date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840",
+     "published": "2026-11-30"
+    },
+    {
+     "outlet": "Dawn",
+     "url": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+     "published": "2026-11-29"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "monday-map",
+   "time_utc": "2026-11-30T10:00:00Z",
+   "files": [
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/1.jpg",
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/2.jpg",
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/3.jpg",
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/4.jpg",
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/5.jpg",
+    "posts/2026-11-30/CAROUSELS/2-monday-map-biggest-countries/6.jpg"
+   ],
+   "caption": "Russia is bigger than Antarctica 🗺️\n\nThe 10 biggest countries on Earth, by total area:\n1. Russia 17.1M km²\n2. Canada 10.0M\n3. United States 9.8M\n4. China 9.6M · 5. Brazil 8.5M · 6. Australia 7.7M\nThen a huge drop: India is 7th at 3.3M km².\n\nWhich country on this list surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: CIA World Factbook (total area)\n\n#zoomedout #worldnews #mondaymap #geography #maps #russia #canada #countries #facts #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "CIA World Factbook",
+     "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison/",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-11-30T13:00:00Z",
+   "files": [
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/1.jpg",
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/2.jpg",
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/3.jpg",
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/4.jpg",
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/5.jpg",
+    "posts/2026-11-30/CAROUSELS/3-goodnews-we-moved-an-asteroid/6.jpg"
+   ],
+   "caption": "Humans have already moved an asteroid ☄️\n\nIn 2022 NASA's DART spacecraft hit asteroid Dimorphos on purpose.\nIts orbit got about 32 minutes shorter.\nIt was the first time humanity changed a celestial body's motion.\nESA's Hera probe is now sending back images of the aftermath.\n\nShould the world test more asteroid defences? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA (DART results), ESA / DLR (Hera, Nov 2026)\n\n#zoomedout #goodnews #nasa #dart #asteroid #space #esa #hera #planetarydefense #science #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/planetarydefense/dart/",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "ESA",
+     "url": "https://www.esa.int/Space_Safety/Hera",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-11-30T16:00:00Z",
+   "files": [
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/1.jpg",
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/2.jpg",
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/3.jpg",
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/4.jpg",
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/5.jpg",
+    "posts/2026-11-30/CAROUSELS/4-numbers-birth-rate-down-a-third/6.jpg"
+   ],
+   "caption": "The world's birth rate has fallen by a third 👶\n\n1990: 3.31 children per woman.\n2024: 2.25 (UN estimate).\nAbout 2.1 keeps a population steady.\nThe UN projects a peak of about 10.3 billion people in the mid-2080s.\n\nIs falling birth rate a problem or a relief? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN DESA, World Population Prospects 2024\n\n#zoomedout #worldnews #population #birthrate #fertility #un #demographics #data #inthenumbers #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UN DESA",
+     "url": "https://population.un.org/wpp/",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-11-30T19:00:00Z",
+   "files": [
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/1.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/2.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/3.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/4.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/5.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/6.jpg",
+    "posts/2026-11-30/CAROUSELS/5-recap-day-in-5/7.jpg"
+   ],
+   "caption": "5 things you missed today 🌍\n\n1. Spain: the right wins a majority, ending Sánchez's rule (Nov 29).\n2. Pakistan's first astronaut returns from China's station (Nov 29).\n3. A 7.4-7.5 quake hits near Alaska's Aleutians (Nov 29-30).\n4. Jess Wilson becomes Victoria's 51st premier (Nov 30).\n5. Beach Boys co-founder Mike Love dies at 85 (Nov 28).\n\nWhich of these surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: DW, The Guardian, Reuters, ABC News, Newsweek, SBS, NPR (28-30 Nov 2026)\n\n#zoomedout #news #worldnews #spain #astronaut #earthquake #alaska #victoria #beachboys #recap #dailynews",
+   "story_date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/search?q=reuters+pakistani+astronaut+returns+tiangong",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://news.google.com/search?q=abc+news+magnitude+7.4+earthquake+aleutian",
+     "published": "2026-11-30"
+    },
+    {
+     "outlet": "SBS",
+     "url": "https://news.google.com/search?q=sbs+jess+wilson+sworn+in+premier",
+     "published": "2026-11-30"
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://news.google.com/search?q=npr+mike+love+beach+boys+dies",
+     "published": "2026-11-29"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

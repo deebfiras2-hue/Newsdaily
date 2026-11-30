@@ -1,0 +1,58 @@
+{
+ "category": "RECAP",
+ "tag": "NOV 28-30",
+ "source": "Guardian, DW, ABC, Reuters, SBS, NPR",
+ "date": "NOV 30, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed today",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Spain, space, a quake, a premier and a legend.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | SPAIN · NOV 29",
+   "body": "Conservative **PP** and far-right **Vox** won a combined [[majority]], ending Pedro Sánchez's eight-year rule, DW and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2 | SPACE · NOV 29",
+   "body": "**Pakistan's first astronaut** returned from China's Tiangong station after about [[5 days]], DW and Reuters report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | ALASKA · NOV 29-30",
+   "body": "A [[magnitude 7.4-7.5]] quake hit near the remote Aleutian Islands. A tsunami warning was issued, then **downgraded**, ABC, Reuters and Newsweek report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | AUSTRALIA · NOV 30",
+   "body": "**Jess Wilson** was sworn in as Victoria's [[51st premier]] after her coalition's landslide win, the Guardian and SBS report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | MUSIC · NOV 28",
+   "body": "Beach Boys co-founder **Mike Love** [[died aged 85]], the Guardian and NPR report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-30/CAROUSELS/5-recap-day-in-5"
+}

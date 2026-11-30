@@ -435,7 +435,32 @@ def build_cover(sl, spec):
     return img
 
 
+def build_rows(sl, spec, idx, total):
+    """ranked bar rows: sl['rows']=[[label,value_text,fraction,highlight_bool],...]"""
+    img = bg_grid_glow((W - 100, 200), 560, 0.30)
+    d = ImageDraw.Draw(img)
+    rows = sl["rows"]
+    rh = 150 if len(rows) <= 4 else 120
+    ky = 250
+    spaced(d, (M, ky), sl["kicker"].upper(), anton(46), RED, 5)
+    d.rectangle([M, ky + 16, M + 70, ky + 22], fill=RED)
+    y = ky + 90
+    bw = W - 2 * M
+    for lab, val, frac, hi in rows:
+        d.text((M, y + 44), lab, font=inter(44, 700), fill=WHITE, anchor="ls")
+        d.text((W - M, y + 44), val, font=inter(44, 700), fill=RED if hi else GRAY, anchor="rs")
+        d.rounded_rectangle([M, y + 64, M + bw, y + 84], 10, fill=(34, 34, 42))
+        d.rounded_rectangle([M, y + 64, M + max(20, int(bw * frac)), y + 84], 10, fill=RED if hi else (201, 201, 209))
+        y += rh
+    if idx == total:
+        d.text((M, H - M - 72), "Follow " + brand.HANDLE + " for the big picture", font=inter(24, 600), fill=GRAY, anchor="ls")
+    footer(img, spec["date"], f"{idx}/{total}")
+    return img
+
+
 def build_inner(sl, spec, idx, total):
+    if sl.get("rows"):
+        return build_rows(sl, spec, idx, total)
     photo = load_photo(sl.get("photo"))
     if photo:
         ph = 660

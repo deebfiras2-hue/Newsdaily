@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "TODAY",
+ "source": "DW, Dawn, Space.com",
+ "date": "NOV 30, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "First foreign astronaut ever on China's space station",
+   "highlight": [
+    "First foreign astronaut"
+   ],
+   "subline": "**Pakistan's Zeeshan Ali** is back on Earth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE FIRST",
+   "body": "Muhammad Zeeshan Ali became the [[first foreign astronaut]] to visit China's Tiangong space station, DW reports. He is also **Pakistan's first** astronaut."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TRIP",
+   "body": "He spent only about [[5 days]] aboard before returning to Earth on the **Shenzhou-23** capsule, Reuters and the Times of India report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE SCIENCE",
+   "body": "China's Xinhua says the capsule brought home **China-Pakistan** [[cyanobacteria samples]], from the first joint spaceflight with a foreign astronaut."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "Space stations have long been a club of a few nations. China just [[opened its door]] to a guest from another country."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Should more countries get a seat on space stations? Tell us below."
+  }
+ ],
+ "out": "posts/2026-11-30/CAROUSELS/1-wow-pakistan-astronaut-tiangong"
+}
