@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "c1",
+      "type": "carousel",
+      "slot": "wow",
+      "time_utc": "2026-12-01T07:00:00Z",
+      "files": [
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/1.jpg",
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/2.jpg",
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/3.jpg",
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/4.jpg",
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/5.jpg",
+        "posts/2026-12-01/CAROUSELS/1-wow-slopaganda/6.jpg"
+      ],
+      "caption": "Oxford just picked a brand-new word of the year 📖\n\nOxford's 2026 Word of the Year is \"slopaganda\".\nIt means low-quality AI-made propaganda spread online.\nUsage is up about 1,300% in a year.\nIt beat doomerism, microdrama and post-literate.\n\nHave you spotted slopaganda in your feed? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Oxford University Press (1 Dec 2026), The New York Times (1 Dec 2026), Bloomberg (1 Dec 2026)\n\n#zoomedout #news #worldnews #slopaganda #wordoftheyear #oxford #ai #misinformation #socialmedia #language #aislop #propaganda",
+      "story_date": "2026-12-01",
+      "sources": [
+        {
+          "outlet": "Oxford University Press",
+          "url": "https://global.oup.com/academic/",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/",
+          "published": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c2",
+      "type": "carousel",
+      "slot": "explained",
+      "time_utc": "2026-12-01T10:00:00Z",
+      "files": [
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/1.jpg",
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/2.jpg",
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/3.jpg",
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/4.jpg",
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/5.jpg",
+        "posts/2026-12-01/CAROUSELS/2-explained-estonia-border/6.jpg"
+      ],
+      "caption": "Why Estonia just shut its border with Russia 🇪🇪\n\nAll five road crossings are closed for at least six months.\nEstonia cites an alleged sabotage plot, including a foiled arson attempt on a drone factory.\nRussia denies involvement and calls it a \"new Iron Curtain\".\nEstonia will reopen only if the war in Ukraine ends.\n\nIs this the right response? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Euronews (30 Nov 2026), France 24 (30 Nov 2026), Reuters (1 Dec 2026), Al Jazeera (30 Nov 2026)\n\n#zoomedout #news #worldnews #estonia #russia #europe #nato #baltics #border #explained #ukraine #geopolitics",
+      "story_date": "2026-11-30",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/",
+          "published": "2026-11-30"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c3",
+      "type": "carousel",
+      "slot": "good-news",
+      "time_utc": "2026-12-01T13:00:00Z",
+      "files": [
+        "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award/1.jpg",
+        "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award/2.jpg",
+        "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award/3.jpg",
+        "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award/4.jpg",
+        "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award/5.jpg"
+      ],
+      "caption": "A hero gets Australia's highest bravery honour 🇦🇺\n\nAhmed al-Ahmed received the Cross of Valour.\nIt is Australia's highest civilian bravery award.\nHe was honoured for his actions during the Bondi Beach attack.\nFour heroes of that day were recognised.\n\nWho is a hero in your community? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (29 Nov 2026), DW (29 Nov 2026), The Guardian (29 Nov 2026)\n\n#zoomedout #news #worldnews #goodnews #australia #bondi #hero #bravery #crossofvalour #sydney #inspiring #courage",
+      "story_date": "2026-11-29",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/",
+          "published": "2026-11-29"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c4",
+      "type": "carousel",
+      "slot": "numbers",
+      "time_utc": "2026-12-01T16:00:00Z",
+      "files": [
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/1.jpg",
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/2.jpg",
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/3.jpg",
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/4.jpg",
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/5.jpg",
+        "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69/6.jpg"
+      ],
+      "caption": "AIDS deaths have fallen by about 69% 🎗️\n\n2004 peak: about 2.1 million deaths.\n2023: about 630,000 deaths.\nAbout 39.9 million people live with HIV.\nAbout 30.7 million are on treatment.\n\nToday is World AIDS Day. What would it take to reach zero? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UNAIDS Global AIDS Update 2024 (2023 data)\n\n#zoomedout #news #worldnews #worldaidsday #hiv #aids #unaids #health #globalhealth #numbers #data #progress",
+      "story_date": "evergreen",
+      "sources": [
+        {
+          "outlet": "UNAIDS",
+          "url": "https://www.unaids.org/en/resources/fact-sheet",
+          "published": "2024-07-22"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c5",
+      "type": "carousel",
+      "slot": "recap",
+      "time_utc": "2026-12-01T19:00:00Z",
+      "files": [
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/1.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/2.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/3.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/4.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/5.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/6.jpg",
+        "posts/2026-12-01/CAROUSELS/5-recap-day-in-5/7.jpg"
+      ],
+      "caption": "5 things you missed 🌍\n\n1. France: appeals court upholds Sarkozy's 5-year sentence (Nov 30).\n2. Spain: Sánchez quits as Socialist leader (Nov 30).\n3. Sweden: Kristersson re-elected PM (Nov 30).\n4. US: judge halts Fort Hood shooter's execution (Dec 1).\n5. Estonia shuts its Russia border for 6+ months (Dec 1).\n\nWhich one will matter most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, Reuters, AP, Euronews, The Guardian, CBS News, France 24 (30 Nov - 1 Dec 2026)\n\n#zoomedout #news #worldnews #news #recap #dailynews #france #sarkozy #spain #sweden #estonia #worldnews #politics",
+      "story_date": "2026-12-01",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/",
+          "published": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    }
+  ]
+}

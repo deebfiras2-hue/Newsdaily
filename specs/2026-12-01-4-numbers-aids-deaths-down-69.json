@@ -1,0 +1,52 @@
+{
+ "category": "IN NUMBERS",
+ "tag": "WORLD AIDS DAY",
+ "source": "UNAIDS Global AIDS Update 2024 (2023 data)",
+ "date": "DEC 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "AIDS deaths are down 69% from their peak",
+   "highlight": [
+    "69%"
+   ],
+   "subline": "**World AIDS Day, Dec 1. Data: UNAIDS, 2023.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2023",
+   "body": "About [[630,000 people]] died of AIDS-related causes worldwide in 2023, UNAIDS reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE PEAK",
+   "body": "In 2004 the toll was about [[2.1 million]]. That is a fall of roughly **69%** in under 20 years."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "LIVING WITH HIV",
+   "body": "About [[39.9 million]] people were living with HIV in 2023, UNAIDS estimates."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "TREATMENT",
+   "body": "Around [[30.7 million]] of them were on antiretroviral treatment, about **three in four**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "What would it take to bring that number to zero? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-01/CAROUSELS/4-numbers-aids-deaths-down-69"
+}

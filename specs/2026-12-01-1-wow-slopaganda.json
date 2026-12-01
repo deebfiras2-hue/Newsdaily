@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "TODAY",
+ "source": "OUP, NYT, Bloomberg",
+ "date": "DEC 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Oxford's word of the year is SLOPAGANDA",
+   "highlight": [
+    "SLOPAGANDA"
+   ],
+   "subline": "**Yes, that is a real word now.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE MEANING",
+   "body": "Oxford defines **slopaganda** as [[low-quality propaganda]] made with generative AI and widely spread online, especially on social media."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE WORD",
+   "body": "It blends **slop**, Merriam-Webster's 2025 word of the year, with **propaganda**. Oxford's 2025 pick was [[rage bait]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE NUMBER",
+   "body": "Oxford says usage of the word rose by about [[1,300%]] in a single year."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE SHORTLIST",
+   "body": "It beat **doomerism**, **microdrama** and **post-literate** to take the 2026 title."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Have you already spotted slopaganda in your feed? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-01/CAROUSELS/1-wow-slopaganda"
+}

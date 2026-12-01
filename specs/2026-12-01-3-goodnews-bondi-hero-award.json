@@ -1,0 +1,46 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "NOV 29",
+ "source": "Al Jazeera, The Guardian, DW",
+ "date": "DEC 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Australia gives its top bravery award to a Bondi hero",
+   "highlight": [
+    "top bravery award"
+   ],
+   "subline": "**Ahmed al-Ahmed receives the Cross of Valour.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE HONOUR",
+   "body": "Ahmed al-Ahmed received the [[Cross of Valour]], Australia's **highest civilian bravery award**, Al Jazeera and DW report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CEREMONY",
+   "body": "Governor-General **Sam Mostyn** presented the award for his actions during the [[Bondi Beach attack]], the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NOT ALONE",
+   "body": "Four people were honoured as **heroes of the Bondi Beach attack**, the Jewish Chronicle and Israel Hayom report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Who is a hero in your community? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-01/CAROUSELS/3-goodnews-bondi-hero-award"
+}

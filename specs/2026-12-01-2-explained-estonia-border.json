@@ -1,0 +1,52 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 1",
+ "source": "Euronews, France 24, Reuters, Al Jazeera",
+ "date": "DEC 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why Estonia just shut its border with Russia",
+   "highlight": [
+    "shut its border"
+   ],
+   "subline": "**What it means, in 5 swipes.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "Estonia closed [[all five road crossings]] with Russia for **at least six months**, Euronews and France 24 report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY",
+   "body": "Officials cite an **alleged sabotage plot**, including a foiled [[arson attempt]] on a drone factory near Tallinn. Russia denies involvement."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE REACTION",
+   "body": "Moscow called the move a [[\"new Iron Curtain\"]]. Reuters reports families are being **divided** by the closure."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEXT",
+   "body": "Estonia says it will reopen only if Russia ends the Ukraine war and its [[aggressive acts]] against European countries."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Is closing a border the right answer to alleged sabotage? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-01/CAROUSELS/2-explained-estonia-border"
+}

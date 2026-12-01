@@ -1,0 +1,58 @@
+{
+ "category": "RECAP",
+ "tag": "NOV 30 - DEC 1",
+ "source": "Reuters, AP, Al Jazeera, Guardian, CBS",
+ "date": "DEC 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**France, Spain, Sweden, a halted execution and a border.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | FRANCE · NOV 30",
+   "body": "A Paris appeals court **upheld Nicolas Sarkozy's** conviction and [[5-year sentence]] in the Libya campaign case. He will go to France's top court, Al Jazeera and Reuters report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2 | SPAIN · NOV 30",
+   "body": "After the election defeat, **Pedro Sánchez** [[resigned as Socialist Party leader]], AP and Reuters report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | SWEDEN · NOV 30",
+   "body": "Parliament re-elected **Ulf Kristersson** as prime minister, leading a [[centre-right minority]] government, Reuters and Euronews report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | USA · DEC 1",
+   "body": "A federal judge [[temporarily halted]] the planned firing-squad execution of **Nidal Hasan**, the Fort Hood shooter, CBS and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | ESTONIA · DEC 1",
+   "body": "Estonia shut its road border with Russia for [[at least 6 months]] over an alleged sabotage plot, Euronews and France 24 report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these will matter most next year? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-01/CAROUSELS/5-recap-day-in-5"
+}
