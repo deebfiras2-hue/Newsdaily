@@ -112,7 +112,9 @@
         }
       ],
       "verified": true,
-      "status": "ready"
+      "status": "failed",
+      "error": "publish: OAuth code 4 subcode 2207051 \"Application request limit reached\" (non-transient); container 18133955332750849 was FINISHED but not published",
+      "failed_at": "2026-12-01T13:04:12Z"
     },
     {
       "id": "c4",
