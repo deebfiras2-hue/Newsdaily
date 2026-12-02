@@ -34,7 +34,9 @@
         }
       ],
       "verified": true,
-      "status": "ready"
+      "status": "failed",
+      "error": "media_publish: Application request limit reached (code 4, subcode 2207051, not transient); container 18134123071750849 created, not published",
+      "failed_at": "2026-12-02T07:05:00Z"
     },
     {
       "id": "c2",
