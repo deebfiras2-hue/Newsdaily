@@ -1,0 +1,53 @@
+{
+ "category": "EXPLAINED",
+ "tag": "TODAY",
+ "source": "DW, The Guardian, BBC",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-02/src/ford.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "Why Ford is quitting car-making in Germany",
+   "highlight": [
+    "quitting"
+   ],
+   "subline": "**After almost a century. Here is what happened.**",
+   "credit": "Raimond Spekking / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "Ford confirmed it will end vehicle production at its **Cologne** plant by [[mid-2028]]. About **2,300 jobs** are affected, DW and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY",
+   "body": "Ford Europe says the returns on the models built there [[\"do not justify\"]] keeping the plant open. Cheaper Chinese rivals and weak EV demand add pressure."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE FALL",
+   "body": "A decade ago Ford sold about **1 million** cars a year in Europe. Last year it sold about [[426,000]], DW reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT IT MEANS",
+   "body": "Cologne will be Ford's **last German car plant**, after Saarlouis closed last year. Unions call it a [[\"devastating blow\"]]. Parts operations stay."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Can Europe's car industry win back its edge? Tell us below."
+  }
+ ],
+ "date": "DEC 2, 2026",
+ "out": "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne"
+}

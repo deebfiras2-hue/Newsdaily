@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DID YOU KNOW",
+ "source": "WHO",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "headline": "We wiped out a disease that killed millions",
+   "highlight": [
+    "wiped out"
+   ],
+   "subline": "**Smallpox is gone. Here is the story.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DID YOU KNOW",
+   "body": "Smallpox is the only human disease ever [[completely eradicated]]. The WHO certified it in **1980**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE LAST CASE",
+   "body": "The last natural case was in **Somalia in 1977**. After that, the virus only existed in laboratories."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TOLL",
+   "body": "In the 20th century alone, smallpox is estimated to have killed about [[300 million people]], according to WHO estimates."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "HOW",
+   "body": "A worldwide **vaccination campaign** found each outbreak and vaccinated everyone around it, until the virus had nowhere left to go."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which disease should humanity wipe out next? Tell us below."
+  }
+ ],
+ "date": "DEC 2, 2026",
+ "out": "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone"
+}

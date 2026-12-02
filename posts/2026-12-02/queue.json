@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "c1",
+      "type": "carousel",
+      "slot": "wow",
+      "time_utc": "2026-12-02T07:00:00Z",
+      "files": [
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/1.jpg",
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/2.jpg",
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/3.jpg",
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/4.jpg",
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/5.jpg",
+        "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies/6.jpg"
+      ],
+      "caption": "Warren Buffett has died at 96 🕯️\n\nBerkshire Hathaway says the \"Oracle of Omaha\" passed away peacefully.\nHe lived in the same Omaha house he bought in 1958 for $31,500.\nHe pledged most of his fortune to charity in 2006.\nHe has given away more than $76 billion of Berkshire stock.\n\nWhat is the best money lesson you ever learned? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (1 Dec 2026), DW (2 Dec 2026), BBC (2 Dec 2026)\nPhotos: USA International Trade Administration / Public domain\n\n#zoomedout #news #worldnews #warrenbuffett #berkshirehathaway #investing #oracleofomaha #finance #philanthropy #stockmarket #wallstreet",
+      "story_date": "2026-12-02",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+          "published": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c2",
+      "type": "carousel",
+      "slot": "explained",
+      "time_utc": "2026-12-02T10:00:00Z",
+      "files": [
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/1.jpg",
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/2.jpg",
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/3.jpg",
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/4.jpg",
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/5.jpg",
+        "posts/2026-12-02/CAROUSELS/2-explained-ford-cologne/6.jpg"
+      ],
+      "caption": "Why Ford is quitting car-making in Germany 🚗\n\nFord will end vehicle production in Cologne by mid-2028.\nAbout 2,300 jobs are affected.\nIt sold about 1 million cars a year in Europe a decade ago, and about 426,000 last year.\nCologne is its last German car plant.\n\nCan Europe's car industry win back its edge? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: DW (1 Dec 2026), The Guardian (1 Dec 2026), BBC (1 Dec 2026)\nPhotos: Raimond Spekking / CC BY-SA 4.0\n\n#zoomedout #news #worldnews #ford #germany #cars #automotive #cologne #electricvehicles #explained #economy",
+      "story_date": "2026-12-01",
+      "sources": [
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "published": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c3",
+      "type": "carousel",
+      "slot": "evergreen",
+      "time_utc": "2026-12-02T13:00:00Z",
+      "files": [
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/1.jpg",
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/2.jpg",
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/3.jpg",
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/4.jpg",
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/5.jpg",
+        "posts/2026-12-02/CAROUSELS/3-goodnews-smallpox-gone/6.jpg"
+      ],
+      "caption": "We wiped out a disease that killed millions 🙌\n\nSmallpox is the only human disease ever completely eradicated.\nThe WHO certified it in 1980.\nThe last natural case was in Somalia in 1977.\nIt is estimated to have killed about 300 million people in the 20th century.\n\nWhich disease should humanity wipe out next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: World Health Organization\n\n#zoomedout #news #worldnews #goodnews #smallpox #vaccines #health #science #history #didyouknow #publichealth",
+      "story_date": "evergreen",
+      "sources": [
+        {
+          "outlet": "WHO",
+          "url": "https://www.who.int/health-topics/smallpox",
+          "published": "evergreen"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c4",
+      "type": "carousel",
+      "slot": "numbers",
+      "time_utc": "2026-12-02T16:00:00Z",
+      "files": [
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/1.jpg",
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/2.jpg",
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/3.jpg",
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/4.jpg",
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/5.jpg",
+        "posts/2026-12-02/CAROUSELS/4-numbers-child-deaths-down/6.jpg"
+      ],
+      "caption": "Child deaths have fallen by 62% 📉\n\nIn 1990 about 12.8 million children under five died.\nIn 2023 it was about 4.8 million.\nDeaths per 1,000 births fell from 93 to 37.\nBut nearly half of the 2023 deaths were newborns.\n\nDoes this number surprise you? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN Inter-agency Group for Child Mortality Estimation / WHO (data year 2023)\n\n#zoomedout #news #worldnews #worldinnumbers #childhealth #unicef #who #globalhealth #data #progress #statistics",
+      "story_date": "evergreen",
+      "sources": [
+        {
+          "outlet": "UN IGME / WHO",
+          "url": "https://www.who.int/news/item/25-03-2025-decades-of-progress-in-reducing-child-deaths-and-stillbirths-under-threat--warns-the-united-nations",
+          "published": "2025-03-25"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c5",
+      "type": "carousel",
+      "slot": "recap",
+      "time_utc": "2026-12-02T19:00:00Z",
+      "files": [
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/1.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/2.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/3.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/4.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/5.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/6.jpg",
+        "posts/2026-12-02/CAROUSELS/5-recap-day-in-5/7.jpg"
+      ],
+      "caption": "5 things you missed in the last 24 hours 🌍\n\n1. Warren Buffett died at 96 (Dec 1)\n2. Sir Michael Caine died at 93 (Dec 1)\n3. Ford will end car production in Cologne (Dec 1)\n4. Kim Jong-un met Xi Jinping in Beijing (Dec 1)\n5. Papua New Guinea rejected Bougainville's independence bid (Dec 2)\n\nWhich of these will matter most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, DW, BBC, The Guardian (1-2 Dec 2026)\nPhotos: USA International Trade Administration / Public domain; Manfred Werner / Tsui / CC BY-SA 3.0\n\n#zoomedout #news #worldnews #dailyrecap #warrenbuffett #michaelcaine #ford #northkorea #bougainville #papuanewguinea #headlines",
+      "story_date": "2026-12-02",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632",
+          "published": "2026-12-01"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "published": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    }
+  ]
+}

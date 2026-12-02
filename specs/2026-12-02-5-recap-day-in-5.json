@@ -1,0 +1,60 @@
+{
+ "category": "RECAP",
+ "tag": "DEC 1-2",
+ "source": "BBC, Al Jazeera, DW, Guardian",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "headline": "5 things you missed",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Buffett, Caine, Ford, Kim and Bougainville.**"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-02/src/buffett.jpg",
+   "kicker": "1 | BUSINESS · DEC 1",
+   "body": "Investor **Warren Buffett** died at **96**, Berkshire Hathaway confirmed. Al Jazeera and DW report.",
+   "credit": "USA International Trade Administration / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-02/src/caine.jpg",
+   "kicker": "2 | FILM · DEC 1",
+   "body": "Actor **Sir Michael Caine** died at [[93]], his family said. He won two Oscars, BBC and DW report.",
+   "credit": "Manfred Werner / Tsui / CC BY-SA 3.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | GERMANY · DEC 1",
+   "body": "**Ford** will end car production in Cologne by [[2028]], affecting about 2,300 jobs, DW and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | ASIA · DEC 1",
+   "body": "North Korea's **Kim Jong-un** held talks with **Xi Jinping** in Beijing during his [[first state visit]] to China, the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | PACIFIC · DEC 2",
+   "body": "Papua New Guinea's parliament [[rejected]] Bougainville's bid for independence, **81 votes to 25**, Al Jazeera and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories will matter most? Tell us below."
+  }
+ ],
+ "date": "DEC 2, 2026",
+ "out": "posts/2026-12-02/CAROUSELS/5-recap-day-in-5"
+}

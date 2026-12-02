@@ -1,0 +1,54 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "TODAY",
+ "source": "Al Jazeera, DW, BBC",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-02/src/buffett.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "Warren Buffett has died at 96",
+   "highlight": [
+    "died at 96"
+   ],
+   "subline": "**The 'Oracle of Omaha' passed away peacefully.**",
+   "credit": "USA International Trade Administration / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "Berkshire Hathaway confirmed on **Tuesday** that Buffett [[\"passed away peacefully\"]]. No cause of death was given."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-02/src/buffett.jpg",
+   "kicker": "THE HOUSE",
+   "body": "He lived in the same Omaha house he bought in **1958** for [[$31,500]], DW reports. His fortune was estimated at about **$157.5 billion**.",
+   "credit": "USA International Trade Administration / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE RECORD",
+   "body": "He began investing at **11**. Berkshire averaged about [[20% a year]] under his leadership and hit a **$1 trillion** value in 2024, Al Jazeera reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE GIVING",
+   "body": "In **2006** he pledged most of his fortune to charity. He has given more than [[$76 billion]] of Berkshire stock, DW reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "What is the best money lesson you ever learned? Tell us below."
+  }
+ ],
+ "date": "DEC 2, 2026",
+ "out": "posts/2026-12-02/CAROUSELS/1-wow-buffett-dies"
+}
