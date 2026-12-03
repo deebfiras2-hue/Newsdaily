@@ -34,7 +34,8 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta application request limit reached (code 4) on media_publish; container 18134340409750849 created but not published"
   },
   {
    "id": "c2",
