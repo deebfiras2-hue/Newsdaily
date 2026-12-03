@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "TODAY",
+ "source": "ABC News (Australia), CNN, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Earth just had its first 2°C month",
+   "highlight": [
+    "first 2°C month"
+   ],
+   "subline": "**Preliminary Copernicus data for November 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE NUMBER",
+   "body": "Copernicus says the world averaged [[2.05°C]] above pre-industrial temperatures in **November**. That is the first month on record above 2°C."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE PEAK",
+   "body": "Around **half the month** was above 2°C. The hottest stretch reached as high as [[2.3°C]], ABC reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CAUSE",
+   "body": "A strong **El Niño** is adding [[extra heat]] on top of long-term warming from burning coal, oil and gas, a Copernicus climate lead says."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CATCH",
+   "body": "The Paris goal is about **long-term averages**, not one month. Scientists still call it a [[flashing red light]], CNN reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Does a single month like this change how you think about climate? Tell us below."
+  }
+ ],
+ "date": "DEC 3, 2026",
+ "out": "posts/2026-12-03/CAROUSELS/1-wow-first-2c-month"
+}

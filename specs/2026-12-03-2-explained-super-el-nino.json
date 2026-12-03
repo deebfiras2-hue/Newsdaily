@@ -1,0 +1,53 @@
+{
+ "category": "EXPLAINED",
+ "tag": "EXPLAINED",
+ "source": "ABC News (Australia), Nature, CNN",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-03/src/elnino.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "Why this El Niño is breaking records",
+   "highlight": [
+    "breaking records"
+   ],
+   "subline": "**What it is, why it matters and what it is doing.**",
+   "credit": "NOAA / Public domain (1997 El Niño map)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT IT IS",
+   "body": "El Niño is declared when waters in the **central tropical Pacific** stay [[unusually hot]] for an extended period, ABC explains."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY NOW",
+   "body": "It is combining with human-caused warming. Copernicus: El Niño is an [[extra boost]] on top of the long-term trend."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE FALLOUT",
+   "body": "Nature links it to **crabs** washed up in Costa Rica, starving **seabirds** in California and thousands of dead [[sea lions]] in Peru."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CAUTION",
+   "body": "\"Super\" is an **informal** word. Scientists say it is too early to call this the [[worst die-off]] on record."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Have you noticed unusual weather where you live this year? Tell us below."
+  }
+ ],
+ "date": "DEC 3, 2026",
+ "out": "posts/2026-12-03/CAROUSELS/2-explained-super-el-nino"
+}

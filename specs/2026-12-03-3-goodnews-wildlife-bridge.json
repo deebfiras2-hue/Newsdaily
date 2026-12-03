@@ -1,0 +1,54 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 2",
+ "source": "The Guardian, CBS Los Angeles, Forbes",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-03/src/lion.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "The world's biggest wildlife bridge just opened",
+   "highlight": [
+    "biggest wildlife bridge"
+   ],
+   "subline": "**It spans a 10-lane Los Angeles freeway.**",
+   "credit": "Santa Monica Mountains NRA (NPS) / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE BRIDGE",
+   "body": "It crosses **10 lanes** of the US-101 freeway in Agoura Hills, near Los Angeles. Cost: [[$114 million]]. The ribbon was cut on **Wednesday**."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-03/src/cross.jpg",
+   "kicker": "WHO IT IS FOR",
+   "body": "The freeway cuts off **mountain lions** in the Santa Monica Mountains. Conservation groups say they could [[die out]] without a safe way across.",
+   "credit": "AragonChristopherR17Z / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "ALREADY WORKING",
+   "body": "Trail cameras spotted [[coyotes]] on the crossing just **days** after the bridge was connected, before the official opening."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE LOOK",
+   "body": "It is topped with **soil and thousands of native plants**, so animals cross what looks like [[normal habitat]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Would you want a wildlife bridge near you? Tell us below."
+  }
+ ],
+ "date": "DEC 3, 2026",
+ "out": "posts/2026-12-03/CAROUSELS/3-goodnews-wildlife-bridge"
+}

@@ -1,0 +1,59 @@
+{
+ "category": "RECAP",
+ "tag": "DEC 2-3",
+ "source": "ABC News, Live Science, Guardian, Al Jazeera, BBC",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**2°C, Gaia, a wildlife bridge, Hakimi and Chile.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | CLIMATE · DEC 3",
+   "body": "November was the first month on record above [[2°C]] of warming, preliminary Copernicus data shows, ABC reports."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-03/src/gaia.jpg",
+   "kicker": "2 | SPACE · DEC 2",
+   "body": "ESA's **Gaia** released its biggest star map yet, covering about [[2.8 billion]] sources, Live Science reports.",
+   "credit": "ESA / CC BY-SA 3.0 IGO (earlier Gaia Milky Way image)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | NATURE · DEC 2",
+   "body": "A **$114 million** wildlife bridge opened over a 10-lane freeway near [[Los Angeles]], the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | FOOTBALL · DEC 2",
+   "body": "**Achraf Hakimi** was named African Player of the Year for the [[second year]] running, Al Jazeera reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | CHILE · DEC 2",
+   "body": "A judge freed **14 French runners** held over a protected geoglyph after an apology and a [[$49,000]] fine, BBC reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories will matter most? Tell us below."
+  }
+ ],
+ "date": "DEC 3, 2026",
+ "out": "posts/2026-12-03/CAROUSELS/5-recap-day-in-5"
+}

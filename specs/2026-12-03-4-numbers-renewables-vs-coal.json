@@ -1,0 +1,52 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2025 DATA",
+ "source": "Ember Global Electricity Review 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Renewables now make more power than coal",
+   "highlight": [
+    "more power than coal"
+   ],
+   "subline": "**Share of world electricity, 2025. Data: Ember.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE RACE",
+   "body": "In 2025 renewables produced [[33.8%]] of the world's electricity. Coal produced **33.0%**, Ember reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "SOLAR",
+   "body": "Solar rose from **6.9%** to [[8.7%]] of global electricity in a single year. Nuclear sits at **8.9%**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE GROWTH",
+   "body": "Solar alone supplied [[75%]] of the growth in electricity demand. 2025 was the first year since **2020** with no rise in fossil generation."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CATCH",
+   "body": "Coal still produced about **a third** of the world's power. The [[race]] is not over."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Does this number surprise you? Tell us below."
+  }
+ ],
+ "date": "DEC 3, 2026",
+ "out": "posts/2026-12-03/CAROUSELS/4-numbers-renewables-vs-coal"
+}
