@@ -29,7 +29,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "publish 403 'Application request limit reached'; container then ERROR 'Media upload has failed'",
+   "failed_at": "2026-12-04T07:04:05Z"
   },
   {
    "id": "c2",
