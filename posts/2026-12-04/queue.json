@@ -56,7 +56,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "publish 400/code 4 'Application request limit reached' (subcode 2207051, not transient); container FINISHED, not published",
+   "failed_at": "2026-12-04T10:03:30Z"
   },
   {
    "id": "c3",
