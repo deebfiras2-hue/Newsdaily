@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS FRIDAY",
+ "tag": "3 FACTS",
+ "source": "IRENA, WHO / UN, GPEI",
+ "date": "DEC 4, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "3 things getting better, by the numbers",
+   "highlight": [
+    "getting better"
+   ],
+   "subline": "**Good News Friday.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | SOLAR · 2010-2023",
+   "body": "The cost of electricity from solar power fell about [[90%]] between **2010 and 2023**, IRENA reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2 | MOTHERS · 2000-2023",
+   "body": "Maternal deaths fell by about [[40%]] between **2000 and 2023**, according to WHO and UN agencies."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | POLIO · 1988-2024",
+   "body": "Wild polio cases fell from an estimated [[350,000]] a year in **1988** to fewer than **100** in 2024, the GPEI reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CATCH",
+   "body": "The work is not finished, and progress is uneven. But these are [[real, measured]] gains."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three"
+}

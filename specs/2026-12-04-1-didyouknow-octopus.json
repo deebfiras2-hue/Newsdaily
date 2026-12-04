@@ -1,0 +1,53 @@
+{
+ "category": "DID YOU KNOW",
+ "tag": "DID YOU KNOW",
+ "source": "Smithsonian Magazine, Britannica, NOAA",
+ "date": "DEC 4, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "An octopus has 9 brains and 3 hearts",
+   "highlight": [
+    "9 brains",
+    "3 hearts"
+   ],
+   "subline": "**Its blood is blue, too.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE BRAINS",
+   "body": "An octopus has about [[500 million]] neurons. Roughly **two-thirds** sit in its eight arms, not in its head."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE ARMS",
+   "body": "Each arm can taste, touch and react on its own. The central brain gives the [[big orders]]; the arms work out the details."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE HEARTS",
+   "body": "It has [[three hearts]]: two push blood through the gills and one pumps it around the body."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE BLOOD",
+   "body": "Its blood is **blue**. It carries oxygen with [[copper-based]] hemocyanin, which works well in cold water."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which animal fact blew your mind most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus"
+}

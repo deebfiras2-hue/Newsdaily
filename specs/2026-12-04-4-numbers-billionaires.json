@@ -1,0 +1,52 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2026 DATA",
+ "source": "UBS Global Wealth Report 2026 (via Bloomberg)",
+ "date": "DEC 4, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The world now has 3,302 billionaires",
+   "highlight": [
+    "3,302"
+   ],
+   "subline": "**A record. Data: UBS Global Wealth Report, 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE RECORD",
+   "body": "UBS counts [[3,302]] billionaires worldwide, up about **13.1%** in a year. Growth was led by the US and Asia."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE GAP",
+   "body": "Billionaires' assets grew [[25%]] in the year to April 2026. Global personal wealth rose **10.8%** in 2025."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TOP",
+   "body": "**19** people hold more than $100 billion. [[15]] of them are based in the US. Another **18** hold $50-100 billion."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE REST",
+   "body": "Nearly **one million** new millionaires were created in 2025. But median wealth [[fell]] in most markets UBS tracks."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Does a number like this feel fair, or worrying? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-04/CAROUSELS/4-numbers-billionaires"
+}

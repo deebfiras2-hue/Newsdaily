@@ -1,0 +1,52 @@
+{
+ "category": "EXPLAINED",
+ "tag": "EXPLAINED",
+ "source": "NASA / JPL",
+ "date": "DEC 4, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "How spacecraft steal speed from Earth",
+   "highlight": [
+    "steal speed"
+   ],
+   "subline": "**NASA's Europa Clipper just used the trick.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TRICK",
+   "body": "A spacecraft can fly close to a planet and leave with [[more speed]] than it arrived with. No extra fuel burned. It is called a **gravity assist**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE EXAMPLE",
+   "body": "NASA planned for Europa Clipper to pass about [[3,200 km]] above Earth on **Dec 3**, moving about 53,000 km/h relative to Earth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT WORKS",
+   "body": "Earth races around the Sun at about **30 km/s**. Passing close lets the probe borrow a sliver of that [[orbital motion]]. Earth slows by an amount too tiny to measure."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEXT",
+   "body": "Europa Clipper is heading for **Jupiter's icy moon Europa**. NASA expects it to reach Jupiter in [[2030]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Would you ride a spacecraft to Jupiter? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist"
+}

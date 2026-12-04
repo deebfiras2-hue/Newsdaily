@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-04T07:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/1.jpg",
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/2.jpg",
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/3.jpg",
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/4.jpg",
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/5.jpg",
+    "posts/2026-12-04/CAROUSELS/1-didyouknow-octopus/6.jpg"
+   ],
+   "caption": "An octopus has 9 brains and 3 hearts 🐙\n\nAbout two-thirds of its roughly 500 million neurons sit in its arms.\nEach arm can taste, touch and react on its own.\nTwo hearts serve the gills, one serves the body.\nIts blood is blue, carrying oxygen with copper-based hemocyanin.\n\nWhich animal fact blew your mind most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Smithsonian Magazine, Britannica, NOAA (evergreen fact)\nPhotos: none\n\n#zoomedout #news #worldnews #didyouknow #octopus #animals #nature #science #oceans #marinebiology #facts",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "NOAA",
+     "url": "https://oceanservice.noaa.gov",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-04T10:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/1.jpg",
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/2.jpg",
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/3.jpg",
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/4.jpg",
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/5.jpg",
+    "posts/2026-12-04/CAROUSELS/2-explained-gravity-assist/6.jpg"
+   ],
+   "caption": "How do spacecraft steal speed from Earth? 🚀\n\nA close flyby can speed a probe up without burning fuel.\nIt is called a gravity assist.\nNASA planned for Europa Clipper to pass about 3,200 km above Earth on Dec 3.\nIt borrows a sliver of Earth's orbital motion. Earth slows by an immeasurably tiny amount.\nNext stop: Jupiter, expected in 2030.\n\nWould you ride a spacecraft to Jupiter? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA / JPL (Europa Clipper mission pages)\nPhotos: none\n\n#zoomedout #news #worldnews #explained #nasa #europaclipper #jupiter #space #gravityassist #science #astronomy",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "NASA / JPL",
+     "url": "https://science.nasa.gov/mission/europa-clipper/",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-04T13:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/1.jpg",
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/2.jpg",
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/3.jpg",
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/4.jpg",
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/5.jpg",
+    "posts/2026-12-04/CAROUSELS/3-goodnews-friday-three/6.jpg"
+   ],
+   "caption": "3 things getting better, by the numbers 🙌\n\nSolar power costs fell about 90% from 2010 to 2023 (IRENA).\nMaternal deaths fell about 40% from 2000 to 2023 (WHO / UN).\nWild polio went from an estimated 350,000 cases a year in 1988 to fewer than 100 in 2024 (GPEI).\nProgress is uneven, but these gains are measured.\n\nWhich of these surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: IRENA, WHO / UN maternal mortality estimates, GPEI\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #goodnewsfriday #solar #polio #health #progress #globalhealth #renewableenergy",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "IRENA",
+     "url": "https://www.irena.org",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "GPEI",
+     "url": "https://polioeradication.org",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-04T16:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/1.jpg",
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/2.jpg",
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/3.jpg",
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/4.jpg",
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/5.jpg",
+    "posts/2026-12-04/CAROUSELS/4-numbers-billionaires/6.jpg"
+   ],
+   "caption": "The world now has 3,302 billionaires 💸\n\nThat is a record, up about 13.1% in a year, says UBS's 2026 Global Wealth Report.\nBillionaires' assets grew 25% in the year to April 2026.\nGlobal personal wealth rose 10.8% in 2025.\n19 people hold over $100 billion, 15 of them in the US.\n\nDoes a number like this feel fair, or worrying? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UBS Global Wealth Report 2026 (reported by Bloomberg, 30 Jun 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #numbers #billionaires #wealth #ubs #economy #inequality #finance #data",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UBS Global Wealth Report 2026 (via Bloomberg / swissinfo)",
+     "url": "https://www.swissinfo.ch/eng/the-world-now-has-3,302-billionaires-and-theyre-getting-richer/91674049",
+     "published": "2026-06-30"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-04T19:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/1.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/2.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/3.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/4.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/5.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/6.jpg",
+    "posts/2026-12-04/CAROUSELS/5-recap-week-in-5/7.jpg"
+   ],
+   "caption": "The week in 5: Buffett, 2°C, Ford and more 🌍\n\nDec 2: Warren Buffett has died at 96, Berkshire Hathaway says.\nDec 3: November was the first month on record above 2°C of warming (preliminary Copernicus data).\nDec 1: Ford will end car production in Cologne by mid-2028.\nDec 2: A $114 million wildlife bridge opened near Los Angeles.\nDec 1: Oxford's word of the year is \"slopaganda\".\n\nWhich of these will matter most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (2 Dec 2026), DW (2 Dec 2026), BBC (2 Dec 2026), ABC News Australia (3 Dec 2026), CNN (3 Dec 2026), The Guardian (1-3 Dec 2026), NYT (1 Dec 2026), Bloomberg (1 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #weekinreview #warrenbuffett #climate #ford #wildlife #slopaganda #recap #headlines",
+   "story_date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com",
+     "published": "2026-12-01"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com",
+     "published": "2026-12-02"
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224",
+     "published": "2026-12-03"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com",
+     "published": "2026-12-03"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com",
+     "published": "2026-12-01"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
