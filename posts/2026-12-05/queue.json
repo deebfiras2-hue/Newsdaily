@@ -71,7 +71,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "media_publish: Application request limit reached (code 4); container 18134771092750849 created (FINISHED), not published",
+   "failed_at": "2026-12-05T10:05:00Z"
   },
   {
    "id": "c3",
