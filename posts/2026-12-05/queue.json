@@ -108,7 +108,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "media_publish HTTP 400 code 4 subcode 2207051: Application request limit reached (is_transient false); container 18134798407750849 created (FINISHED), not published",
+   "failed_at": "2026-12-05T13:03:42Z"
   },
   {
    "id": "c4",
