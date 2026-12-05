@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 4",
+ "source": "Phys.org, DW, CTV News",
+ "date": "DEC 5, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "Rare polar bear triplets born in Denmark",
+   "highlight": [
+    "triplets"
+   ],
+   "subline": "**Three cubs arrived at Scandinavian Wildlife Park on Nov 28.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE BIRTH",
+   "body": "Mother **Nuno** gave birth to [[three cubs]] at the park in Kolind, Denmark. The park announced it on **Dec 4**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "HOW RARE?",
+   "body": "A study of North American zoo records found triplets in only [[2.4%]] of polar bear litters."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "Europe recorded [[no polar bear births]] last year, so the park calls this joyful news for breeding efforts."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CATCH",
+   "body": "The first days are **critical**. The park says all looks very good so far, but it is watching [[closely]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "What would you name the three cubs? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-05/CAROUSELS/3-goodnews-polar-bear-triplets"
+}

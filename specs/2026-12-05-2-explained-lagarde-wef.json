@@ -1,0 +1,53 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 4",
+ "source": "Reuters, DW, Euronews, WEF",
+ "date": "DEC 5, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-05/src/lagarde.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "Who will run Davos next?",
+   "highlight": [
+    "Davos"
+   ],
+   "subline": "**Christine Lagarde was just chosen to lead the World Economic Forum.**",
+   "credit": "European Parliament / CC BY 2.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "On **Dec 4**, the WEF board voted [[unanimously]] to offer its top job to Christine Lagarde, the current head of the European Central Bank."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT IS THE WEF?",
+   "body": "A Swiss group, founded in **1971**, best known for the yearly [[Davos]] meeting where leaders and CEOs gather every January."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY NOW",
+   "body": "The forum has had **no permanent chair** since founder Klaus Schwab stepped down in [[April 2025]]. Larry Fink and Andr\u00e9 Hoffmann have co-led it since."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEXT",
+   "body": "Lagarde leaves the ECB in **February**. The board proposes she starts in the [[second half of March]], subject to ECB procedures."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Should one of the world's top central bankers lead Davos? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-05/CAROUSELS/2-explained-lagarde-wef"
+}

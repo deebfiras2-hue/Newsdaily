@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 4",
+ "source": "Official Charts, The Guardian, ITV News",
+ "date": "DEC 5, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Cliff Richard, 86, just hit No 1",
+   "highlight": [
+    "86"
+   ],
+   "subline": "**He is now the oldest man ever to top the UK album chart.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE RECORD",
+   "body": "At 86, Sir Cliff Richard's new album Only Number Ones went to [[No 1]] in the UK. No male solo artist has topped the chart at an older age."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHO HE BEAT",
+   "body": "He passed [[Paul McCartney]], who reached No 1 earlier this year at **83** with The Boys of Dungeon Lane."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE GAP",
+   "body": "His last chart-topping album was in **1993**. That is [[33 years]] between No 1s, and his eighth overall."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE ALBUM",
+   "body": "It is his **48th** studio album: covers of UK chart-toppers from [[eight decades]]. He says he is \"definitely not stopping here\"."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which artist would you love to see hit No 1 at 80+? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-05/CAROUSELS/1-wow-cliff-richard-oldest-no1"
+}

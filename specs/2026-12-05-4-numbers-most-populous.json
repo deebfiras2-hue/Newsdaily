@@ -1,0 +1,52 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN DATA 2024",
+ "source": "UN DESA World Population Prospects 2024",
+ "date": "DEC 5, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The 5 biggest countries on Earth",
+   "highlight": [
+    "5 biggest"
+   ],
+   "subline": "**By population, 2024 estimates. One of them has 1.45 billion people.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NO 1 | INDIA",
+   "body": "About [[1.45 billion]] people. India overtook China as the most populous country in 2023."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NO 2 | CHINA",
+   "body": "About [[1.42 billion]] people. Together, **India and China** hold over a third of humanity."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NO 3 | UNITED STATES",
+   "body": "About [[345 million]] people. That is roughly **a quarter** of India's population."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NO 4 AND 5",
+   "body": "**Indonesia** has about [[283 million]] and **Pakistan** about [[251 million]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which country's ranking surprised you most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-05/CAROUSELS/4-numbers-most-populous"
+}

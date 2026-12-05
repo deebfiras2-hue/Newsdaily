@@ -1,0 +1,58 @@
+{
+ "category": "THE WEEK IN 5",
+ "tag": "DEC 3-4",
+ "source": "Reuters, BBC, The Guardian, Al Jazeera, NPR, ABC News, CNN, CNBC",
+ "date": "DEC 5, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The week in 5",
+   "highlight": [
+    "5"
+   ],
+   "subline": "**A pardon, a ship's cargo, a 2\u00b0C month, human remains and Nvidia.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "1 | CULTURE \u00b7 DEC 4",
+   "body": "Trump posthumously pardoned jazz singer [[Billie Holiday]] for a 1940s drug conviction, Reuters and the BBC report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "2 | HISTORY \u00b7 DEC 4",
+   "body": "France returned the remains of [[six Indigenous people]] who died after being shown in an 1892 Paris \"human zoo\", the Guardian and Al Jazeera report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "3 | CUBA \u00b7 DEC 3-4",
+   "body": "Cargo from the sunken ship **Halima** is washing ashore, and crowds are gathering to [[collect goods]], NPR and the Guardian report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "4 | CLIMATE \u00b7 DEC 3",
+   "body": "November was the first month on record above [[2\u00b0C]] of warming, preliminary Copernicus data shows, ABC and CNN report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "5 | TECH \u00b7 DEC 4",
+   "body": "A transcript shows **Nvidia's Jensen Huang** was unsure why Megaspeed was blacklisted, CNBC reports. Al Jazeera also covers it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which of these will matter most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-05/CAROUSELS/5-recap-week-in-5"
+}
