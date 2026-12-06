@@ -135,7 +135,9 @@
         }
       ],
       "verified": true,
-      "status": "ready"
+      "status": "failed",
+      "error": "Meta code 4 / subcode 2207051: application request limit reached (not transient, Meta block); child slides and carousel container created and FINISHED, media_publish refused; not published",
+      "failed_at": "2026-12-06T16:03:00Z"
     },
     {
       "id": "c5",
