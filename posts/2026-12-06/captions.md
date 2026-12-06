@@ -19,7 +19,7 @@ Photos: none
 
 ## c2 2-explained-gaia-dr4 (10:00 UTC)
 
-Gaia just mapped 2.8 billion stars. What does that mean? 🌌
+Gaia mapped 2.8 billion stars. What does that mean? 🌌
 
 ESA released Gaia's biggest data set on 2 Dec 2026.
 It covers about 2.8 billion objects, per UCL.
