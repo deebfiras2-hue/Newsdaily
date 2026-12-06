@@ -1,0 +1,58 @@
+{
+ "category": "THE WEEK IN 5",
+ "tag": "DEC 3-5",
+ "source": "NBC News, PBS, Phys.org, TechCrunch, AP, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The week in 5: what you may have missed",
+   "highlight": [
+    "5"
+   ],
+   "subline": "**Five stories from Dec 3 to Dec 5, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DEC 3",
+   "body": "Nvidia CEO [[Jensen Huang]] testified before the **US Senate Banking Committee** in a heated hearing."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DEC 4",
+   "body": "NASA's [[Europa Clipper]] flew past Earth on its way to **Jupiter** and its icy moon."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DEC 4",
+   "body": "Yo, the viral **2014 app** that only sends the word 'Yo', is [[back]], per TechCrunch."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DEC 5",
+   "body": "The Gambia voted for president using [[marbles]] instead of paper ballots. **President Barrow** seeks a third term."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "DEC 5",
+   "body": "Flash floods hit Portugal's [[Azores]]. Al Jazeera reports at least **five** injured and dozens displaced."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which story would you want explained next? Tell us below."
+  }
+ ],
+ "date": "DEC 6, 2026",
+ "out": "posts/2026-12-06/CAROUSELS/5-recap-week-in-5"
+}

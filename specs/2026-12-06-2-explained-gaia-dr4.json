@@ -1,0 +1,52 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 2",
+ "source": "ESA, UCL, Space.com",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Gaia's map of 2.8 billion stars, explained",
+   "highlight": [
+    "2.8 billion"
+   ],
+   "subline": "**ESA's Gaia released its biggest data set on Dec 2.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT IS GAIA?",
+   "body": "A European Space Agency telescope launched in **December 2013**. It measures the position and motion of stars to build a [[3D map]] of our galaxy."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEW",
+   "body": "Data Release 4 covers about [[2.8 billion]] objects, with roughly **1.5 trillion** observations, according to UCL."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "BLACK HOLES",
+   "body": "ESA says it adds [[23]] dormant black holes to the **3** already found in Gaia data. The closest is about **650 light-years** away."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "Hipparcos, Gaia's predecessor, measured about **100,000** stars precisely. Gaia covers [[billions]], and scientists will mine its data for decades."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "If you could explore one part of this map, what would it be? Tell us below."
+  }
+ ],
+ "date": "DEC 6, 2026",
+ "out": "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4"
+}

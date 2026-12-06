@@ -1,0 +1,52 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "NOAA DATA",
+ "source": "NOAA, USGS",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The Pacific is bigger than all land combined",
+   "highlight": [
+    "all land"
+   ],
+   "subline": "**One ocean beats every continent put together.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE PACIFIC",
+   "body": "About [[165 million km²]]. It is the largest and deepest ocean on Earth, per NOAA."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "ALL LAND ON EARTH",
+   "body": "Every continent and island adds up to only about [[149 million km²]]. The Pacific alone is **bigger**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE BIG PICTURE",
+   "body": "Oceans cover about [[71%]] of Earth's surface, and hold roughly **97%** of its water (USGS)."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "HOW DEEP?",
+   "body": "The Pacific's Challenger Deep is about [[10.9 km]] down. Everest is **8.85 km** tall, so it would sit under 2 km of water."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Which ocean fact surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 6, 2026",
+ "out": "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land"
+}

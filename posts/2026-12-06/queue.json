@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "c1",
+      "type": "carousel",
+      "slot": "wow",
+      "time_utc": "2026-12-06T07:00:00Z",
+      "files": [
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/1.jpg",
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/2.jpg",
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/3.jpg",
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/4.jpg",
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/5.jpg",
+        "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon/6.jpg"
+      ],
+      "caption": "China just sampled Earth's 'quasi-moon' 🚀\n\nIts Tianwen-2 probe collected first samples from asteroid Kamo'oalewa.\nIt's not a real moon: it orbits the Sun but stays near Earth.\nThe probe launched on 28 May 2025.\nIt will keep sampling, then start the trip home in April.\n\nWould you back more missions to bring space rocks home? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: SpaceNews (5 Dec 2026), South China Morning Post (5 Dec 2026), CNSA via Global Times (5 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #cosmos #space #asteroid #tianwen2 #china #kamooalewa #astronomy #spaceexploration #sciencenews",
+      "story_date": "2026-12-05",
+      "sources": [
+        {
+          "outlet": "SpaceNews",
+          "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+          "published": "2026-12-05"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science",
+          "published": "2026-12-05"
+        },
+        {
+          "outlet": "Global Times (CNSA)",
+          "url": "https://www.globaltimes.cn",
+          "published": "2026-12-05"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c2",
+      "type": "carousel",
+      "slot": "explained",
+      "time_utc": "2026-12-06T10:00:00Z",
+      "files": [
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/1.jpg",
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/2.jpg",
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/3.jpg",
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/4.jpg",
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/5.jpg",
+        "posts/2026-12-06/CAROUSELS/2-explained-gaia-dr4/6.jpg"
+      ],
+      "caption": "Gaia just mapped 2.8 billion stars. What does that mean? 🌌\n\nESA released Gaia's biggest data set on 2 Dec 2026.\nIt covers about 2.8 billion objects, per UCL.\nESA says it adds 23 dormant black holes to the 3 already found.\nThe closest is about 650 light-years away.\n\nWhich part of the galaxy would you explore first? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ESA (2 Dec 2026), UCL (2 Dec 2026), Space.com (2 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #astronomy #gaia #esa #milkyway #blackholes #space #science #stars #explained",
+      "story_date": "2026-12-02",
+      "sources": [
+        {
+          "outlet": "ESA",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "UCL",
+          "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "Space.com",
+          "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+          "published": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c3",
+      "type": "carousel",
+      "slot": "evergreen",
+      "time_utc": "2026-12-06T13:00:00Z",
+      "files": [
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/1.jpg",
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/2.jpg",
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/3.jpg",
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/4.jpg",
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/5.jpg",
+        "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback/6.jpg"
+      ],
+      "caption": "A seabird's comeback: 300 pairs to 300 times more 🐧\n\nIn 1980 only about 300 pairs of Peruvian diving petrels nested on Chile's Choros Island.\nInvasive rabbits were removed in 2013.\nBy 2024 the colony had grown roughly 300-fold.\nOne smart fix can let nature bounce back.\n\nWhat conservation win gives you hope? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Mongabay (3 Dec 2026), The Times of India (4 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #conservation #wildlife #seabirds #chile #nature #biodiversity #rewilding #hope",
+      "story_date": "evergreen",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com",
+          "published": "2026-12-03"
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "published": "2026-12-04"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c4",
+      "type": "carousel",
+      "slot": "numbers",
+      "time_utc": "2026-12-06T16:00:00Z",
+      "files": [
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/1.jpg",
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/2.jpg",
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/3.jpg",
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/4.jpg",
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/5.jpg",
+        "posts/2026-12-06/CAROUSELS/4-numbers-pacific-vs-land/6.jpg"
+      ],
+      "caption": "The Pacific Ocean is bigger than all land on Earth 🌊\n\nPacific: about 165 million km².\nAll land combined: about 149 million km².\nOceans cover about 71% of the planet.\nEverest would sit under 2 km of water in the Challenger Deep.\n\nWhich ocean fact surprised you most? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NOAA National Ocean Service, USGS (long-standing reference figures)\nPhotos: none\n\n#zoomedout #news #worldnews #numbers #ocean #pacific #earth #geography #science #facts #planet #didyouknow",
+      "story_date": "evergreen",
+      "sources": [
+        {
+          "outlet": "NOAA",
+          "url": "https://oceanservice.noaa.gov",
+          "published": "evergreen"
+        },
+        {
+          "outlet": "USGS",
+          "url": "https://www.usgs.gov",
+          "published": "evergreen"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    },
+    {
+      "id": "c5",
+      "type": "carousel",
+      "slot": "recap",
+      "time_utc": "2026-12-06T19:00:00Z",
+      "files": [
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/1.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/2.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/3.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/4.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/5.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/6.jpg",
+        "posts/2026-12-06/CAROUSELS/5-recap-week-in-5/7.jpg"
+      ],
+      "caption": "The week in 5: what you may have missed 📰\n\nDec 3: Nvidia CEO Jensen Huang testified before the US Senate Banking Committee.\nDec 4: NASA's Europa Clipper flew past Earth on its way to Jupiter.\nDec 4: The viral app Yo is back.\nDec 5: The Gambia voted with marbles.\nDec 5: Flash floods hit Portugal's Azores.\n\nWhich story should we explain next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NBC News (3 Dec), Phys.org (4 Dec), TechCrunch (4 Dec), AP (5 Dec), Al Jazeera (6 Dec)\nPhotos: none\n\n#zoomedout #news #worldnews #news #worldnews #weekinreview #nvidia #europaclipper #gambia #azores #recap #technews",
+      "story_date": "2026-12-05",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com",
+          "published": "2026-12-04"
+        },
+        {
+          "outlet": "Phys.org",
+          "url": "https://phys.org",
+          "published": "2026-12-04"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com",
+          "published": "2026-12-04"
+        },
+        {
+          "outlet": "AP News",
+          "url": "https://apnews.com",
+          "published": "2026-12-05"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com",
+          "published": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "status": "ready"
+    }
+  ]
+}

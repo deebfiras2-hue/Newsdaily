@@ -1,0 +1,52 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "1980 TO 2024",
+ "source": "Mongabay, The Times of India",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A seabird's 300-fold comeback after rabbits left",
+   "highlight": [
+    "300-fold"
+   ],
+   "subline": "**A tiny diving petrel is thriving again on Chile's Choros Island.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE LOW POINT",
+   "body": "In **1980**, only about [[300 pairs]] of Peruvian diving petrels nested on Choros Island, off Chile."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE CULPRIT",
+   "body": "Invasive **rabbits** were damaging the island's nesting habitat. Conservationists removed them in [[2013]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE COMEBACK",
+   "body": "By **2024**, the colony had grown roughly [[300-fold]] since 1980, Mongabay reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHY IT MATTERS",
+   "body": "One well-aimed fix, removing an invasive species, can let nature bounce back. Choros is a vital [[breeding island]] for the species."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "What conservation win gives you hope? Tell us below."
+  }
+ ],
+ "date": "DEC 6, 2026",
+ "out": "posts/2026-12-06/CAROUSELS/3-goodnews-seabird-comeback"
+}

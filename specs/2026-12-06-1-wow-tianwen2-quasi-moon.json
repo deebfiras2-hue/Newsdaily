@@ -1,0 +1,52 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 5",
+ "source": "SpaceNews, South China Morning Post",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "China sampled Earth's 'quasi-moon'",
+   "highlight": [
+    "quasi-moon"
+   ],
+   "subline": "**Tianwen-2 collected its first samples from asteroid Kamo'oalewa.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT HAPPENED",
+   "body": "On **Dec 5**, China's Tianwen-2 probe collected its [[first samples]] from the near-Earth asteroid Kamo'oalewa. More sampling attempts are planned."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "A MOON THAT ISN'T",
+   "body": "Kamo'oalewa is a **quasi-moon**. It orbits the [[Sun]], not Earth, but its path keeps it near us, so it seems to circle our planet."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE LONG TRIP",
+   "body": "Tianwen-2 launched on [[28 May 2025]] to reach this tiny rock. It arrived at the asteroid in **2026**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "WHAT'S NEXT",
+   "body": "The probe will keep sampling and observing, then start its trip home in [[April]]. Scientists will study the material on Earth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YOUR TURN",
+   "body": "Would you back more missions to bring space rocks home? Tell us below."
+  }
+ ],
+ "date": "DEC 6, 2026",
+ "out": "posts/2026-12-06/CAROUSELS/1-wow-tianwen2-quasi-moon"
+}
