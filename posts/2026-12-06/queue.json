@@ -71,7 +71,9 @@
         }
       ],
       "verified": true,
-      "status": "ready"
+      "status": "failed",
+      "error": "Meta code 4 / subcode 2207051: application request limit reached (not transient); container created and FINISHED, media_publish refused; not published",
+      "failed_at": "2026-12-06T10:05:00Z"
     },
     {
       "id": "c3",
