@@ -111,7 +111,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "IG app request limit reached (code 4) at media_publish; container 18135246502750849 FINISHED, not published",
+   "failed_at": "2026-12-07T16:03:45Z"
   },
   {
    "id": "c5",
