@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN TOURISM 2025",
+ "source": "UN Tourism World Tourism Barometer (Jan 2026)",
+ "date": "DEC 7, 2026",
+ "out": "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "1.52 billion border-crossing trips in 2025",
+   "highlight": [
+    "1.52 billion"
+   ],
+   "subline": "**A new record for world tourism, and over half went to one continent.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE RECORD",
+   "body": "UN Tourism estimates [[1.52 billion]] international tourists in **2025**, almost 60 million more than in 2024 (+4%)."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "EUROPE WINS",
+   "body": "Europe took [[793 million]] of them, a **4%** rise on 2024. That is about **52%** of all international tourists."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE REST OF THE WORLD",
+   "body": "Asia and the Pacific: [[331 million]]. The Americas: **218 million**. Africa: **81 million**, up [[8%]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "FASTEST GROWTH",
+   "body": "Among countries with 12 months of data, [[Brazil]] grew **37%**, Egypt **20%**, Morocco **14%** and Seychelles **13%**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which country would you visit next? Tell us below."
+  }
+ ]
+}

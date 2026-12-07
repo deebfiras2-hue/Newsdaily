@@ -1,0 +1,126 @@
+{
+ "category": "MONDAY MAP",
+ "tag": "COASTLINE DATA",
+ "source": "CIA World Factbook (coastline length)",
+ "date": "DEC 7, 2026",
+ "out": "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Canada's coastline circles Earth 5 times",
+   "highlight": [
+    "5 times"
+   ],
+   "subline": "**The 10 countries with the longest coastlines,** ranked."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE TOP 3 · 1,000 KM",
+   "body": "",
+   "rows": [
+    [
+     "1. Canada",
+     "202.1",
+     1.0,
+     true
+    ],
+    [
+     "2. Norway",
+     "83.3",
+     0.41211896278701504,
+     false
+    ],
+    [
+     "3. Indonesia",
+     "54.7",
+     0.27076405384006336,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NEXT UP · 1,000 KM",
+   "body": "",
+   "rows": [
+    [
+     "4. Russia",
+     "37.7",
+     0.18632719714964371,
+     false
+    ],
+    [
+     "5. Philippines",
+     "36.3",
+     0.17957739509105305,
+     false
+    ],
+    [
+     "6. Japan",
+     "29.8",
+     0.14722387173396675,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "THE REST · 1,000 KM",
+   "body": "",
+   "rows": [
+    [
+     "7. Australia",
+     "25.8",
+     0.12747426761678543,
+     false
+    ],
+    [
+     "8. United States",
+     "19.9",
+     0.09859461599366587,
+     false
+    ],
+    [
+     "9. New Zealand",
+     "15.1",
+     0.07489113222486143,
+     false
+    ],
+    [
+     "10. China",
+     "14.5",
+     0.07175376088677751,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DID YOU KNOW",
+   "body": "Canada's [[202,080 km]] is about **5 times** Earth's circumference (40,075 km). Norway's fjords and islands put it at #2, ahead of [[Indonesia]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Did you expect China to be this low? Tell us below."
+  }
+ ]
+}

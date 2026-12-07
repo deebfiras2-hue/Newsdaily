@@ -1,0 +1,82 @@
+{
+ "category": "THE WEEK IN 5",
+ "tag": "DEC 2-6",
+ "source": "Al Jazeera, DW, Guardian, ESA, SpaceNews",
+ "date": "DEC 7, 2026",
+ "out": "posts/2026-12-07/CAROUSELS/5-recap-week-in-5",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The week in 5: what you may have missed",
+   "highlight": [
+    "5"
+   ],
+   "subline": "**Five stories from Dec 2 to Dec 6, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 2",
+   "body": "ESA released [[Gaia's]] biggest data set, covering about **2.8 billion** objects in our galaxy."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 4",
+   "body": "Madrid's [[Palacio del Capricho]], an 18th-century palace once left in ruins, **opened to the public** for the first time."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 5",
+   "body": "China's [[Tianwen-2]] probe collected its **first samples** from asteroid Kamo'oalewa."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 6",
+   "body": "The Gambia's [[Adama Barrow]] won a **third term** as president, per electoral commission results reported by Al Jazeera and DW."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 6",
+   "body": "The undersea search for [[Flight MH370]] resumed, **12 years** after the plane vanished."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story would you want explained next? Tell us below."
+  }
+ ]
+}

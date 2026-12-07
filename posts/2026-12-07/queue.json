@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-07T07:00:00Z",
+   "files": [
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/1.jpg",
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/2.jpg",
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/3.jpg",
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/4.jpg",
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/5.jpg",
+    "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes/6.jpg"
+   ],
+   "caption": "The hunt for flight MH370 is back on ✈️\n\nA new deep-sea search began on 6 Dec.\n239 people vanished on 8 March 2014.\nUS firm Ocean Infinity searches the southern Indian Ocean for up to 60 days, in stretches.\nIt only gets paid ($70 million) if it finds the wreckage.\n\nDo you think we will ever find out what happened? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (7 Dec 2026), DW (6 Dec 2026)\nPhotos: Laurent Errera / CC BY-SA 2.0\n\n#zoomedout #news #worldnews #mh370 #malaysiaairlines #oceaninfinity #aviation #mystery #indianocean #flightmh370 #breakingnews",
+   "story_date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes",
+     "published": "2026-12-07"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713",
+     "published": "2026-12-06"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "monday-map",
+   "time_utc": "2026-12-07T10:00:00Z",
+   "files": [
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/1.jpg",
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/2.jpg",
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/3.jpg",
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/4.jpg",
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/5.jpg",
+    "posts/2026-12-07/CAROUSELS/2-monday-map-longest-coastlines/6.jpg"
+   ],
+   "caption": "Canada's coastline would circle Earth 5 times 🌍\n\nMONDAY MAP: the 10 countries with the longest coastlines.\nCanada: 202,080 km.\nNorway is #2 thanks to its fjords and islands.\nIndonesia is #3, ahead of Russia and the Philippines.\n\nDid you expect China to be this low? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: CIA World Factbook (coastline length of sovereign countries; methods differ between sources)\nPhotos: none\n\n#zoomedout #news #worldnews #mondaymap #coastline #geography #canada #norway #indonesia #maps #countries #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "CIA World Factbook",
+     "url": "https://www.cia.gov/the-world-factbook/field/coastline",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-07T13:00:00Z",
+   "files": [
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/1.jpg",
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/2.jpg",
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/3.jpg",
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/4.jpg",
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/5.jpg",
+    "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback/6.jpg"
+   ],
+   "caption": "From 417 nesting pairs to over 71,000 🦅\n\nGOOD NEWS (not breaking news): the bald eagle's comeback.\nIn 1963 only 417 pairs nested in the lower 48 US states.\nBy 2007 it was off the endangered species list.\nThe 2020 count: about 71,400 nesting pairs.\n\nWhich animal comeback would you like to see next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: US Fish and Wildlife Service, Bald Eagle Population Size: 2020 Update (2021)\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #baldeagle #wildlife #conservation #endangeredspecies #nature #comeback #usfws #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "US Fish and Wildlife Service",
+     "url": "https://www.fws.gov/story/2021-03/americas-bald-eagle-population-continues-soar",
+     "published": "2021-03-01"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-07T16:00:00Z",
+   "files": [
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/1.jpg",
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/2.jpg",
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/3.jpg",
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/4.jpg",
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/5.jpg",
+    "posts/2026-12-07/CAROUSELS/4-numbers-tourism-2025/6.jpg"
+   ],
+   "caption": "1.52 billion border-crossing trips in 2025 ✈️\n\nTHE WORLD IN NUMBERS: a new record for world tourism.\nUN Tourism counts 1.52 billion international tourists in 2025, up 4%.\nEurope took 793 million, about 52% of them.\nAsia-Pacific: 331 million. Americas: 218 million. Africa: 81 million.\n\nWhich country would you visit next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN Tourism World Tourism Barometer (20 Jan 2026), 2025 data\nPhotos: none\n\n#zoomedout #news #worldnews #tourism #travel #untourism #europe #numbers #data #worldtravel #2025 #statistics",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UN Tourism",
+     "url": "https://www.untourism.int/news/international-tourist-arrivals-up-4-in-2025-reflecting-strong-travel-demand-around-the-world",
+     "published": "2026-01-20"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-07T19:00:00Z",
+   "files": [
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/1.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/2.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/3.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/4.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/5.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/6.jpg",
+    "posts/2026-12-07/CAROUSELS/5-recap-week-in-5/7.jpg"
+   ],
+   "caption": "The week in 5: what you may have missed 📰\n\nDec 2: ESA released Gaia's biggest data set (2.8 billion objects).\nDec 4: Madrid's Palacio del Capricho opened to the public.\nDec 5: China's Tianwen-2 collected asteroid samples.\nDec 6: Gambia's Barrow won a third term.\nDec 6: the MH370 undersea search resumed.\n\nWhich story should we explain next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ESA (2 Dec), Guardian (6 Dec), SpaceNews (5 Dec), Al Jazeera (6-7 Dec), DW (6 Dec)\nPhotos: none\n\n#zoomedout #news #worldnews #weekinreview #gaia #tianwen2 #gambia #mh370 #madrid #space #recap",
+   "story_date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "ESA",
+     "url": "https://www.esa.int",
+     "published": "2026-12-02"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+     "published": "2026-12-06"
+    },
+    {
+     "outlet": "SpaceNews",
+     "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+     "published": "2026-12-05"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+     "published": "2026-12-06"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819",
+     "published": "2026-12-06"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

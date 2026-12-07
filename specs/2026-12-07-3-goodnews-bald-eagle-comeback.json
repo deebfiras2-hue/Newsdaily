@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DID YOU KNOW",
+ "source": "US Fish and Wildlife Service (2020 report)",
+ "date": "DEC 7, 2026",
+ "out": "posts/2026-12-07/CAROUSELS/3-goodnews-bald-eagle-comeback",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "From 417 nesting pairs to over 71,000",
+   "highlight": [
+    "71,000"
+   ],
+   "subline": "**The bald eagle came back from the brink in the lower 48 US states.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE LOW POINT",
+   "body": "In [[1963]], only **417** known pairs of bald eagles were nesting in the lower 48 states. The pesticide DDT had thinned their eggshells."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE COMEBACK",
+   "body": "By **2007** there were 9,789 breeding pairs, and the eagle was [[removed]] from the endangered species list."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "TODAY",
+   "body": "The US Fish and Wildlife Service's **2020** count found about [[71,400]] nesting pairs, and an estimated **316,700** eagles in total."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE BIG PICTURE",
+   "body": "Banning DDT and protecting nests and habitat worked. It shows that [[recovery]] is possible when countries act."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which animal comeback would you most like to see next? Tell us below."
+  }
+ ]
+}

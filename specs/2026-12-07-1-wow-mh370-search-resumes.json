@@ -1,0 +1,74 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 6",
+ "source": "Al Jazeera, DW",
+ "date": "DEC 7, 2026",
+ "out": "posts/2026-12-07/CAROUSELS/1-wow-mh370-search-resumes",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-07/src/mh370.jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "headline": "The hunt for flight MH370 is back on",
+   "highlight": [
+    "MH370"
+   ],
+   "subline": "**239 people vanished 12 years ago. A new deep-sea search began Dec 6.**",
+   "credit": "Laurent Errera / CC BY-SA 2.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "A new undersea search for [[Malaysia Airlines Flight 370]] resumed on **Dec 6**, Al Jazeera and DW report. Malaysia's Transport Ministry confirmed it."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-07/src/mh370.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "kicker": "THE MYSTERY",
+   "body": "The Boeing 777 vanished from radar on [[8 March 2014]], flying from Kuala Lumpur to Beijing with **239** people on board.",
+   "credit": "Laurent Errera / CC BY-SA 2.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHO IS LOOKING",
+   "body": "US firm [[Ocean Infinity]] is searching the southern Indian Ocean for up to **60 days**, in stretches. The zone covers about 7,500 km²."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "NO FIND, NO FEE",
+   "body": "Ocean Infinity only gets paid if it finds the wreckage: [[$70 million]]. Its earlier searches did not find the plane."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Do you think the world will ever find out what happened to MH370? Tell us below."
+  }
+ ]
+}
