@@ -84,7 +84,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "IG app request limit reached (code 4 / 2207051, not transient) at media_publish; container 18135216271750849 created, not published",
+   "failed_at": "2026-12-07T13:05:00Z"
   },
   {
    "id": "c4",
