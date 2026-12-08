@@ -1,0 +1,62 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 6",
+ "source": "Guardian, BBC, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "She walked out of prison in her daughter's clothes",
+   "highlight": [
+    "daughter's clothes"
+   ],
+   "subline": "**A convicted murderer swapped clothes with her 15-year-old daughter, Belgian police say.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Belgian police say [[Jessica Lancini]], serving **30 years** for murder, walked out of **Haren prison** near Brussels on **Dec 6**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE SWAP",
+   "body": "During a family visit, she and her [[15-year-old daughter]] swapped clothes. The teen was **left behind** in her mother's place."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE HUNT",
+   "body": "Police put Lancini on Belgium's [[most-wanted]] list. As of Monday she and her partner were **still at large**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "How does a [[high-security prison]] let this happen? Tell us what you think below."
+  }
+ ],
+ "date": "DEC 8, 2026",
+ "out": "posts/2026-12-08/CAROUSELS/1-wow-prison-swap"
+}

@@ -1,0 +1,85 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 6-8",
+ "source": "NASA, Guardian, BBC, Reuters, Bloomberg",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "5"
+   ],
+   "subline": "**Five fresh stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/roman_center.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 7",
+   "body": "NASA released the first images from its [[Roman Space Telescope]], including a mosaic of **300 million** stars.",
+   "credit": "NASA / Roman Space Telescope team (public domain)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 6",
+   "body": "A convicted murderer [[escaped Haren prison]] in Belgium by swapping clothes with her **15-year-old** daughter, police say."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 7",
+   "body": "Nigeria was declared [[Ebola-free]] after **42 days** with no new cases."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/notredame.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 7",
+   "body": "Paris unveiled [[new modern stained-glass windows]] in **Notre-Dame**, after a long dispute over the design.",
+   "credit": "Gerda Arendt / CC0"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/woolworths.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 8",
+   "body": "[[Woolworths]] shut down online shopping in Australia and New Zealand after a **second cyberattack**.",
+   "credit": "Andykatib / CC0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 8, 2026",
+ "out": "posts/2026-12-08/CAROUSELS/5-recap-5-things-you-missed"
+}

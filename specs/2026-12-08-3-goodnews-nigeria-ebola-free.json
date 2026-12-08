@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 7",
+ "source": "Reuters, BBC, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Nigeria is officially Ebola-free",
+   "highlight": [
+    "Ebola-free"
+   ],
+   "subline": "**The country was declared free of the virus after 42 days with no new cases.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On **Dec 7**, Nigeria was declared free of [[Ebola]] after **42 days** without a new infection, Reuters, BBC and Al Jazeera report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHY 42 DAYS?",
+   "body": "The rule is [[twice]] the longest incubation period of **21 days**. Only then can health officials say an outbreak is over."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE STRAIN",
+   "body": "This outbreak involved the [[Bundibugyo]] virus, a rarer Ebola species. BBC reports the WHO confirmed Nigeria is now free of it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What would you like to see done to keep outbreaks from spreading? Tell us below."
+  }
+ ],
+ "date": "DEC 8, 2026",
+ "out": "posts/2026-12-08/CAROUSELS/3-goodnews-nigeria-ebola-free"
+}

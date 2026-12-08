@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2025 DATA",
+ "source": "SIPRI Top 100 (Dec 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "$766 billion: a record year for arms makers",
+   "highlight": [
+    "$766 billion"
+   ],
+   "subline": "**SIPRI's Top 100 arms companies, 2025 data.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE RECORD",
+   "body": "The world's 100 biggest arms companies earned [[$766 billion]] in 2025, up **7.7%** in real terms. SIPRI says it is the highest ever."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "EUROPE",
+   "body": "The **27** European firms in the ranking (excluding Russia) grew sales **13%** to [[$182 billion]]. All 27 reported growth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE SHARE",
+   "body": "Europe's firms made **24%** of the Top 100 total, the highest share since at least [[2015]], SIPRI says."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "TEN YEARS",
+   "body": "Total Top 100 revenue is up [[31%]] over the decade **2016 to 2025**. Turkey's five firms reached **$14.5 billion**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Should governments spend more or less on defence? Tell us below."
+  }
+ ],
+ "date": "DEC 8, 2026",
+ "out": "posts/2026-12-08/CAROUSELS/4-numbers-arms-industry-2025"
+}

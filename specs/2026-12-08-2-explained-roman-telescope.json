@@ -1,0 +1,76 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 7",
+ "source": "NASA, NPR, Reuters, Guardian",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-08/src/roman_center.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "300 million stars in a single image",
+   "highlight": [
+    "300 million"
+   ],
+   "subline": "**EXPLAINED: NASA's new Roman telescope just showed its first images.**",
+   "credit": "NASA / Roman Space Telescope team (public domain)"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/roman_orion.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On **Dec 7** NASA unveiled **seven** first images from the [[Nancy Grace Roman Space Telescope]], launched on Aug 30.",
+   "credit": "NASA / Roman Space Telescope team (public domain)"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/roman_carina.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHY IT'S SPECIAL",
+   "body": "Roman built a mosaic of the [[Carina Nebula]], 19,000 square light-years, in **9 hours**. Earlier telescopes would need over a month.",
+   "credit": "NASA / Roman Space Telescope team (public domain)"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-08/src/roman_center.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "HOW BIG",
+   "body": "Its Milky Way core mosaic holds [[300 million stars]]. The largest of the seven images tops **10 billion pixels**.",
+   "credit": "NASA / Roman Space Telescope team (public domain)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Full science operations should begin by **Jan 1, 2027**. Roman sends home about [[1.4 terabytes]] of data every day."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "If Roman could answer one question about the universe, what should it be? Tell us below."
+  }
+ ],
+ "date": "DEC 8, 2026",
+ "out": "posts/2026-12-08/CAROUSELS/2-explained-roman-telescope"
+}
