@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 8-9",
+ "source": "Guardian, Reuters, Al Jazeera, ZDF",
+ "date": "DEC 9, 2026",
+ "out": "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five fresh stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "A Houthi attack damaged [[Kingdom Tower]], a landmark skyscraper in Riyadh. Saudi civil defence says **13 people** were injured."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 8",
+   "body": "Audi wants to cut [[12,500 more jobs]]. Unions call it \"Operation Axe\". It is on top of **7,500** cuts agreed in 2025."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 8",
+   "body": "The US Senate failed to pass a motion to block a [[30-year nuclear cooperation deal]] between the US and Saudi Arabia."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 8",
+   "body": "The US alleges a Chinese CEO worked with [[Megaspeed]] to divert **Nvidia AI chips** to China."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 8",
+   "body": "Syrians celebrated [[two years]] since the fall of **Bashar al-Assad**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story matters most to you? Tell us below."
+  }
+ ]
+}

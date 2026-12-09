@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2026 DATA",
+ "source": "IPU, UN Women",
+ "date": "DEC 9, 2026",
+ "out": "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Women hold just 27.5% of parliament seats",
+   "highlight": [
+    "27.5%"
+   ],
+   "subline": "**Inter-Parliamentary Union data, as of 1 January 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE SHARE",
+   "body": "[[27.5%]] of parliament seats worldwide are held by women, up from **27.2%** a year earlier. The Americas lead at [[35.6%]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "SPEAKERS",
+   "body": "Women are only [[19.9%]] of parliament speakers (**54 people**), down from **23.7%** a year ago."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "CABINETS",
+   "body": "Women hold [[22.4%]] of cabinet posts worldwide, according to **UN Women and the IPU**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "TOP JOB",
+   "body": "Only [[1 in 7]] countries is led by a woman, UN Women said in **March 2026**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What would it take to reach [[50%]]? Tell us below."
+  }
+ ]
+}

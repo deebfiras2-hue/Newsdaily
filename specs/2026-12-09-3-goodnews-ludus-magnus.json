@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 8",
+ "source": "Guardian, ORF",
+ "date": "DEC 9, 2026",
+ "out": "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "You can now walk through a gladiator school",
+   "highlight": [
+    "gladiator school"
+   ],
+   "subline": "**Rome has fully opened the Ludus Magnus, right next to the Colosseum.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT OPENED",
+   "body": "The [[Ludus Magnus]], the biggest of ancient Rome's gladiator schools, is now **open to visitors every day** after restoration."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "HOW OLD",
+   "body": "Built under Emperor [[Domitian (AD 81-96)]]. Fighters trained and many lived here. The ruins lay buried for centuries until **1937**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "INSIDE",
+   "body": "Visitors can see foundations of a training arena that held [[3,000 people]], plus the remains of **barracks with cells**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE TUNNEL",
+   "body": "Gladiators walked to the Colosseum through an [[underground passage]]. The restoration cost about **\u20ac3.5 million**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Would you [[train like a gladiator]] for a day? Tell us below."
+  }
+ ]
+}

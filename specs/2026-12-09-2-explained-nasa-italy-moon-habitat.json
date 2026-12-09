@@ -1,0 +1,82 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 8",
+ "source": "NASA",
+ "date": "DEC 9, 2026",
+ "out": "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Italy will design NASA's Moon habitat",
+   "highlight": [
+    "Moon habitat"
+   ],
+   "subline": "**NASA signed the deal on Dec 8. Here is how it works.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE DEAL",
+   "body": "On **Dec 8**, NASA and the Italian Space Agency (ASI) signed an agreement for a [[lunar habitation module]], part of NASA's **Moon Base**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHO DOES WHAT",
+   "body": "ASI will [[design and develop]] the habitat. NASA will **integrate, launch and deliver** it to the lunar surface."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "INSIDE",
+   "body": "A pressurized module where astronauts can live for up to [[30 days]]. It has **sleeping space, food storage, life support and hygiene areas**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHY ITALY",
+   "body": "Italy was one of the **8 original signers** of the Artemis Accords in 2020. NASA intends to give ASI [[two astronaut flight opportunities]] to the Moon."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "The module is meant for the Moon's [[South Pole]] region. NASA says crew timing will follow its **regular assignment process**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Would you live on the Moon for [[30 days]]? Tell us below."
+  }
+ ]
+}

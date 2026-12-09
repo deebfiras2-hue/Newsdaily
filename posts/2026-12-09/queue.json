@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-09T07:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/1.jpg",
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/2.jpg",
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/3.jpg",
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/4.jpg",
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/5.jpg",
+    "posts/2026-12-09/CAROUSELS/1-wow-korea-bank-calendars/6.jpg"
+   ],
+   "caption": "Banks in South Korea are running out of free calendars 📅\n\nThe 5 biggest banks printed 6.06 million for 2027.\nThat is 27,000 more than last year.\nStill, some branches sold out on day one.\nMany believe a bank calendar at home brings good fortune.\nNow they are being resold online.\n\nWould you queue up for a lucky calendar? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, The Korea Times (8 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #southkorea #korea #seoul #culture #superstition #banking #goodluck #asia #funfacts",
+   "story_date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+     "published": "2026-12-08"
+    },
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/banking-finance/20261208/calendar-craze-koreans-scramble-for-bank-giveaways",
+     "published": "2026-12-08"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-09T10:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/1.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/2.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/3.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/4.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/5.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/6.jpg",
+    "posts/2026-12-09/CAROUSELS/2-explained-nasa-italy-moon-habitat/7.jpg"
+   ],
+   "caption": "Italy is going to design a home for astronauts on the Moon 🌙\n\nEXPLAINED: NASA signed a deal with the Italian Space Agency on 8 Dec.\nItaly designs the habitat. NASA launches it and delivers it to the surface.\nAstronauts could live inside for up to 30 days.\nItaly gets two astronaut flight opportunities in return.\n\nWould you live on the Moon for 30 days? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA official release (8 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #nasa #moon #moonbase #artemis #italy #space #asi #astronaut #explained",
+   "story_date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+     "published": "2026-12-08"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-09T13:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/1.jpg",
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/2.jpg",
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/3.jpg",
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/4.jpg",
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/5.jpg",
+    "posts/2026-12-09/CAROUSELS/3-goodnews-ludus-magnus/6.jpg"
+   ],
+   "caption": "You can now walk where Roman gladiators trained 🏛️\n\nRome has fully opened the Ludus Magnus next to the Colosseum.\nIt was the biggest gladiator school in the ancient city.\nBuilt under Emperor Domitian, rediscovered in 1937.\nThe restoration cost about €3.5 million.\n\nWould you train like a gladiator for a day? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, ORF (7-8 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #rome #italy #colosseum #gladiator #history #ancientrome #ludusmagnus #travel #archaeology",
+   "story_date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+     "published": "2026-12-08"
+    },
+    {
+     "outlet": "ORF",
+     "url": "https://orf.at/stories/3450371/",
+     "published": "2026-12-07"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-09T16:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/1.jpg",
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/2.jpg",
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/3.jpg",
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/4.jpg",
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/5.jpg",
+    "posts/2026-12-09/CAROUSELS/4-numbers-women-in-parliament-2026/6.jpg"
+   ],
+   "caption": "Women are still only about 1 in 4 lawmakers worldwide 🗳️\n\nIN NUMBERS (IPU, 1 Jan 2026):\n27.5% of parliament seats are held by women.\nOnly 19.9% of parliament speakers are women, down from 23.7%.\nWomen hold 22.4% of cabinet posts.\nOnly 1 in 7 countries is led by a woman (UN Women, Mar 2026).\n\nWhat would it take to reach 50%? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Inter-Parliamentary Union, UN Women (2026 data)\nPhotos: none\n\n#zoomedout #news #worldnews #women #parliament #politics #data #genderequality #ipu #unwomen #numbers #worldindata",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "IPU",
+     "url": "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains",
+     "published": "2026-03-01"
+    },
+    {
+     "outlet": "UN Women",
+     "url": "https://www.unwomen.org/en/news-stories/press-release/2026/03/only-1-in-7-countries-is-led-by-a-woman-as-global-political-power-remains-dominated-by-men",
+     "published": "2026-03-01"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-09/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "Five stories you may have missed 👀\n\nDec 9: Houthi attack damages Kingdom Tower in Riyadh, 13 injured.\nDec 8: Audi plans 12,500 more job cuts.\nDec 8: US Senate fails to block a US-Saudi nuclear deal.\nDec 8: US alleges Nvidia chip diversion to China via Megaspeed.\nDec 8: Syrians mark two years since Assad's fall.\n\nWhich story matters most to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, Reuters, Al Jazeera, ZDF (8-9 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #dailynews #recap #audi #riyadh #nvidia #syria #worldnews #news",
+   "story_date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "ZDF",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
+     "published": "2026-12-08"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
