@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 9",
+ "source": "CBS News, Al Jazeera",
+ "date": "DEC 10, 2026",
+ "out": "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Diana's 'revenge dress' sold for $7.2 million",
+   "highlight": [
+    "$7.2 million"
+   ],
+   "subline": "**A world record for any fashion garment.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE NIGHT",
+   "body": "Diana wore it on [[29 June 1994]] to a London party. The same night, Prince Charles admitted an affair on national TV."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE ESTIMATE",
+   "body": "Sotheby's expected **$150,000 to $300,000**. It sold for [[$7.2 million]] with fees, over 20 times the top estimate."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE BIDDING",
+   "body": "A [[15-minute]] bidding battle between **more than 10 collectors**. The hammer fell at $5.8 million."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE BUYER",
+   "body": "Sotheby's says it went to an [[institution]] that will preserve its history. Part of the proceeds supports **NHS Lothian Charity**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Would you pay millions for a piece of [[history]]? Tell us below."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2025 DATA",
+ "source": "Ember, via Pew Research Center",
+ "date": "DEC 10, 2026",
+ "out": "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "For the first time, renewables beat coal",
+   "highlight": [
+    "first time"
+   ],
+   "subline": "**Share of world electricity, full-year 2025.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE SHIFT",
+   "body": "[[33.8%]] of world electricity came from renewables in 2025. Coal: **33.1%**. In 2000 it was 18.7% vs 38.0%."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "SOLAR AND WIND",
+   "body": "Solar went from 0.01% in 2000 to [[8.8%]] in 2025. Wind reached **8.6%**. Together: 17%, versus under 5% in 2015."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE LEADERS",
+   "body": "[[Brazil]] runs on **86.6%** renewables. [[Canada]] 63.9%. The EU 47.9%. Pakistan passed 46.8%, ahead of fossil fuels."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE BIG ECONOMIES",
+   "body": "China [[37.0%]], United States **25.6%**, India 24.1%, Japan 23.6%. Big grids, long way to go."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which country will lead the clean-power race in [[2030]]? Tell us below."
+  }
+ ]
+}

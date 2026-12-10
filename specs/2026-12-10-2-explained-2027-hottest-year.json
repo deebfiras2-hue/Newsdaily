@@ -1,0 +1,82 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 10",
+ "source": "UK Met Office, The Guardian",
+ "date": "DEC 10, 2026",
+ "out": "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "2027 is almost certain to be the hottest year ever",
+   "highlight": [
+    "hottest year ever"
+   ],
+   "subline": "**What the Met Office forecast says, explained.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "The UK Met Office forecasts 2027 at [[1.7°C]] above the 1850-1900 average, in a range of **1.58 to 1.82°C**. It calls a new record \"virtually certain\"."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE BENCHMARK",
+   "body": "The year to beat is 2024, at about [[1.55°C]] above pre-industrial levels. It briefly pushed past the **1.5°C** mark."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHY",
+   "body": "An [[El Niño]] is the strongest in the observational record. It should peak in December-January and last until at least **March 2027**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE RULE OF THUMB",
+   "body": "Each degree of El Niño adds roughly [[0.1°C]] to the **following year's** global temperature."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT IT MEANS",
+   "body": "Even without El Niño, 2027 would still be among the [[warmest years]] on record. The El Niño boost is **temporary**. Greenhouse gases are not."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Do forecasts like this change how you think about [[the climate]]? Tell us below."
+  }
+ ]
+}

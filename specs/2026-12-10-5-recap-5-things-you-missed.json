@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 9-10",
+ "source": "Guardian, Al Jazeera, Reuters, AP",
+ "date": "DEC 10, 2026",
+ "out": "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "Colombia's president Abelardo de la Espriella says a drone aimed at his helicopter in Pasto crashed and killed [[one woman]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "The US House passed a stopgap funding bill [[344-74]] to avert a shutdown. Its fate in the **Senate** is unclear."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "Australia fined TikTok [[A$364,000]], the first penalty under its **under-16 social media ban**, for allegedly withholding documents."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "Canada unveiled its \"[[North Star]]\" foreign policy, the first in **two decades**, to be less reliant on any one partner."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 10",
+   "body": "A **humanoid robot soldier** drew crowds at China's [[Zhuhai Air Show]]. Reuters says combat use may be years away."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story matters most to [[you]]? Tell us below."
+  }
+ ]
+}

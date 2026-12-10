@@ -1,0 +1,72 @@
+{
+ "category": "DID YOU KNOW",
+ "tag": "GOOD NEWS",
+ "source": "WHO",
+ "date": "DEC 10, 2026",
+ "out": "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "35 countries have wiped out a blinding disease",
+   "highlight": [
+    "35 countries"
+   ],
+   "subline": "**WHO data, 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE DISEASE",
+   "body": "Trachoma is the world's leading [[infectious cause of blindness]]. It spreads through contact with eye and nose discharge from infected people."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE CAUSE",
+   "body": "A bacterium, **Chlamydia trachomatis**. Repeated infections can cause blindness. It is closely tied to [[poverty]] and poor access to clean water."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE PROGRESS",
+   "body": "People at risk fell from [[1.5 billion]] in 2002 to [[92 million]] in March 2026, says the **World Health Organization**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE LATEST",
+   "body": "On **2 Dec 2026** WHO validated [[Namibia]] as the 35th country to eliminate trachoma as a public health problem."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which disease would you most like to see [[eliminated]] next? Tell us below."
+  }
+ ]
+}

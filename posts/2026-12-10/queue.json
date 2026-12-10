@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-10T07:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/1.jpg",
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/2.jpg",
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/3.jpg",
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/4.jpg",
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/5.jpg",
+    "posts/2026-12-10/CAROUSELS/1-wow-diana-revenge-dress/6.jpg"
+   ],
+   "caption": "Princess Diana's 'revenge dress' just sold for $7.2 million 👗\n\nIt had been estimated at $150,000 to $300,000.\nA 15-minute bidding battle, more than 10 collectors.\nIt is a world auction record for any fashion garment.\nThe buyer is an institution that says it will preserve it.\n\nWould you pay millions for a piece of history? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: CBS News, Al Jazeera (9 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #diana #princessdiana #sothebys #fashion #royals #auction #history #fashionhistory",
+   "story_date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record",
+     "published": "2026-12-09"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-10T10:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/1.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/2.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/3.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/4.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/5.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/6.jpg",
+    "posts/2026-12-10/CAROUSELS/2-explained-2027-hottest-year/7.jpg"
+   ],
+   "caption": "Next year is forecast to be the hottest ever recorded 🌡️\n\nEXPLAINED: the UK Met Office says 2027 will average about 1.7°C above pre-industrial levels.\nThe current record is 2024, at about 1.55°C.\nThe cause: the strongest El Niño in the observational record.\nEven without it, 2027 would be among the warmest years.\n\nDoes a forecast like this worry you? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, Yahoo News UK / Met Office (10 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #climate #elniño #globalwarming #metoffice #weather #hottestyear #climatechange #explained",
+   "story_date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/met-office-almost-certain-2027-000100286.html",
+     "published": "2026-12-10"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-10T13:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/1.jpg",
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/2.jpg",
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/3.jpg",
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/4.jpg",
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/5.jpg",
+    "posts/2026-12-10/CAROUSELS/3-didyouknow-trachoma/6.jpg"
+   ],
+   "caption": "35 countries have wiped out the world's top infectious cause of blindness 👁️\n\nTrachoma put 1.5 billion people at risk in 2002.\nBy March 2026 that was 92 million.\nOn 2 Dec 2026, WHO validated Namibia as the 35th country to eliminate it as a public health problem.\n\nWhich disease should be next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: World Health Organization (2 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #health #who #goodnews #trachoma #namibia #publichealth #africa #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+     "published": "2026-12-02"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-10T16:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/1.jpg",
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/2.jpg",
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/3.jpg",
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/4.jpg",
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/5.jpg",
+    "posts/2026-12-10/CAROUSELS/4-numbers-renewables-beat-coal-2025/6.jpg"
+   ],
+   "caption": "In 2025, renewables beat coal for the first time ⚡\n\n33.8% of world electricity came from renewables.\nCoal was 33.1%.\nSolar jumped from 0.01% in 2000 to 8.8%.\nBrazil is at 86.6%. The US is at 25.6%.\n\nWhich country will lead by 2030? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Ember Yearly Electricity Data (2025), via Pew Research Center (Jul 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #energy #renewables #solar #climate #coal #ember #cleanenergy #data",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "Ember (Yearly Electricity Data) via Pew Research Center",
+     "url": "https://www.pewresearch.org/short-reads/2026/07/20/how-global-energy-production-is-changing-in-6-charts/",
+     "published": "2026-07-20"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-10T19:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-10/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 stories from the last 48 hours you may have missed 🌍\n\nDec 9: a drone attack on Colombia's president's helicopter kills a woman.\nDec 9: US House passes a stopgap bill 344-74.\nDec 9: TikTok fined in Australia.\nDec 9: Canada's new \"North Star\" foreign policy.\nDec 10: a robot soldier at China's air show.\n\nWhich story matters most to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, Al Jazeera, ABC News, Reuters, AP (9-10 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #recap #worldnews #colombia #uspolitics #australia #canada #china #tiktok",
+   "story_date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
+     "published": "2026-12-10"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
