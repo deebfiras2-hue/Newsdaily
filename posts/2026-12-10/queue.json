@@ -117,7 +117,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta code 4 / subcode 2207051: Application request limit reached (not transient); child and parent containers created, publish refused",
+   "failed_at": "2026-12-10T16:05:00Z"
   },
   {
    "id": "c5",
