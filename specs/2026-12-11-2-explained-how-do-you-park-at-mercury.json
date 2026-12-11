@@ -1,0 +1,74 @@
+{
+ "category": "EXPLAINED",
+ "tag": "SPACE",
+ "source": "ESA, Nature",
+ "date": "DEC 11, 2026",
+ "out": "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-11/src/mercury1_cover.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why did it take 8 years to reach Mercury?",
+   "highlight": [
+    "8 years"
+   ],
+   "subline": "**EXPLAINED: Europe and Japan's BepiColombo is now in orbit.**",
+   "credit": "ESA/BepiColombo/MTM (CC BY-SA 3.0 IGO)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE ARRIVAL",
+   "body": "On **21 Nov 2026** ESA and JAXA's [[BepiColombo]] entered orbit around Mercury. Only **one** spacecraft had done it before: NASA's MESSENGER in 2011."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE PROBLEM",
+   "body": "Mercury sits deep in the Sun's gravity well. Falling toward it makes you go [[faster and faster]], and to stay you must **slow down**."
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-11/src/mercury1_crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE TRICK",
+   "body": "Instead of burning huge amounts of fuel, BepiColombo used **nine flybys** of Earth, Venus and Mercury to brake with gravity, plus gentle ion engines.",
+   "credit": "ESA/BepiColombo/MTM (CC BY-SA 3.0 IGO)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "TWO FOR ONE",
+   "body": "It carries **two orbiters**. ESA's and Japan's JAXA's [[Mio]] separated around **9-10 Dec** and each now heads for its own orbit."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Mercury swings between about **430°C** by day and **-180°C** by night. Would you want to be the one to study it? Tell us below."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 9-10",
+ "source": "NBC, Guardian, Al Jazeera, NYT, Reuters, AP",
+ "date": "DEC 11, 2026",
+ "out": "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 10",
+   "body": "Gadi Eisenkot was sworn in as [[Israel's prime minister]] after winning a Knesset vote to replace **Benjamin Netanyahu**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 10",
+   "body": "Singer-songwriter **Don McLean**, famed for \"American Pie\" and \"Vincent\", has died aged [[81]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 10",
+   "body": "Prime Minister Mark Carney said Canada will create its [[first foreign spy agency]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 10",
+   "body": "Human rights lawyer **Navi Pillay** accepted the [[2026 Nobel Peace Prize]] in Oslo."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "DEC 9",
+   "body": "Scientists announced a new [[dwarf planet candidate]] beyond Neptune, found with help from **AI**, still awaiting official recognition."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories surprised you most? Tell us below."
+  }
+ ]
+}

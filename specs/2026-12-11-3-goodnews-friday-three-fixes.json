@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS FRIDAY",
+ "tag": "3 WINS",
+ "source": "FAO, UNEP, UN/WMO",
+ "date": "DEC 11, 2026",
+ "out": "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "3 global problems humanity actually fixed",
+   "highlight": [
+    "actually fixed"
+   ],
+   "subline": "**GOOD NEWS FRIDAY: three wins, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2011: A DEADLY CATTLE PLAGUE",
+   "body": "In **2011** the UN's FAO declared [[rinderpest]] eradicated. It was only the **second** disease ever wiped out, after smallpox."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2021: LEAD IN PETROL",
+   "body": "In **August 2021** the UN Environment Programme announced that [[leaded petrol]] had been phased out worldwide. Algeria was the last country to stop selling it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2022: THE OZONE LAYER",
+   "body": "The UN-backed 2022 assessment found the ozone layer is on track to recover: about [[2040]] for most of the world, **2045** over the Arctic, **2066** over Antarctica."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE PATTERN",
+   "body": "Each fix needed **countries working together**. Rules, science and patience changed the world."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which problem should we solve [[next]]? Tell us below."
+  }
+ ]
+}

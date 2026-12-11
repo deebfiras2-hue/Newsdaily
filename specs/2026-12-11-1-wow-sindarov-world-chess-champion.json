@@ -1,0 +1,73 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 10",
+ "source": "NBC News, ESPN, Arab News",
+ "date": "DEC 11, 2026",
+ "out": "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-11/src/sindarov.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "A 21-year-old just became world chess champion",
+   "highlight": [
+    "21-year-old"
+   ],
+   "subline": "**Javokhir Sindarov beat the reigning champion.**",
+   "credit": "MiroJP / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE RESULT",
+   "body": "Uzbekistan's [[Javokhir Sindarov]] beat defending champion **Gukesh Dommaraju** [[7.5-5.5]] in Geneva on **Dec 10**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE HISTORY",
+   "body": "He is the **19th** undisputed world champion and the [[first from Uzbekistan]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE ENDING",
+   "body": "He clinched the title with a draw in **Game 13**, a game early, so Gukesh had no way back."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE TWIST",
+   "body": "Gukesh won the title in **2024**. His first defence ended in [[defeat]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "A 21-year-old now sits on the chess throne. Could **you** hold your own against him for even [[10 moves]]?"
+  }
+ ]
+}

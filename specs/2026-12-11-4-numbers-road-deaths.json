@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "WHO, 2021 DATA",
+ "source": "WHO Global Status Report on Road Safety 2023",
+ "date": "DEC 11, 2026",
+ "out": "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "1.19 million people die on roads every year",
+   "highlight": [
+    "1.19 million"
+   ],
+   "subline": "**WHO data for 2021, the latest global report.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "EVERY DAY",
+   "body": "That is roughly [[3,200 people]] killed in road crashes every single day around the world."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE YOUNG",
+   "body": "Road crashes are the **leading cause of death** for people aged [[5 to 29]], according to WHO."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE GAP",
+   "body": "About [[92%]] of road deaths happen in **low- and middle-income countries**, which have around 60% of the world's vehicles."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "THE GOOD NEWS",
+   "body": "Deaths fell about [[5%]] between **2010 and 2021**, even though the number of vehicles kept growing."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What one rule would make roads safer where you live? Tell us below."
+  }
+ ]
+}

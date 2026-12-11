@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-11T07:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/1.jpg",
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/2.jpg",
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/3.jpg",
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/4.jpg",
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/5.jpg",
+    "posts/2026-12-11/CAROUSELS/1-wow-sindarov-world-chess-champion/6.jpg"
+   ],
+   "caption": "A 21-year-old just became world chess champion ♟️\n\nUzbekistan's Javokhir Sindarov beat defending champion Gukesh 7.5-5.5 in Geneva.\nHe is the 19th undisputed world champion.\nAnd the first ever from Uzbekistan.\nGukesh had held the title since 2024.\n\nCould you last 10 moves against him? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NBC News, ESPN, Arab News (10 Dec 2026)\nPhotos: Javokhir Sindarov: MiroJP / CC BY-SA 4.0\n\n#zoomedout #news #worldnews #chess #worldchampionship #sindarov #gukesh #uzbekistan #fide #chessmaster #geneva #sports",
+   "story_date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/sports/chess/uzbekistans-sindarov-beats-gukesh-become-19th-world-chess-champion-rcna613943",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "Arab News",
+     "url": "https://www.arabnews.com/sport/uzbekistans-sindarov-beats-gukesh-to-become-world-champion-3016022",
+     "published": "2026-12-10"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-11T10:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/1.jpg",
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/2.jpg",
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/3.jpg",
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/4.jpg",
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/5.jpg",
+    "posts/2026-12-11/CAROUSELS/2-explained-how-do-you-park-at-mercury/6.jpg"
+   ],
+   "caption": "Why did it take 8 years to reach Mercury? 🪐\n\nEXPLAINED: ESA and JAXA's BepiColombo entered orbit around Mercury on 21 Nov 2026.\nFalling toward the Sun makes you faster, so stopping is the hard part.\nNine gravity flybys did most of the braking.\nIts two orbiters separated around 9-10 Dec.\n\nWould you want to study Mercury up close? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ESA, Nature\nPhotos: ESA/BepiColombo/MTM / CC BY-SA 3.0 IGO\n\n#zoomedout #news #worldnews #space #mercury #bepicolombo #esa #jaxa #astronomy #planets #science #explained",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+     "published": "2026-11-21"
+    },
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03803-8",
+     "published": "2026-12"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-11T13:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/1.jpg",
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/2.jpg",
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/3.jpg",
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/4.jpg",
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/5.jpg",
+    "posts/2026-12-11/CAROUSELS/3-goodnews-friday-three-fixes/6.jpg"
+   ],
+   "caption": "3 global problems humanity actually fixed ✅\n\nGOOD NEWS FRIDAY, with dates.\n2011: rinderpest, a deadly cattle plague, declared eradicated.\n2021: leaded petrol phased out worldwide.\n2022: UN-backed assessment says the ozone layer is on track to recover.\n\nWhich problem should we solve next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: FAO, UNEP, UN/WMO Ozone Assessment 2022\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #goodnewsfriday #ozone #health #environment #progress #science #hope #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "FAO (2011 rinderpest declaration)",
+     "url": "https://www.fao.org",
+     "published": "2011"
+    },
+    {
+     "outlet": "UNEP (2021 leaded petrol)",
+     "url": "https://www.unep.org",
+     "published": "2021"
+    },
+    {
+     "outlet": "UN/WMO Ozone Assessment",
+     "url": "https://www.wmo.int",
+     "published": "2022"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-11T16:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/1.jpg",
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/2.jpg",
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/3.jpg",
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/4.jpg",
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/5.jpg",
+    "posts/2026-12-11/CAROUSELS/4-numbers-road-deaths/6.jpg"
+   ],
+   "caption": "1.19 million people die on roads every year 🚗\n\nWHO data for 2021, the latest global report.\nThat is about 3,200 deaths every day.\nRoad crashes are the top killer of people aged 5 to 29.\nAbout 92% of deaths are in low- and middle-income countries.\nDeaths fell about 5% from 2010 to 2021.\n\nWhat one rule would make roads safer where you live? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: WHO Global Status Report on Road Safety 2023 (data year 2021)\nPhotos: none\n\n#zoomedout #news #worldnews #roadsafety #who #statistics #worldinnumbers #data #cars #traffic #health #safety",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/publications/i/item/9789240086517",
+     "published": "2023-12"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-11T19:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-11/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 stories from the last 48 hours you may have missed 🌍\n\nDec 10: Gadi Eisenkot sworn in as Israel's prime minister.\nDec 10: singer Don McLean, of \"American Pie\", dies at 81.\nDec 10: Canada to create its first foreign spy agency.\nDec 10: Navi Pillay accepts the Nobel Peace Prize.\nDec 9: new dwarf planet candidate found with AI help.\n\nWhich story surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NBC News, The Guardian, Al Jazeera, NYT, Reuters, AP (9-10 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #recap #israel #donmclean #canada #nobelpeaceprize #dwarfplanet #ai",
+   "story_date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/rss",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com",
+     "published": "2026-12-10"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
