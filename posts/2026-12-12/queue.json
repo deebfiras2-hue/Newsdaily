@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-12T07:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/1.jpg",
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/2.jpg",
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/3.jpg",
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/4.jpg",
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/5.jpg",
+    "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies/6.jpg"
+   ],
+   "caption": "The monkey who hugged a plush toy has died 💔\n\nPunch, the baby Japanese macaque from Ichikawa City Zoo near Tokyo, died on Dec 11.\nHe was about 16 months old.\nHe went viral clinging to a stuffed orangutan after his mother abandoned him.\nThe cause of death is still under investigation.\n\nWhat did Punch mean to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ABC News, CBC, SFGate (11 Dec 2026)\nPhotos: Daiei Onoguchi / CC BY-SA 4.0\n\n#zoomedout #news #worldnews #punch #punchthemonkey #ichikawazoo #japan #macaque #monkey #animals #viral",
+   "story_date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/International/punch-monkey-dies-japan-zoo-treated-suspected-parasitic/story?id=138841153",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "CBC",
+     "url": "https://www.cbc.ca/news/world/punch-the-monkey-died-9.7457128",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "SFGate",
+     "url": "https://www.sfgate.com/news/article/punch-monkey-death-22576702.php",
+     "published": "2026-12-11"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-12T10:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/1.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/2.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/3.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/4.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/5.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/6.jpg",
+    "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator/7.jpg"
+   ],
+   "caption": "A cyclone formed where cyclones almost never do 🌀\n\nOn Dec 7, Cyclone Bertrand reached major-hurricane strength just over 500 km south of the equator.\nThat makes it the northernmost storm of its strength ever recorded in the Southern Hemisphere.\nThe reason it is so rare: the Coriolis effect that makes storms spin almost vanishes near the equator.\nAnother storm, Kaani, was spinning just north of it at the same time.\n\nDid you know weather could act differently at the equator? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (11 Dec 2026), Met Office (7 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #cyclone #bertrand #weather #climate #science #equator #indianocean #explained",
+   "story_date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "Met Office",
+     "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-weather-patterns-christmas-prospects-and-rare-tropical-storms",
+     "published": "2026-12-07"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-12T13:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/1.jpg",
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/2.jpg",
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/3.jpg",
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/4.jpg",
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/5.jpg",
+    "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back/6.jpg"
+   ],
+   "caption": "Two animals we nearly lost are coming back 🐋\n\nIn its December 2026 Red List update, the IUCN moved the sei whale from Endangered to Vulnerable.\nAbout 45,000 mature adults remain, up from roughly 15,000 in the 1970s.\nThe Arabian oryx, once extinct in the wild, is now Near Threatened.\nBut it is not all good: 44% of freshwater molluscs assessed face extinction risk.\n\nWhich species should recover next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: IUCN Red List update, December 2026\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #conservation #whales #seiwhale #arabianoryx #iucn #wildlife #nature",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "IUCN",
+     "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+     "published": "2026-12-03"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-12T16:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/1.jpg",
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/2.jpg",
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/3.jpg",
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/4.jpg",
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/5.jpg",
+    "posts/2026-12-12/CAROUSELS/4-numbers-people-offline/6.jpg"
+   ],
+   "caption": "2.2 billion people are still offline 🌐\n\nITU data for 2025: about 6 billion people use the internet, roughly three-quarters of humanity.\nIn high-income countries 94% are online.\nIn low-income countries it is only 23%.\n96% of people who are offline live in low- and middle-income countries.\n\nWhat would you lose first if you were offline for a month? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ITU, Measuring digital development: Facts and Figures 2025 (17 Nov 2025)\nPhotos: none\n\n#zoomedout #news #worldnews #numbers #data #internet #itu #digitaldivide #technology #worldindata #connectivity",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ITU",
+     "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+     "published": "2025-11-17"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-12T19:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed in the last 48 hours 🗞️\n\nDec 11-12: Joshua beat Fury by majority decision in Cardiff.\nDec 11: the US Senate passed a three-month funding bill, averting a shutdown.\nDec 11: Maryland declared an emergency over cyberattacks.\nDec 11: Trump said Putin agreed to holiday ceasefires in Ukraine.\nDec 11: Netflix reportedly won US rights to the 2030 and 2034 World Cups.\n\nWhich story will matter most a year from now? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, NPR, ABC News, AP, CNBC, CTV (11-12 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #joshua #tyson #fury #boxing #shutdown #maryland #cybersecurity #ukraine #netflix #worldcup",
+   "story_date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/sci-tech/article/maryland-becomes-first-us-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+     "published": "2026-12-11"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

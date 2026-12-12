@@ -1,0 +1,82 @@
+{
+ "category": "EXPLAINED",
+ "tag": "THE SCIENCE",
+ "source": "Guardian, Met Office",
+ "out": "posts/2026-12-12/CAROUSELS/2-explained-cyclone-near-equator",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "headline": "The cyclone that shouldn't exist",
+   "highlight": [
+    "shouldn't exist"
+   ],
+   "subline": "**Why Bertrand broke a weather record.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On Dec 7, Cyclone **Bertrand** hit major-hurricane strength just over [[500 km]] south of the equator, says the **Met Office**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT'S SO RARE",
+   "body": "Storms spin because of the **Coriolis effect**, from Earth's rotation. Near the equator it almost vanishes, so cyclones [[rarely form there]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RECORD",
+   "body": "Bertrand became the [[northernmost]] storm of its strength ever recorded in the **Southern Hemisphere**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TWIST",
+   "body": "Another storm, Cyclone **Kaani**, was spinning at the same time just [[north]] of the equator, in the opposite direction."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY NOW",
+   "body": "Scientists point to an unusually **active burst of thunderstorms** and favourable winds over the Indian Ocean. No major damage was reported."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Did you know weather could act differently at the equator? Tell us below."
+  }
+ ],
+ "date": "DEC 12, 2026"
+}

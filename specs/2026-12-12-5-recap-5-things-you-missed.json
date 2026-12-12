@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 11-12",
+ "source": "NPR, ABC, AP, Al Jazeera, CNBC",
+ "out": "posts/2026-12-12/CAROUSELS/5-recap-5-things-you-missed",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 11-12",
+   "body": "**Anthony Joshua** beat **Tyson Fury** by [[majority decision]] in Cardiff. Scorecards: 116-112, 116-112, 114-114."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 11",
+   "body": "The US Senate passed a [[three-month funding bill]], averting a **government shutdown**. It now goes to the President."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 11",
+   "body": "**Maryland** became the first state to declare an [[emergency over cyberattacks]] on government agencies."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 11",
+   "body": "**Trump** said **Putin** agreed to [[holiday ceasefires]] in Ukraine. Zelenskyy backs the idea; the exact dates are unclear."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 11",
+   "body": "**Netflix** reportedly won US rights to the [[2030 and 2034]] men's World Cups, beating Fox and Amazon. Not yet officially confirmed."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story will matter most a year from now? Tell us below."
+  }
+ ],
+ "date": "DEC 12, 2026"
+}

@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "IUCN, DEC 2026",
+ "source": "IUCN Red List",
+ "out": "posts/2026-12-12/CAROUSELS/3-evergreen-species-bouncing-back",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "Two animals we nearly lost are bouncing back",
+   "highlight": [
+    "bouncing back"
+   ],
+   "subline": "**IUCN Red List update, December 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SEI WHALE",
+   "body": "Upgraded from Endangered to [[Vulnerable]]. About **45,000** mature adults today, up from roughly [[15,000]] in the 1970s."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE ARABIAN ORYX",
+   "body": "Once **extinct in the wild** in the 1970s. Now listed [[Near Threatened]], thanks to reintroduction programmes."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT WORKED",
+   "body": "Commercial whaling in the North Pacific **stopped in 1975**. Oryx were [[reintroduced]] to the wild. **Conservation works.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Sei whales are still **50 to 70% below** their 1956 numbers. And **44%** of freshwater molluscs assessed face extinction risk."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which species would you most like to see recover next? Tell us below."
+  }
+ ],
+ "date": "DEC 12, 2026"
+}

@@ -1,0 +1,75 @@
+{
+ "category": "TRENDING",
+ "tag": "DEC 11",
+ "source": "ABC News, CBC, SFGate",
+ "out": "posts/2026-12-12/CAROUSELS/1-wow-punch-the-monkey-dies",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-12/src/punch1.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Punch, the monkey who hugged a plush, has died",
+   "highlight": [
+    "has died"
+   ],
+   "subline": "**Ichikawa City Zoo, Japan. Dec 11.**",
+   "credit": "Daiei Onoguchi / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-12/src/punch2.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO WAS PUNCH?",
+   "body": "A baby **Japanese macaque** born in [[July 2025]] at Ichikawa City Zoo near Tokyo. His mother **abandoned him**.",
+   "credit": "Daiei Onoguchi / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-12/src/punch1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "kicker": "WHY THE WORLD KNEW HIM",
+   "body": "Videos of Punch **clinging to a stuffed orangutan** went viral. The world fell for the [[lonely little monkey]].",
+   "credit": "Daiei Onoguchi / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Punch died at [[12:10 pm]] on Dec 11 in the zoo's animal hospital. He had been treated for a **suspected parasitic infection**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "The cause of death is **still under investigation**, the mayor said. Punch was about [[16 months]] old."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What did Punch and his plush mean to you? Tell us below."
+  }
+ ],
+ "date": "DEC 12, 2026"
+}
