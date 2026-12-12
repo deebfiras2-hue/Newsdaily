@@ -34,7 +34,8 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta OAuthException code 4 / subcode 2207051: Application request limit reached (media_publish); container 18136297534750849 created and FINISHED"
   },
   {
    "id": "c2",
