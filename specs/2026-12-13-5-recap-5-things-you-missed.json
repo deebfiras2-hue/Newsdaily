@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 12",
+ "source": "Reuters, BBC, AP, Al Jazeera, Guardian, NBC",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, all from Dec 12.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 12",
+   "body": "Blasts at an **explosives factory near Belgrade, Serbia** killed [[11 people]] and injured more than **1,700**. Sabotage has not been ruled out."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 12",
+   "body": "Belgium's Prime Minister **Bart De Wever resigned** after failing to agree a cost-cutting budget. The [[government collapsed]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 12",
+   "body": "Catalan separatist leader **Carles Puigdemont** returned to Spain after [[nine years in exile]]. He vowed to revive the independence drive."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 12",
+   "body": "**Canada and India** concluded trade talks. Carney said tariffs will be cut or removed on [[over 95%]] of trade."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 12",
+   "body": "**Trump signed** a short-term funding bill, averting a [[US government shutdown]]. The next deadline is in March."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story surprised you most? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed",
+ "date": "DEC 13, 2026"
+}

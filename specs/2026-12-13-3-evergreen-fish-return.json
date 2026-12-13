@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "STUDY",
+ "source": "Queen Mary University of London, Journal of Applied Ecology",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "England's rivers are getting better for fish",
+   "highlight": [
+    "better"
+   ],
+   "subline": "**Study of 2,590 sites, 2000-2023.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE STUDY",
+   "body": "Researchers at **Queen Mary University of London** analysed Environment Agency surveys from [[2,590 sites]] between 2000 and 2023."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GOOD NEWS",
+   "body": "Native fish **increased overall**. Herring, minnow and common goby gained the most. [[Invasive fish declined]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Earlier research has linked more fish species to [[better wastewater treatment]]. Cleaner rivers can bring life back."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Not everyone is winning. **Atlantic salmon** and **European eel** are still [[declining]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Is there a river near you that has changed? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return",
+ "date": "DEC 13, 2026"
+}

@@ -1,0 +1,72 @@
+{
+ "category": "TRENDING",
+ "tag": "DEC 11",
+ "source": "BBC, Guardian, CNN, ABC News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The world's oldest person has died at 117",
+   "highlight": [
+    "died at 117"
+   ],
+   "subline": "**Ethel Caterham, UK. Died Dec 10, announced Dec 11.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO SHE WAS",
+   "body": "Born on [[21 August 1909]] in England. The **oldest person in the world** since April 2025 and the oldest Briton ever recorded."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A LIFE ACROSS ERAS",
+   "body": "She lived through [[two world wars]] and **six monarchs**. She survived COVID-19 at **110**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HER SECRET",
+   "body": "She credited her long life partly to a [[positive mental attitude]]. In 2025 her tip was simple: **never argue**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "She died **peacefully in her sleep** at her care home in Surrey, aged [[117 years and 111 days]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO IS NEXT",
+   "body": "The title passes to American [[Naomi Whitehead]], aged **116**."
+  }
+ ],
+ "out": "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies",
+ "date": "DEC 13, 2026"
+}

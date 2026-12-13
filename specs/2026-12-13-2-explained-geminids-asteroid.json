@@ -1,0 +1,75 @@
+{
+ "category": "EXPLAINED",
+ "tag": "PEAKS TONIGHT",
+ "source": "NASA, NPR, EarthSky, Space.com",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-13/src/geminid1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "Tonight's meteor shower comes from an asteroid",
+   "highlight": [
+    "an asteroid"
+   ],
+   "subline": "**Geminids peak overnight Dec 13-14.**",
+   "credit": "KPNO/NOIRLab/NSF/AURA/R. Sparks / CC BY 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-13/src/geminid1.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "kicker": "WHAT IT IS",
+   "body": "The **Geminids** are a yearly meteor shower. They are active from [[Dec 4 to Dec 17]] and peak overnight on **Dec 13-14**.",
+   "credit": "KPNO/NOIRLab/NSF/AURA/R. Sparks / CC BY 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-13/src/geminid1.jpg",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "kicker": "WHERE THEY COME FROM",
+   "body": "Most showers come from comets. The Geminids come from an [[asteroid]] called **3200 Phaethon**. Earth passes through its trail of rock dust.",
+   "credit": "KPNO/NOIRLab/NSF/AURA/R. Sparks / CC BY 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW MANY",
+   "body": "Under dark skies NASA expects [[40 to 50 meteors an hour]], up to **120** in perfect conditions. City lights hide the faint ones."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW TO WATCH",
+   "body": "No telescope needed. Get away from city lights and look up from about **9 pm** until dawn. Best around [[2 am]] local time. Fewer are visible in the Southern Hemisphere."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Will you be outside tonight? Tell us where you are watching from."
+  }
+ ],
+ "out": "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid",
+ "date": "DEC 13, 2026"
+}

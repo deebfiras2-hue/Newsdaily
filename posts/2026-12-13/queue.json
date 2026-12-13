@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-13T07:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/1.jpg",
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/2.jpg",
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/3.jpg",
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/4.jpg",
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/5.jpg",
+    "posts/2026-12-13/CAROUSELS/1-wow-oldest-person-dies/6.jpg"
+   ],
+   "caption": "The world's oldest person has died at 117 💔\n\nEthel Caterham died peacefully in her sleep on Dec 10 in Surrey, England.\nShe was born in 1909.\nShe lived through two world wars and six monarchs.\nThe title now passes to American Naomi Whitehead, 116.\n\nWhat do you think is the secret to a long life? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: BBC, The Guardian, CNN, ABC News (11-12 Dec 2026)\n\n#zoomedout #news #worldnews #ethelcaterham #oldestperson #longevity #uk #supercentenarian #guinnessworldrecords #history",
+   "story_date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "published": "2026-12-11"
+    },
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.go.com",
+     "published": "2026-12-12"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-13T10:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/1.jpg",
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/2.jpg",
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/3.jpg",
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/4.jpg",
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/5.jpg",
+    "posts/2026-12-13/CAROUSELS/2-explained-geminids-asteroid/6.jpg"
+   ],
+   "caption": "Tonight's meteor shower comes from an asteroid, not a comet ☄️\n\nThe Geminids peak overnight on Dec 13-14.\nThey come from the asteroid 3200 Phaethon.\nUnder dark skies NASA expects 40 to 50 meteors an hour.\nNo telescope needed. Best around 2 am local time.\n\nWill you be watching tonight? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA, NPR, EarthSky, Space.com\nPhotos: KPNO/NOIRLab/NSF/AURA/R. Sparks / CC BY 4.0\n\n#zoomedout #news #worldnews #geminids #meteorshower #space #astronomy #nasa #stargazing #shootingstars #science",
+   "story_date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+     "published": "2026-12-08"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-13T13:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/1.jpg",
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/2.jpg",
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/3.jpg",
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/4.jpg",
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/5.jpg",
+    "posts/2026-12-13/CAROUSELS/3-evergreen-fish-return/6.jpg"
+   ],
+   "caption": "Good news for England's rivers 🐟\n\nResearchers analysed fish surveys from 2,590 sites between 2000 and 2023.\nNative fish increased overall.\nInvasive fish declined.\nBut Atlantic salmon and European eel are still falling.\n\nHave you seen a river near you change? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Queen Mary University of London, Journal of Applied Ecology\n\n#zoomedout #news #worldnews #goodnews #rivers #fish #england #nature #conservation #wildlife #environment",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "Queen Mary University of London",
+     "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/fish-diversity-in-english-rivers-has-improved-survey-suggests.html",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-13T16:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/1.jpg",
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/2.jpg",
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/3.jpg",
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/4.jpg",
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/5.jpg",
+    "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024/6.jpg"
+   ],
+   "caption": "673 million people faced hunger in 2024.\n\nThat is about 8.2% of the world, or 1 in 12 people.\nIn 2023 it was 8.5%.\nIn Africa it was over 20% of the population.\nThe UN report's estimate range is 638 to 720 million.\n\nWhat would you do first to fix it? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: FAO / UN, The State of Food Security and Nutrition in the World 2025 (2024 data)\n\n#zoomedout #news #worldnews #hunger #un #fao #globalhealth #development #data #worldinnumbers #africa",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "FAO / UN SOFI 2025",
+     "url": "https://www.fao.org/newsroom/detail/global-hunger-declines--but-rises-in-africa-and-western-asia--un-report/en",
+     "published": "2025-07-28"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-13T19:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-13/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed in the last 48 hours 🌍\n\nDec 12: Blasts at a Serbian explosives factory killed 11.\nDec 12: Belgium's prime minister resigned.\nDec 12: Puigdemont returned to Spain after nine years.\nDec 12: Canada and India concluded trade talks.\nDec 12: Trump signed a bill averting a US shutdown.\n\nWhich one surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Reuters, BBC, AP, Al Jazeera, The Guardian, NBC News (12 Dec 2026)\n\n#zoomedout #news #worldnews #serbia #belgium #catalonia #canada #india #shutdown #dailynews",
+   "story_date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "AP News",
+     "url": "https://apnews.com",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com",
+     "published": "2026-12-12"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com",
+     "published": "2026-12-12"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

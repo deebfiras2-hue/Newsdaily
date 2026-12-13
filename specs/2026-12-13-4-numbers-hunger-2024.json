@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN SOFI, 2024 DATA",
+ "source": "FAO / UN, SOFI 2025 report",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "673 million people faced hunger in 2024",
+   "highlight": [
+    "673 million"
+   ],
+   "subline": "**UN SOFI report, 2024 data.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE BIG NUMBER",
+   "body": "About [[8.2%]] of the world, roughly **1 in 12 people**, faced hunger in 2024. In 2023 it was 8.5%."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DIVIDE",
+   "body": "In **Africa**, [[307 million]] people faced hunger, over 20% of the population. In **Asia**, 323 million, or 6.7%."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW SURE ARE WE?",
+   "body": "The report's estimate range is [[638 to 720 million]] people. Hunger numbers are hard to measure exactly."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "LOOKING AHEAD",
+   "body": "If current trends continue, about [[512 million]] people could still be chronically undernourished by **2030**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Where do you think the world should act first? Tell us below."
+  }
+ ],
+ "out": "posts/2026-12-13/CAROUSELS/4-numbers-hunger-2024",
+ "date": "DEC 13, 2026"
+}
