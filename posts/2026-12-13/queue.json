@@ -39,9 +39,11 @@
     }
    ],
    "verified": true,
-   "status": "failed",
-   "error": "Meta OAuth code 4 \"Application request limit reached\" (subcode 2207051, not transient) at media_publish; container created and FINISHED but not published",
-   "failed_at": "2026-12-13T07:03:54Z"
+   "status": "posted",
+   "media_id": "18098980199443309",
+   "posted_at": "2026-12-13T07:03:46Z",
+   "permalink": "https://www.instagram.com/p/Dg4TGugFAQ2/",
+   "note": "earlier runs logged media_publish errors; post verified live via media listing"
   },
   {
    "id": "c2",
@@ -71,9 +73,11 @@
     }
    ],
    "verified": true,
-   "status": "failed",
-   "error": "Meta OAuth code 4 \"Application request limit reached\" (subcode 2207051, not transient) at media_publish; container created and FINISHED but not published",
-   "failed_at": "2026-12-13T10:03:00Z"
+   "status": "posted",
+   "media_id": "18025648772952343",
+   "posted_at": "2026-12-13T10:03:26Z",
+   "permalink": "https://www.instagram.com/p/Dg4nqlcDKh1/",
+   "note": "earlier runs logged media_publish errors; post verified live via media listing"
   },
   {
    "id": "c3",
@@ -98,9 +102,11 @@
     }
    ],
    "verified": true,
-   "status": "failed",
-   "error": "Meta OAuth code 4 \"Application request limit reached\" (subcode 2207051, not transient) at media_publish; container created and FINISHED but not published",
-   "failed_at": "2026-12-13T13:03:00Z"
+   "status": "posted",
+   "media_id": "18123494092985520",
+   "posted_at": "2026-12-13T13:03:26Z",
+   "permalink": "https://www.instagram.com/p/Dg48QQZjGF6/",
+   "note": "earlier runs logged media_publish errors; post verified live via media listing"
   },
   {
    "id": "c4",
@@ -125,7 +131,11 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "posted",
+   "media_id": "18061547183576932",
+   "posted_at": "2026-12-13T16:05:58Z",
+   "permalink": "https://www.instagram.com/p/Dg5RJNhDPyH/",
+   "note": "media_publish returned 'Application request limit reached' but post is live; verified via media listing"
   },
   {
    "id": "c5",
