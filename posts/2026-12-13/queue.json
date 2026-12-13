@@ -181,7 +181,11 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "posted",
+   "media_id": "18079461458738016",
+   "posted_at": "2026-12-13T19:03:42Z",
+   "permalink": "https://www.instagram.com/p/Dg5lflRjKCg/",
+   "note": "media_publish returned 'Application request limit reached' but post is live; verified via media listing"
   }
  ]
 }
