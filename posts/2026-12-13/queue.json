@@ -39,7 +39,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta OAuth code 4 \"Application request limit reached\" (subcode 2207051, not transient) at media_publish; container created and FINISHED but not published",
+   "failed_at": "2026-12-13T07:03:54Z"
   },
   {
    "id": "c2",
