@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-14T07:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/1.jpg",
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/2.jpg",
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/3.jpg",
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/4.jpg",
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/5.jpg",
+    "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants/6.jpg"
+   ],
+   "caption": "Elephants helped hunt an escaped tiger in India 🐘🐅\n\nA 12-year-old male tiger escaped from a rescue centre at Chennai's Arignar Anna Zoological Park on Dec 5.\nTeams used thermal drones, trained elephants and live bait.\nIt was darted and caught on Dec 13, after eight days.\nOfficials say it is in good health.\n\nWould you have trusted the elephants? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, DW, NBC News (13 Dec 2026)\nPhotos: Joselodos / CC0 (generic tiger photo)\n\n#zoomedout #news #worldnews #tiger #india #chennai #elephants #wildlife #drones #animals",
+   "story_date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search",
+     "published": "2026-12-13"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086",
+     "published": "2026-12-13"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/escaped-tiger-captured-india-8-day-search-utilized-drones-elephants-rcna614285",
+     "published": "2026-12-13"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "monday-map",
+   "time_utc": "2026-12-14T10:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/1.jpg",
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/2.jpg",
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/3.jpg",
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/4.jpg",
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/5.jpg",
+    "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman/6.jpg"
+   ],
+   "caption": "Chad: 6 babies per woman. South Korea: under 1.\n\nWorld Bank data for 2024 (UN Population Division estimates).\nHighest: Chad 6.03, Somalia 6.01, DR Congo 5.98.\nLowest: South Korea 0.75, Singapore 0.97, Ukraine 0.99.\nThe world average fell from 2.73 in 2000 to 2.19.\n\nIs your country above or below 2.1? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: World Bank, fertility rate (births per woman), 2024\nPhotos: none\n\n#zoomedout #news #worldnews #mondaymap #population #fertility #demographics #worldbank #southkorea #chad",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "World Bank",
+     "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+     "published": "2024 data"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-14T13:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/1.jpg",
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/2.jpg",
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/3.jpg",
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/4.jpg",
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/5.jpg",
+    "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines/6.jpg"
+   ],
+   "caption": "Somalia's national airline is flying again after 35 years ✈️\n\nThree Somali Airlines planes landed in Mogadishu on Dec 13 for the relaunch.\nThe airline stopped flying in 1991.\nIt starts with two aircraft: a Dash 8-400 and a Boeing 737-400.\nMany staff were not yet born when it last flew.\n\nWhat would make you trust a brand new airline? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, DW (13 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #somalia #mogadishu #aviation #airline #africa #comeback",
+   "story_date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
+     "published": "2026-12-13"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189",
+     "published": "2026-12-13"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-14T16:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/1.jpg",
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/2.jpg",
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/3.jpg",
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/4.jpg",
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/5.jpg",
+    "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap/6.jpg"
+   ],
+   "caption": "A baby born in Nigeria is expected to live almost 30 fewer years than one in Switzerland.\n\nLife expectancy at birth in 2024 (World Bank, UN estimates):\nSwitzerland 84.4 years. Nigeria 54.6 years.\nThe world average is 73.5, up from 50.9 in 1960.\nChad, Central African Republic, South Sudan and Lesotho are also under 58.\n\nWhat do you think matters most for living longer? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: World Bank, life expectancy at birth, 2024\nPhotos: none\n\n#zoomedout #news #worldnews #lifeexpectancy #worldbank #nigeria #switzerland #health #data #globaldevelopment",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "World Bank",
+     "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+     "published": "2024 data"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-14T19:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed in the last 48 hours 🌍\n\nDec 14: an earthquake in Gansu, China killed at least 39 people.\nDec 14: a global Microsoft cloud outage led IndiGo to cancel 250+ flights.\nDec 13: Pope Leo XIV named his first 7 cardinals.\nDec 13: Italy beat Spain 3-1 to win the under-17 World Cup.\nDec 14: former Canadian PM Paul Martin died at 88.\n\nWhich one surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, BBC, CNBC, Bloomberg, PBS, DW, Fox Sports/AP (13-14 Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #recap #china #earthquake #microsoft #pope #italy #paulmartin",
+   "story_date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+     "published": "2026-12-14"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news",
+     "published": "2026-12-14"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+     "published": "2026-12-14"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage",
+     "published": "2026-12-14"
+    },
+    {
+     "outlet": "PBS",
+     "url": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
+     "published": "2026-12-13"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320",
+     "published": "2026-12-13"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+     "published": "2026-12-14"
+    },
+    {
+     "outlet": "Fox Sports (AP)",
+     "url": "https://www.foxsports.com/stories/soccer/italy-tastes-rare-world-cup-success-by-beating-spain-to-take-under17-title",
+     "published": "2026-12-14"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

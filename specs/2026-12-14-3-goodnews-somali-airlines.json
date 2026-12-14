@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 13",
+ "source": "Al Jazeera, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "Somalia's airline is flying again after 35 years",
+   "highlight": [
+    "35 years"
+   ],
+   "subline": "**Mogadishu, Dec 13.** Three Somali Airlines planes landed."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RETURN",
+   "body": "On [[Dec 13]], three Somali Airlines aircraft landed at **Aden Adde International Airport** in Mogadishu to mark the relaunch."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT STOPPED",
+   "body": "The national airline stopped flying in [[1991]], the year Somalia's central government collapsed and **decades of conflict** began."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A NEW GENERATION",
+   "body": "Staff wore new blue uniforms. Many were **not yet born** when the airline last flew, Al Jazeera reported."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE START",
+   "body": "It will begin with [[two aircraft]]: a **Dash 8-400** and a **Boeing 737-400**. Somali businesses invested in the revival."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What is one thing that would make you trust a brand new airline? Tell us below."
+  }
+ ],
+ "date": "DEC 14, 2026",
+ "out": "posts/2026-12-14/CAROUSELS/3-goodnews-somali-airlines"
+}

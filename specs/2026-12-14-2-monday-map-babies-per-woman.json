@@ -1,0 +1,128 @@
+{
+ "category": "MONDAY MAP",
+ "tag": "WORLD BANK, 2024",
+ "source": "World Bank (UN Population Division), fertility rate 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "6 babies per woman vs less than 1",
+   "highlight": [
+    "less than 1"
+   ],
+   "subline": "**Fertility rate by country, 2024.** Ranked, highest to lowest."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "HIGHEST \u00b7 BIRTHS PER WOMAN",
+   "body": "",
+   "rows": [
+    [
+     "1. Chad",
+     "6.03",
+     1.0,
+     true
+    ],
+    [
+     "2. Somalia",
+     "6.01",
+     0.9975116124751162,
+     false
+    ],
+    [
+     "3. DR Congo",
+     "5.98",
+     0.9922030524220306,
+     false
+    ],
+    [
+     "4. Central African Rep.",
+     "5.95",
+     0.9877239548772395,
+     false
+    ],
+    [
+     "5. Niger",
+     "5.94",
+     0.98457199734572,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "LOWEST \u00b7 BIRTHS PER WOMAN",
+   "body": "",
+   "rows": [
+    [
+     "1. South Korea",
+     "0.75",
+     0.12408759124087593,
+     true
+    ],
+    [
+     "2. Singapore",
+     "0.97",
+     0.16091572660915726,
+     false
+    ],
+    [
+     "3. Ukraine",
+     "0.99",
+     0.1639017916390179,
+     false
+    ],
+    [
+     "4. Malta",
+     "1.01",
+     0.1675514266755143,
+     false
+    ],
+    [
+     "5. China",
+     "1.01",
+     0.16804910418049104,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE WORLD",
+   "body": "The global average fell from [[2.73 in 2000]] to **2.19 in 2024**. Nigeria is at **4.38**, India **1.96**, the US **1.63**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "About **2.1** keeps a population stable without migration. Territories like [[Macao (0.58)]] and Hong Kong (0.84) are lower still, and are not ranked here."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Is your country above or below 2.1? Tell us below."
+  }
+ ],
+ "date": "DEC 14, 2026",
+ "out": "posts/2026-12-14/CAROUSELS/2-monday-map-babies-per-woman"
+}

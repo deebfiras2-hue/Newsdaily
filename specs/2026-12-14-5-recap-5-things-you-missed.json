@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 13-14",
+ "source": "Al Jazeera, BBC, CNBC, Bloomberg, PBS, DW, AP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, all from Dec 13-14.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "An earthquake in **Gansu, northwest China** killed at least [[39 people]], state media reported. Rescuers searched for people trapped."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "A global **Microsoft cloud outage** disrupted India's biggest airline. **IndiGo** cancelled more than [[250 flights]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 13",
+   "body": "**Pope Leo XIV** named his first [[7 new cardinals]], including the archbishops of **New York, Paris and Westminster**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 13",
+   "body": "**Italy beat Spain 3-1** in Qatar to win the under-17 World Cup, its [[first title]] in the tournament."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "Former Canadian Prime Minister **Paul Martin** has died at [[88]]. He helped create the **G20** forum."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 14, 2026",
+ "out": "posts/2026-12-14/CAROUSELS/5-recap-5-things-you-missed"
+}

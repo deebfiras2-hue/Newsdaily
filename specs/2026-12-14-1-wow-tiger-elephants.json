@@ -1,0 +1,73 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 13",
+ "source": "Al Jazeera, DW, NBC News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-14/src/tiger.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "Elephants helped hunt an escaped tiger",
+   "highlight": [
+    "Elephants"
+   ],
+   "subline": "**Chennai, India. Caught alive on Dec 13, after 8 days.**",
+   "credit": "Generic tiger photo: Joselodos / CC0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE ESCAPE",
+   "body": "On [[Dec 5]], a **12-year-old male tiger** escaped from a wildlife rescue centre at Chennai's **Arignar Anna Zoological Park**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE HUNT",
+   "body": "Teams used [[thermal drones]], **trained elephants** and live animal bait. Nearby schools were closed."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "CLOSE CALL",
+   "body": "On Friday a tranquiliser dart hit it, but the tiger [[got away again]]. On Sunday rescuers **darted and caught it**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NOW",
+   "body": "It is under vet care and officials say it is [[in good health]]. Security at the centre will be **fully upgraded**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Drones, elephants or something else: what would you have used? Tell us below."
+  }
+ ],
+ "date": "DEC 14, 2026",
+ "out": "posts/2026-12-14/CAROUSELS/1-wow-tiger-elephants"
+}

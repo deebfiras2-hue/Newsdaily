@@ -1,0 +1,106 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "WORLD BANK, 2024",
+ "source": "World Bank (UN Population Division), life expectancy at birth 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "Born in Nigeria or Switzerland: a 30-year gap",
+   "highlight": [
+    "30-year gap"
+   ],
+   "subline": "**Life expectancy at birth, 2024 data.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GAP",
+   "body": "In **Switzerland**, life expectancy at birth is [[84.4 years]]. In **Nigeria**, it is [[54.6 years]]. That is a gap of **29.8 years**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "YEARS AT BIRTH \u00b7 2024",
+   "body": "",
+   "rows": [
+    [
+     "Japan",
+     "84.0",
+     0.9337371273712733,
+     false
+    ],
+    [
+     "United Kingdom",
+     "81.4",
+     0.9042983739837399,
+     false
+    ],
+    [
+     "United States",
+     "78.9",
+     0.8765582655826555,
+     false
+    ],
+    [
+     "China",
+     "78.0",
+     0.8668555555555555,
+     false
+    ],
+    [
+     "India",
+     "72.2",
+     0.802611111111111,
+     false
+    ],
+    [
+     "Nigeria",
+     "54.6",
+     0.6070555555555556,
+     true
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE WORLD",
+   "body": "The global average is [[73.5 years]], up from **50.9 in 1960**. That is more than **22 extra years** in one lifetime."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE LOWEST",
+   "body": "Chad (**55.2**), Central African Republic (**57.7**), South Sudan (**57.7**) and Lesotho (**57.8**) are also [[under 58]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What do you think matters most for living longer? Tell us below."
+  }
+ ],
+ "date": "DEC 14, 2026",
+ "out": "posts/2026-12-14/CAROUSELS/4-numbers-life-expectancy-gap"
+}
