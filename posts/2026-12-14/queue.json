@@ -93,7 +93,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta: Application request limit reached (code 4, subcode 2207051, is_transient false) at publish step; container 18136805977750849 was FINISHED",
+   "failed_at": "2026-12-14T13:05Z"
   },
   {
    "id": "c4",
