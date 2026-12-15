@@ -1,0 +1,93 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2025 DATA",
+ "source": "Ember Global Electricity Review 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-15/src/solar.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "Solar now makes almost as much power as nuclear",
+   "highlight": [
+    "almost"
+   ],
+   "subline": "**Share of world electricity, 2025. Source: Ember.**",
+   "credit": "USDA / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WORLD ELECTRICITY, 2025",
+   "body": "",
+   "rows": [
+    [
+     "Nuclear",
+     "8.9%",
+     1.0,
+     false
+    ],
+    [
+     "Solar",
+     "8.7%",
+     0.978,
+     true
+    ],
+    [
+     "Solar, 2024",
+     "6.9%",
+     0.775,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE JUMP",
+   "body": "Solar rose from [[6.9% to 8.7%]] of global electricity in one year. In 2023 it was **5.6%**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEMAND",
+   "body": "Solar alone met [[75%]] of the **growth in world electricity demand** in 2025."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "CLEAN POWER",
+   "body": "**Renewables** reached [[33.8%]] of global power, above a third for the first time. They **overtook coal**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Does your home get any solar power? Tell us below."
+  }
+ ],
+ "date": "DEC 15, 2026",
+ "out": "posts/2026-12-15/CAROUSELS/4-numbers-solar-2025"
+}

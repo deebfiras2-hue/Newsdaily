@@ -1,0 +1,73 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 14",
+ "source": "AP, Fortune, Washington Post",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-15/src/buffett.jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "headline": "Buffett's will: $100,000 for every HQ employee",
+   "highlight": [
+    "$100,000"
+   ],
+   "subline": "**Filed in a Nebraska court. Reported Dec 14.**",
+   "credit": "Mark Hirschey / CC BY-SA 2.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO GETS IT",
+   "body": "Everyone who worked at **Berkshire Hathaway's Omaha headquarters** for at least [[6 months]]. That is roughly [[two dozen people]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE AMOUNT",
+   "body": "Each of them gets **at least $100,000**. His longtime assistant, **Debbie Bosanek**, gets [[$3 million]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FAMILY",
+   "body": "His wife **Astrid Menks Buffett** gets $100 million. Each of his **three children** gets [[$20 million]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE BIG PICTURE",
+   "body": "The plan is unchanged: nearly [[$160 billion]] in Berkshire shares is meant to go to **charity** over the next eight years."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Would you leave your own workplace a surprise like this? Tell us below."
+  }
+ ],
+ "date": "DEC 15, 2026",
+ "out": "posts/2026-12-15/CAROUSELS/1-wow-buffett-will"
+}

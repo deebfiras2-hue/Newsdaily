@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 14-15",
+ "source": "Euronews, Guardian, Space.com, AP, Al Jazeera, CBS",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed in the last 48 hours",
+   "highlight": [
+    "48 hours"
+   ],
+   "subline": "**Five stories, all from Dec 13-15.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "**Raoni Metuktire**, the Indigenous leader who fought to protect the Amazon, died at [[94]] in Brazil."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "The ECB unveiled new **euro banknotes** with [[rivers and birds]]. They replace bridges and windows, but won't circulate before **2030**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 13-14",
+   "body": "The **Geminid meteor shower** peaked overnight, giving skywatchers a [[spectacular show]] worldwide."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "The **entire police force** of Howe, Oklahoma, [[resigned]] after bodycam video of an officer using a Taser on a **70-year-old woman**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14-15",
+   "body": "The **US and India** signed an [[interim trade deal]] at the G20. Trump called it worth over **$500 billion**; the final text is still to come."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 15, 2026",
+ "out": "posts/2026-12-15/CAROUSELS/5-recap-5-things-you-missed"
+}

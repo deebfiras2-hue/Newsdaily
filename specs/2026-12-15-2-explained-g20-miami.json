@@ -1,0 +1,83 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 14-15",
+ "source": "Al Jazeera, Guardian, NBC Miami, Reuters",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-15/src/doral.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "The G20 is in Miami. What is it?",
+   "highlight": [
+    "G20"
+   ],
+   "subline": "**19 countries, 2 blocs, one summit at Trump's Doral resort.**",
+   "credit": "Albert Boneta / CC BY-SA 4.0"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT IS",
+   "body": "The **Group of 20** is made up of 19 countries plus the **EU and the African Union**. Together they make up about [[85% of the world's economy]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Its members hold about [[two-thirds]] of the world's people. When they agree on trade or AI, **it affects almost everyone**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Leaders met on **Dec 14-15** at Trump National Doral. Talks covered **Ukraine, trade and AI**. India and the US signed an [[interim trade deal]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CONTROVERSY",
+   "body": "Critics say hosting at **Trump's own resorts** raises [[conflict-of-interest]] questions."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A FUN FACT",
+   "body": "Paul Martin, the former Canadian PM called the **'father of the G20'**, died aged [[88]]. As finance minister he helped start it in 1999."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Should world leaders meet at privately owned resorts? Tell us below."
+  }
+ ],
+ "date": "DEC 15, 2026",
+ "out": "posts/2026-12-15/CAROUSELS/2-explained-g20-miami"
+}
