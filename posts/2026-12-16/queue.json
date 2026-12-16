@@ -163,7 +163,8 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "manual",
+   "note": "DW prisoner-exchange item lacks a verified article URL; review before posting"
   }
  ]
 }
