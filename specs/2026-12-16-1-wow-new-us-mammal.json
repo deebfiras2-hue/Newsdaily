@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 14",
+ "source": "Phys.org, CU Boulder, Yahoo News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A tiny shrew is America's first new mammal since 1938",
+   "highlight": [
+    "1938"
+   ],
+   "subline": "**Found in Colorado. Published Dec 14.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FIND",
+   "body": "Scientists in Colorado's **San Juan Mountains** described a new species: the shrew [[Sorex miipuvuchi]]. It is the **first new US land mammal** found from fresh specimens in [[88 years]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "TINY AND RARE",
+   "body": "About **3 inches long**, [[less than a nickel]] in weight, and only [[nine]] are known, all living **2,300 to 2,600 metres** up. Its name is the **Ute** word for \"tiny\"."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TWIST",
+   "body": "A **CU Boulder** team first spotted the skull in [[2012]]. Proving it was new took a 2024 return trip, **CT scans** and **DNA sequencing**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE WORRY",
+   "body": "Researchers warn its tiny home faces **climate change, grazing and wildfire**. We found it, but can we [[protect it]]?"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What else do you think is still undiscovered in your own country? Tell us below."
+  }
+ ],
+ "date": "DEC 16, 2026",
+ "out": "posts/2026-12-16/CAROUSELS/1-wow-new-us-mammal"
+}

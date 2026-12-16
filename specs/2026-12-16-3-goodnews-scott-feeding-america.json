@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 15",
+ "source": "AP via ABC News, Washington Post, Forbes",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "MacKenzie Scott just gave $1 billion to fight hunger",
+   "highlight": [
+    "$1 billion"
+   ],
+   "subline": "**Feeding America announced it Dec 15.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GIFT",
+   "body": "**Feeding America** received about [[$1 billion]] from MacKenzie Scott. The Washington Post counts **$1.075 billion** including $75 million for the national office."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A RECORD",
+   "body": "It is the **largest gift in Feeding America's history** and Scott's [[largest publicly disclosed gift]] ever."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NO STRINGS",
+   "body": "The money is **unrestricted**. It will be shared across more than [[250 food banks]], plus pantries and meal programs."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "LOCALLY",
+   "body": "New York's **City Harvest** says it will get [[$8.5 million]] of it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Do big gifts like this change how you think about giving? Tell us below."
+  }
+ ],
+ "date": "DEC 16, 2026",
+ "out": "posts/2026-12-16/CAROUSELS/3-goodnews-scott-feeding-america"
+}

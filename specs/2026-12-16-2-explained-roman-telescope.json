@@ -1,0 +1,73 @@
+{
+ "category": "EXPLAINED",
+ "tag": "SPACE",
+ "source": "NASA, Space.com",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-16/src/roman.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "NASA's new space telescope, explained in 60 seconds",
+   "highlight": [
+    "explained"
+   ],
+   "subline": "**Roman reached its final orbit on Dec 8.**",
+   "credit": "NASA / GSFC (illustration) / Public domain"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT IS",
+   "body": "The **Nancy Grace Roman Space Telescope** has a [[2.4 metre mirror]], the same size as Hubble's. But it sees a far wider slice of sky at once."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Its camera covers about [[100 times]] more sky than Hubble's infrared view. It will map **billions of galaxies** and hunt for planets."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHERE IT IS",
+   "body": "It launched on **Aug 30, 2026** on a Falcon Heavy. On **Dec 8** it entered orbit around [[Sun-Earth L2]], about **1.5 million km** from us."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Engineers now **test and calibrate** every system. NASA says its first images were released on [[Dec 7]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "If you could point it at one thing in the universe, what would it be? Tell us below."
+  }
+ ],
+ "date": "DEC 16, 2026",
+ "out": "posts/2026-12-16/CAROUSELS/2-explained-roman-telescope"
+}

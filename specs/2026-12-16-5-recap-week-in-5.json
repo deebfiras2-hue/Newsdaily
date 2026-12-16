@@ -1,0 +1,82 @@
+{
+ "category": "THE WEEK IN 5",
+ "tag": "DEC 8-15",
+ "source": "NASA, CBC, AP, DW, Phys.org",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The week in 5: space, extinction and a billion dollars",
+   "highlight": [
+    "billion"
+   ],
+   "subline": "**Five stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 8",
+   "body": "NASA's **Roman Space Telescope** reached its orbit around [[Sun-Earth L2]] after a 6-second burn."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 10",
+   "body": "Canada declared the **Eskimo curlew** [[globally extinct]]. The last known bird was shot in **1963**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 14",
+   "body": "Scientists described a **new shrew** in Colorado: the first new US land mammal since [[1938]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 15",
+   "body": "Russia and Ukraine exchanged **more than 3,400 prisoners of war**, according to DW."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 15",
+   "body": "**MacKenzie Scott** gave about [[$1 billion]] to Feeding America, her largest public gift."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories will you remember? Tell us below."
+  }
+ ],
+ "date": "DEC 16, 2026",
+ "out": "posts/2026-12-16/CAROUSELS/5-recap-week-in-5"
+}
