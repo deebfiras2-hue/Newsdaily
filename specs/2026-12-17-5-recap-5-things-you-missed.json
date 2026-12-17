@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 16",
+ "source": "Al Jazeera, NPR, RTE, European Commission, PBS, CNBC",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 16",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Chips, trade, banking, AI and anthrax.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16",
+   "body": "**Police** in California recovered [[$200 million]] of stolen **Nvidia chips** from stolen trucks. Two men were arrested."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16",
+   "body": "**Google** agreed to pay [[$1 billion]] to settle FTC claims over AI in Search for children. Schools will be able to **turn AI features off**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16",
+   "body": "EU leaders confirmed Spain's **Pablo Hernández de Cos** as the next head of the [[European Central Bank]], taking over from Lagarde."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16",
+   "body": "The **EU and India** signed a landmark [[free trade agreement]] in Brussels after nearly 20 years of talks."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16",
+   "body": "In **Kenya**, [[five people died]] and 23 were hospitalised after eating meat from a hippo infected with **anthrax**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories will you remember? Tell us below."
+  }
+ ],
+ "date": "DEC 17, 2026",
+ "out": "posts/2026-12-17/CAROUSELS/5-recap-5-things-you-missed"
+}

@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "2024 DATA",
+ "source": "WHO Global TB Report 2025 (2024 data)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Fewer people are dying of TB than in 2015",
+   "highlight": [
+    "Fewer"
+   ],
+   "subline": "**WHO Global TB Report 2025 (2024 data).**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SCALE",
+   "body": "In **2024**, an estimated [[10.7 million]] people fell ill with tuberculosis and **1.23 million** died, according to the WHO."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GOOD NEWS",
+   "body": "Since **2015**, TB deaths are down [[29%]] and new cases are down **12%**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "The world's goal was a [[75%]] cut in TB deaths by **2025**. It has reached **29%**. Progress is real, but far too slow."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "TB is **preventable and curable**. Better tests, treatment and new vaccine research are what keep the numbers falling."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Did you expect TB to still affect millions of people each year? Tell us below."
+  }
+ ],
+ "date": "DEC 17, 2026",
+ "out": "posts/2026-12-17/CAROUSELS/3-evergreen-tb-deaths-falling"
+}

@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2024 DATA",
+ "source": "UN IGME Child Mortality Report 2025 (2024 data)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Nearly half of child deaths happen in month one",
+   "highlight": [
+    "half"
+   ],
+   "subline": "**Children under five, first 28 days. UN IGME, 2024 data.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SHARE",
+   "body": "Nearly [[half]] of all deaths among children under five happen in the **first 28 days** of life, the neonatal period."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PROGRESS",
+   "body": "Neonatal deaths fell [[45%]] between **2000 and 2024**. But they are falling **more slowly** than deaths among older children."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GAP",
+   "body": "In 2024, a baby's risk of dying in the first month was [[53 times]] higher in the highest-risk country than in the lowest."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TARGET",
+   "body": "**66 countries** are at risk of missing the global target for newborn survival, according to the UN report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these numbers surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 17, 2026",
+ "out": "posts/2026-12-17/CAROUSELS/4-numbers-newborn-deaths-2024"
+}

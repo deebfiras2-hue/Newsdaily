@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 16",
+ "source": "CNBC, Bloomberg, NBC News, ABC News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "$200 million of Nvidia chips found in stolen trucks",
+   "highlight": [
+    "$200 million"
+   ],
+   "subline": "**Two men arrested. Announced Dec 16.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE STOP",
+   "body": "On **Dec 9**, police in **Ontario, California** pulled over a stolen tractor-trailer. Inside: Nvidia chips worth [[over $200 million]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SECOND TRUCK",
+   "body": "Investigators then found a **second stolen trailer** in **Palmdale**. Police say it looked like a **coordinated effort**, with vehicles following the first truck."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE ARRESTS",
+   "body": "Police arrested [[two men]], including the **25-year-old driver**. Both **pleaded not guilty** to charges including grand theft."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE MYSTERY",
+   "body": "Police have not said **which chips**, **how many**, or **where they were headed**. The chips were recovered and the investigation is **ongoing**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "AI chips are now worth stealing by the truckload. Did you ever think that would happen? Tell us below."
+  }
+ ],
+ "date": "DEC 17, 2026",
+ "out": "posts/2026-12-17/CAROUSELS/1-wow-nvidia-chips-heist"
+}
