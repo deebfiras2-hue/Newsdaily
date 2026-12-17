@@ -103,7 +103,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta code 4/2207051 Application request limit reached at media_publish (container created, not published)",
+   "failed_at": "2026-12-17T13:03:00Z"
   },
   {
    "id": "c4",
