@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "2026 DATA",
+ "source": "U.S. Census Bureau Vintage 2026 estimates (released Dec 17, 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "US population grew just 0.15% this year",
+   "highlight": [
+    "0.15%"
+   ],
+   "subline": "**A record-low pace. U.S. Census Bureau, 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TOTAL",
+   "body": "The U.S. population reached [[342.3 million]] in 2026, up only **507,881** people, according to the Census Bureau."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SLOWDOWN",
+   "body": "Growth of [[0.15%]] is the **lowest the Bureau has recorded**. Even 2021, the pandemic year, saw **0.16%**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SWING",
+   "body": "Net international migration was about [[2.7 million]] in 2024, **1.25 million** in 2025 and [[minus 28,344]] in 2026."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CAUSE",
+   "body": "For the first time in decades, **more people left than arrived**. **Births minus deaths** (natural increase) is now the **only** source of growth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "The Bureau projects some **months of decline** in 2027. What do you think is behind these swings? Tell us below."
+  }
+ ],
+ "date": "DEC 18, 2026",
+ "out": "posts/2026-12-18/CAROUSELS/4-numbers-us-population-2026"
+}

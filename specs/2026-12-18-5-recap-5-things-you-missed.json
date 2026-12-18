@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 17",
+ "source": "AP, BBC, Guardian, CNBC, CNN, NBC, Governor of New York",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 17",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**A VP out, a $964M settlement, chips and weight loss.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 17",
+   "body": "The Philippine Senate **convicted Vice President** [[Sara Duterte]] **15 to 4** (1 abstained). She is removed from office and barred from the **2028 race**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 17",
+   "body": "Cash App owner **Block** will pay a **$200 million fine** and forfeit **$764.4 million**, about [[$964 million]], over anti-money-laundering failures."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 17",
+   "body": "**Micron** announced a [[$25 billion]] chip-packaging plant in **Marcy, New York**, with **3,000 direct jobs**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 17",
+   "body": "The **FDA approved** Novo Nordisk's weight-loss shot [[Glemway]] (CagriSema). In a trial, users lost an average of **22.7%** of body weight."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 16-17",
+   "body": "A **landslide** after heavy rain in Peru's **Huancavelica** region killed at least [[13 people]]. Four were still missing."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories will you remember? Tell us below."
+  }
+ ],
+ "date": "DEC 18, 2026",
+ "out": "posts/2026-12-18/CAROUSELS/5-recap-5-things-you-missed"
+}

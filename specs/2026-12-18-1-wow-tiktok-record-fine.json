@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 17",
+ "source": "Euronews, NPR, European Commission",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The EU just fined TikTok €1.91 billion",
+   "highlight": [
+    "€1.91 billion"
+   ],
+   "subline": "**A record fine for 'addictive design'. Dec 17.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FINE",
+   "body": "The European Commission fined TikTok [[€1.91 billion]] (about **$2 billion**) under the **Digital Services Act**. It is the biggest fine under that law."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SCALE",
+   "body": "The fine is more than [[twice]] the **combined total** of every earlier penalty under the Digital Services Act."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CHARGE",
+   "body": "Regulators say TikTok ignored the harm of its **addictive design**, especially to **minors** and vulnerable adults."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE ORDER",
+   "body": "TikTok must change features such as [[infinite scroll]], pay within **three months** and send an **action plan** by the end of **May 2027**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "TikTok says it **strongly disagrees** and will appeal. Should apps be forced to change how they hook us? Tell us below."
+  }
+ ],
+ "date": "DEC 18, 2026",
+ "out": "posts/2026-12-18/CAROUSELS/1-wow-tiktok-record-fine"
+}
