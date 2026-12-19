@@ -76,7 +76,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "media_publish: Application request limit reached",
+   "failed_at": "2026-12-19T10:04:24Z"
   },
   {
    "id": "c3",
