@@ -39,7 +39,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "carousel parent container ERROR 2207032 (2 attempts; all 6 slides FINISHED)",
+   "failed_at": "2026-12-19T07:05:00Z"
   },
   {
    "id": "c2",
