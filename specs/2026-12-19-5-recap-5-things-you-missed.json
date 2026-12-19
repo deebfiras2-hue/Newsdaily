@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 18",
+ "source": "Guardian, DW, Al Jazeera, Japan Times, ABC7, CNN, NPR",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 18",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**A 35-year sentence, a veto override and a mudslide.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 18",
+   "body": "**Luigi Mangione** was sentenced to [[35 years]] in federal prison for the 2024 killing of UnitedHealthcare CEO **Brian Thompson**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 18",
+   "body": "**Canada's Supreme Court** ruled that police stopping drivers **without cause** violates rights, citing [[racial profiling]] in Quebec."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 18",
+   "body": "**Japan** approved a revamped security strategy and higher defense budget, its [[largest postwar military buildup]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 18",
+   "body": "**Congress overrode** President Trump's veto of the [[Epstein Files Transparency Act II]], which has now gone into effect."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 18",
+   "body": "A mudslide in **Huancavelica, Peru** has killed [[21]] people. **11** are still missing."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 19, 2026",
+ "out": "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed"
+}

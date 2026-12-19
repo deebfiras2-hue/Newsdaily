@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 18",
+ "source": "The Guardian, Al Jazeera, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why El Niño is flooding one continent and drying another",
+   "highlight": [
+    "El Niño"
+   ],
+   "subline": "**A mudslide in Peru killed 21 on Dec 17-18.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT IS",
+   "body": "**El Niño** is when the **eastern Pacific warms** more than usual. It happens naturally every **few years** and reshapes weather worldwide."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THIS YEAR",
+   "body": "The Guardian reports this one is the **strongest in decades**, and possibly [[centuries]]. Peru is under a **nationwide state of emergency**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DAMAGE",
+   "body": "In Peru, a mudslide in **Huancavelica** killed [[21]] and left **11 missing**. Flooding also killed **11 in Ecuador** and displaced **30,000+ households in Paraguay**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Other regions get **droughts, record heat and wildfires**. Authorities have **not said** whether El Niño drove the Huancavelica rains."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Has strange weather hit where you live this year? Tell us below."
+  }
+ ],
+ "date": "DEC 19, 2026",
+ "out": "posts/2026-12-19/CAROUSELS/2-explained-el-nino"
+}

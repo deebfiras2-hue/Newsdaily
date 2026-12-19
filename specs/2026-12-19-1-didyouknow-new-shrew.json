@@ -1,0 +1,72 @@
+{
+ "category": "DID YOU KNOW",
+ "tag": "VERIFIED FACT",
+ "source": "The Guardian, CU Boulder, Gizmodo, Fox Weather",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "America has a brand-new mammal. It weighs less than a nickel",
+   "highlight": [
+    "brand-new mammal"
+   ],
+   "subline": "**First new US land mammal of its kind in 88 years.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "MEET IT",
+   "body": "Scientists named it the [[Miipuvuchi shrew]], after the **Ute word for tiny**. It is about **3 inches long** and weighs **less than 5 grams**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHERE",
+   "body": "It lives in Colorado's **San Juan Mountains**, at only **two known sites** between **7,600 and 8,500 feet**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE HUNT",
+   "body": "A CU Boulder team first spotted the mystery animal in **2012**. It took **125,000+ trap nights** to catch just [[nine]] specimens."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RECORD",
+   "body": "The last comparable find in the US was a **Texas pocket mouse** in [[1938]]. That is why this one made science history."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "If you could name a new species, what would you call it? Tell us below."
+  }
+ ],
+ "date": "DEC 19, 2026",
+ "out": "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew"
+}

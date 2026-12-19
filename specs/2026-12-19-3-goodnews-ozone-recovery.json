@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "UN 2022",
+ "source": "UNEP / WMO / NOAA / NASA Ozone Assessment 2022",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The ozone layer is healing, and we did it",
+   "highlight": [
+    "healing"
+   ],
+   "subline": "**A rare global win, backed by UN science.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PROBLEM",
+   "body": "In the **1980s**, chemicals in aerosols and fridges were eating a **hole in the ozone layer** over Antarctica."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FIX",
+   "body": "In **1987** the world signed the **Montreal Protocol**. Since then, about [[99%]] of banned ozone-depleting substances have been phased out."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FORECAST",
+   "body": "The UN-backed 2022 assessment says the layer is on track to recover to **1980 levels**: about [[2040]] for most of the world, **2066** over Antarctica."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "It means **less harmful UV** reaching us. It also shows countries **can** fix a global problem together."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What problem should the world tackle together next? Tell us below."
+  }
+ ],
+ "date": "DEC 19, 2026",
+ "out": "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery"
+}

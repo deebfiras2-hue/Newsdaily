@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-19T07:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/1.jpg",
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/2.jpg",
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/3.jpg",
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/4.jpg",
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/5.jpg",
+    "posts/2026-12-19/CAROUSELS/1-didyouknow-new-shrew/6.jpg"
+   ],
+   "caption": "America just got a brand-new mammal, and it weighs less than a nickel 🐭\n\nScientists named it the Miipuvuchi shrew, after the Ute word for tiny.\nIt lives in only two known spots in Colorado's San Juan Mountains.\nIt took 125,000+ trap nights to catch just nine specimens.\nThe last comparable US find was a Texas pocket mouse in 1938.\n\nIf you could name a new species, what would you call it? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (Dec 18, 2026), CU Boulder (Dec 15), Gizmodo (Dec 15), Fox Weather (Dec 16)\nPhotos: none\n\n#zoomedout #news #worldnews #shrew #colorado #newspecies #wildlife #science #nature #biodiversity #mammals #discovery",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "CU Boulder",
+     "url": "https://www.colorado.edu/today/node/57278",
+     "published": "2026-12-15"
+    },
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/scientists-discover-the-first-new-land-mammal-in-the-us-in-88-years-2000852928",
+     "published": "2026-12-15"
+    },
+    {
+     "outlet": "Fox Weather",
+     "url": "https://www.foxweather.com/earth-space/first-new-us-land-mammal-discovered-decades-colorado-mountains",
+     "published": "2026-12-16"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-19T10:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/1.jpg",
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/2.jpg",
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/3.jpg",
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/4.jpg",
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/5.jpg",
+    "posts/2026-12-19/CAROUSELS/2-explained-el-nino/6.jpg"
+   ],
+   "caption": "Why is one continent flooding while others burn? 🌊🔥\n\nThe answer is El Niño: the eastern Pacific warms more than usual.\nThe Guardian says this one is the strongest in decades.\nA mudslide in Huancavelica, Peru has killed 21, with 11 missing.\nEcuador and Paraguay are flooding too. Other regions face drought and heat.\nAuthorities have not said whether El Niño drove the Huancavelica rains.\n\nHas strange weather hit where you live this year? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, Al Jazeera/AFP/Reuters, DW (Dec 18-19, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #elnino #climate #weather #peru #flooding #ecuador #paraguay #explained #latinamerica",
+   "story_date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655",
+     "published": "2026-12-18"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-19T13:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/1.jpg",
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/2.jpg",
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/3.jpg",
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/4.jpg",
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/5.jpg",
+    "posts/2026-12-19/CAROUSELS/3-goodnews-ozone-recovery/6.jpg"
+   ],
+   "caption": "Good news: the ozone layer is healing, and humans fixed it 🌍\n\nIn the 1980s, chemicals were eating a hole in the ozone layer.\nIn 1987 the world signed the Montreal Protocol.\nAbout 99% of banned ozone-depleting substances are now phased out.\nThe UN-backed 2022 assessment: recovery to 1980 levels by about 2040 for most of the world, 2066 over Antarctica.\n\nWhat problem should the world tackle together next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UNEP/WMO/NOAA/NASA Scientific Assessment of Ozone Depletion 2022\nPhotos: none\n\n#zoomedout #news #worldnews #ozone #montrealprotocol #climate #goodnews #environment #un #science #uv #hope",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UNEP/WMO/NOAA/NASA Scientific Assessment of Ozone Depletion",
+     "url": "https://ozone.unep.org/science/assessment/sap",
+     "published": "2022-10-09"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-19T16:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/1.jpg",
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/2.jpg",
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/3.jpg",
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/4.jpg",
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/5.jpg",
+    "posts/2026-12-19/CAROUSELS/4-numbers-world-population/6.jpg"
+   ],
+   "caption": "8.2 billion people today. The UN says the peak is coming 📈\n\nWorld population in 2024: about 8.2 billion.\nIndia (about 1.45 billion) overtook China (about 1.42 billion).\nProjected peak: about 10.3 billion in the mid-2080s.\nThese are projections, and birth rates are already falling in many countries.\n\nDoes a peak at 10 billion worry you or reassure you? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN World Population Prospects 2024\nPhotos: none\n\n#zoomedout #news #worldnews #population #un #india #china #demographics #data #numbers #worldinnumbers #future",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UN DESA",
+     "url": "https://population.un.org/wpp/",
+     "published": "2024-07-11"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-19T19:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-19/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed on Dec 18 🗞️\n\nLuigi Mangione was sentenced to 35 years in federal prison.\nCanada's Supreme Court ruled that stopping drivers without cause violates rights.\nJapan approved its largest postwar military buildup.\nCongress overrode Trump's veto of the Epstein Files Transparency Act II.\nA mudslide in Peru has killed 21, with 11 missing.\n\nWhich of these surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian, DW, Al Jazeera, Japan Times, ABC7, CNN, NPR (Dec 18-19, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #mangione #canada #japan #epstein #peru #recap #dailynews #politics #courts",
+   "story_date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years/",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392",
+     "published": "2026-12-18"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+     "published": "2026-12-19"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
