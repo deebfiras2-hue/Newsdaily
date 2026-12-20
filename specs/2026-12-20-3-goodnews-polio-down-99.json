@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "VERIFIED FACT",
+ "source": "WHO, Global Polio Eradication Initiative",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A disease that paralysed 350,000 kids a year is almost gone",
+   "highlight": [
+    "almost gone"
+   ],
+   "subline": "**Wild polio has fallen by more than 99% since 1988.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "1988",
+   "body": "Polio paralysed more than [[350,000]] children a year in about **125 countries**. The world launched a global push to end it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "TODAY",
+   "body": "Wild polio is now found in just [[2 countries]]: **Pakistan** and **Afghanistan**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ERADICATED",
+   "body": "Two of the three wild poliovirus types are gone for good: **type 2** was declared eradicated in **2015**, **type 3** in **2019**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S LEFT",
+   "body": "The last stretch is the hardest. The WHO says **vaccination** is the only way to finish the job."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What other disease should the world wipe out next? Tell us below."
+  }
+ ],
+ "date": "DEC 20, 2026",
+ "out": "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99"
+}

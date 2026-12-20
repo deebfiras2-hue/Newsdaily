@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-20T07:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/1.jpg",
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/2.jpg",
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/3.jpg",
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/4.jpg",
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/5.jpg",
+    "posts/2026-12-20/CAROUSELS/1-wow-australia-hack-wave/6.jpg"
+   ],
+   "caption": "Hackers hit Australia's biggest supermarket, and now the government 🇦🇺\n\nAustralia's Home Affairs department was hit by a cyberattack on Dec 20.\nWoolworths suspended online orders just before Christmas.\nBunnings confirmed about 70,000 customers and suppliers had data accessed.\nThe PM says there is no sign of foreign state involvement.\n\nWould you change how you shop online after this? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 20, 2026), The Guardian (Dec 20), Al Jazeera (Dec 9, wave background)\nPhotos: none\n\n#zoomedout #news #worldnews #australia #cyberattack #hacking #woolworths #bunnings #cybersecurity #tech #databreach #christmas",
+   "story_date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Al Jazeera (Home Affairs)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack",
+     "published": "2026-12-20"
+    },
+    {
+     "outlet": "The Guardian (Home Affairs)",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "published": "2026-12-20"
+    },
+    {
+     "outlet": "Al Jazeera (wave background)",
+     "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+     "published": "2026-12-09"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-20T10:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/1.jpg",
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/2.jpg",
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/3.jpg",
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/4.jpg",
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/5.jpg",
+    "posts/2026-12-20/CAROUSELS/2-explained-winter-solstice/6.jpg"
+   ],
+   "caption": "Shortest day of the year, but not the coldest. Why? ❄️☀️\n\nThe winter solstice arrives Dec 21.\nEarth is tilted about 23.4°, so the north leans farthest from the Sun.\nIn the south it is the longest day of the year.\nOceans and land store heat, so the coldest weeks come later.\n\nWhich side of the planet are you on? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA, NOAA\nPhotos: none\n\n#zoomedout #news #worldnews #solstice #wintersolstice #astronomy #explained #earth #seasons #science #space #winter #nasa",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "NOAA",
+     "url": "https://www.noaa.gov/",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-20T13:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/1.jpg",
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/2.jpg",
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/3.jpg",
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/4.jpg",
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/5.jpg",
+    "posts/2026-12-20/CAROUSELS/3-goodnews-polio-down-99/6.jpg"
+   ],
+   "caption": "A disease that paralysed 350,000 kids a year is almost gone 🙌\n\nIn 1988, polio hit 125+ countries.\nWild polio is now found in just two: Pakistan and Afghanistan.\nWild type 2 was declared eradicated in 2015, type 3 in 2019.\nCases are down more than 99%.\n\nWhat disease should the world wipe out next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: WHO, Global Polio Eradication Initiative\nPhotos: none\n\n#zoomedout #news #worldnews #polio #goodnews #who #vaccines #globalhealth #health #eradication #pakistan #afghanistan #science",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+     "published": "evergreen"
+    },
+    {
+     "outlet": "GPEI",
+     "url": "https://polioeradication.org/",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-20T16:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/1.jpg",
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/2.jpg",
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/3.jpg",
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/4.jpg",
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/5.jpg",
+    "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024/6.jpg"
+   ],
+   "caption": "2.6 billion people have still never been online 🌐\n\nIn 2024 about 5.5 billion people used the Internet (68%).\nEurope: about 93% online.\nAfrica: about 35%.\nBeing offline means less access to jobs, schools and banking.\n\nWhat would your day look like with no internet? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ITU Facts and Figures 2024\nPhotos: none\n\n#zoomedout #news #worldnews #internet #data #itu #un #digitaldivide #technology #africa #europe #numbers #worldinnumbers",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ITU",
+     "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx",
+     "published": "2024"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-20T19:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed on Dec 19-20 📰\n\nDec 20: Australia's Home Affairs department hit by a cyberattack.\nDec 19: a landslide in Peru killed 21; Ecuador's rains killed at least 12.\nDec 19: French police fired tear gas at cost-of-living protests.\nDec 19: clashes in Bangladesh left at least 5 dead.\nDec 19: thousands protest in Israel, 29 police injured in Tel Aviv.\n\nWhich of these surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera, DW, The Guardian (Dec 19-20, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #recap #dailynews #australia #peru #france #bangladesh #israel #ecuador #elnino #protests",
+   "story_date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Al Jazeera (Home Affairs)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack",
+     "published": "2026-12-20"
+    },
+    {
+     "outlet": "The Guardian (Home Affairs)",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "published": "2026-12-20"
+    },
+    {
+     "outlet": "The Guardian (Ecuador)",
+     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "The Guardian (Peru)",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "DW (France)",
+     "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "Al Jazeera (France)",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "DW (Bangladesh)",
+     "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "Al Jazeera (Bangladesh)",
+     "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+     "published": "2026-12-19"
+    },
+    {
+     "outlet": "DW (Israel)",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265",
+     "published": "2026-12-20"
+    },
+    {
+     "outlet": "The Guardian (Israel)",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "published": "2026-12-19"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

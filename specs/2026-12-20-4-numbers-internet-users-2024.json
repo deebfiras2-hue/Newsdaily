@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "ITU 2024",
+ "source": "ITU Facts and Figures 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "2.6 billion people still have never been online",
+   "highlight": [
+    "2.6 billion"
+   ],
+   "subline": "**Who is connected? New global data from the UN's ITU (2024).**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GLOBAL PICTURE",
+   "body": "In **2024**, about [[5.5 billion]] people used the Internet, or **68%** of the world, says the **ITU**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GAP",
+   "body": "That leaves roughly [[2.6 billion]] people **offline**, about **32%** of humanity."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "BIGGEST CONTRAST",
+   "body": "**Europe**: about [[93%]] online. **Africa**: about [[35%]]. The widest regional gap in the data."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Being offline means less access to **jobs, schools, banking** and **health information**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What would your day look like with no internet? Tell us below."
+  }
+ ],
+ "date": "DEC 20, 2026",
+ "out": "posts/2026-12-20/CAROUSELS/4-numbers-internet-users-2024"
+}

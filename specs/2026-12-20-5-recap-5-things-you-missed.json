@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 19-20",
+ "source": "Al Jazeera, DW, The Guardian",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 19-20",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Protests, hackers and deadly floods.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 20",
+   "body": "**Australia's Home Affairs department** was hit by a [[cyberattack]], the latest in a wave of hacks."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 19",
+   "body": "**Peru**: a landslide killed [[21]]. **Ecuador**: catastrophic rains killed at least [[12]], the Guardian reports, fuelled by **El Ni\u00f1o**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 19",
+   "body": "**France**: police fired tear gas as cost-of-living protests swept the country before Christmas. DW reports [[hundreds arrested]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 19",
+   "body": "**Bangladesh**: clashes between supporters of ousted PM **Sheikh Hasina** and security forces left at least [[5 dead]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 19",
+   "body": "**Israel**: thousands joined protests in **Tel Aviv** against the new government. [[29 police]] were injured, the Guardian says."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 20, 2026",
+ "out": "posts/2026-12-20/CAROUSELS/5-recap-5-things-you-missed"
+}
