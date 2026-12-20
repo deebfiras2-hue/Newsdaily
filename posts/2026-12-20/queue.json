@@ -98,7 +98,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta application request limit (code 4, subcode 2207051, not transient) at media_publish; carousel container 18138074398750849 was FINISHED",
+   "failed_at": "2026-12-20T13:05:00Z"
   },
   {
    "id": "c4",
