@@ -122,7 +122,8 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta error 4/2207051 'Application request limit reached' at media_publish (not transient); container 18138309337750849 created, not published"
   },
   {
    "id": "c5",
