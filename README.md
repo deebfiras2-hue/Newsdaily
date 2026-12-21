@@ -6,14 +6,6 @@
 - Carousels: `tools/render.py spec.json`; reels: `tools/reel.py spec.json`; specs in `specs/`.
 - Env secrets (never committed): `ELEVENLABS_API_KEY`, `PEXELS_API_KEY`. Voiced-reel pipeline (voice, word captions, Pexels, SFX) is still TODO: needs valid keys.
 
-- Today: [posts/2026-11-23](posts/2026-11-23/captions.md)
-- Today: [posts/2026-11-24](posts/2026-11-24/captions.md)
-- Today: [posts/2026-11-25](posts/2026-11-25/captions.md)
-- Today: [posts/2026-11-26](posts/2026-11-26/captions.md)
-- Today: [posts/2026-11-27](posts/2026-11-27/captions.md)
-- Today: [posts/2026-11-28](posts/2026-11-28/captions.md)
-- Today: [posts/2026-11-29](posts/2026-11-29/captions.md)
-- Today: [posts/2026-11-30](posts/2026-11-30/captions.md)
 - Today: [posts/2026-12-01](posts/2026-12-01/captions.md)
 - Today: [posts/2026-12-02](posts/2026-12-02/captions.md)
 - Today: [posts/2026-12-03](posts/2026-12-03/captions.md)
