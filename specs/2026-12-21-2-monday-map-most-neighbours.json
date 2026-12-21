@@ -1,0 +1,122 @@
+{
+ "category": "MONDAY MAP",
+ "tag": "COUNTRIES RANKED",
+ "source": "Guinness World Records, WorldAtlas",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Two countries share borders with 14 others",
+   "highlight": [
+    "14 others"
+   ],
+   "subline": "**Which countries have the most land neighbours?** Ranked."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "MOST LAND NEIGHBOURS",
+   "body": "",
+   "rows": [
+    [
+     "1. China",
+     "14",
+     1.0,
+     true
+    ],
+    [
+     "2. Russia",
+     "14",
+     1.0,
+     false
+    ],
+    [
+     "3. Brazil",
+     "10",
+     0.7142857142857143,
+     false
+    ],
+    [
+     "4. Germany",
+     "9",
+     0.6428571428571429,
+     false
+    ],
+    [
+     "5. DR Congo",
+     "9",
+     0.6428571428571429,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "kicker": "NEXT UP · 8 NEIGHBOURS",
+   "body": "",
+   "rows": [
+    [
+     "Austria",
+     "8",
+     0.5714285714285714,
+     true
+    ],
+    [
+     "Turkey",
+     "8",
+     0.5714285714285714,
+     false
+    ],
+    [
+     "Tanzania",
+     "8",
+     0.5714285714285714,
+     false
+    ],
+    [
+     "Zambia",
+     "8",
+     0.5714285714285714,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "SURPRISE",
+   "body": "**Brazil** touches every South American country except [[Chile and Ecuador]]. **Germany** touches nine, from Denmark to Switzerland."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Counts change with the rules. Disputed or partly recognised territories can push **Russia or China** [[above 14]] in some lists."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "How many countries border yours? Tell us below."
+  }
+ ],
+ "date": "DEC 21, 2026",
+ "out": "posts/2026-12-21/CAROUSELS/2-monday-map-most-neighbours"
+}

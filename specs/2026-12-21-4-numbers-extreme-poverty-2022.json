@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "WORLD BANK, 2022",
+ "source": "World Bank",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "838 million people live in extreme poverty",
+   "highlight": [
+    "838 million"
+   ],
+   "subline": "**World Bank data for 2022.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "In **2022**, about [[838 million]] people lived below the World Bank's extreme poverty line, or **10.5%** of the world."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE LINE",
+   "body": "The line is **$3.00 a day** (2021 prices). The World Bank raised it from **$2.15** in **June 2025**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "The higher line adds about [[125 million]] people to the count. The Bank says that does **not** mean the world got poorer."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Living on less than **$3 a day** means little room for **food, health or school**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What would you cut first on $3 a day? Tell us below."
+  }
+ ],
+ "date": "DEC 21, 2026",
+ "out": "posts/2026-12-21/CAROUSELS/4-numbers-extreme-poverty-2022"
+}

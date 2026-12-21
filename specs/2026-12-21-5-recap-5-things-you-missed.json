@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 19-21",
+ "source": "Al Jazeera, Guardian, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 19-21",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Protests, a rally and a big vote.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 21 · MUSIC",
+   "body": "**Frankie Valli**, frontman of the Four Seasons, has died aged [[92]]. The Guardian notes hits like **Walk Like a Man**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 20-21 · LEBANON",
+   "body": "[[One person was killed]] after gunfire at a huge **Hezbollah** anti-government rally in Beirut, say DW and the Guardian. The Guardian reports about **200,000** supporters joined."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 20 · US",
+   "body": "The **US Senate** passed bills on **chip export controls** amid the Nvidia scandal. They now go to the [[House]], the Guardian says."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 20 · ISRAEL",
+   "body": "PM **Gadi Eisenkot** condemned violence at protests in Tel Aviv. The Guardian says [[43 police]] were injured."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 19-20 · FRANCE",
+   "body": "DW reports about [[70,000]] officers were deployed for **cost-of-living** protests, with hundreds arrested. Police used teargas in Paris."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 21, 2026",
+ "out": "posts/2026-12-21/CAROUSELS/5-recap-5-things-you-missed"
+}

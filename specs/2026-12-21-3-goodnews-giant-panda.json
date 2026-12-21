@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "SINCE 2016",
+ "source": "IUCN, NPR, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Giant pandas are no longer 'endangered'",
+   "highlight": [
+    "no longer"
+   ],
+   "subline": "**A conservation win that took decades.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE OLD ALARM",
+   "body": "In the 1980s the giant panda was a symbol of **extinction**. By 2014 China's survey counted [[1,864]] **adult** pandas in the wild."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE UPGRADE",
+   "body": "In **2016** the IUCN moved the panda from **Endangered** to [[Vulnerable]]. China's survey found numbers had grown **17%** in a decade."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HELPED",
+   "body": "Officials credit **nature reserves** and habitat protection. In **2021** China said the species was no longer endangered in the country."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "The panda is **not out of danger**. Its habitat is still fragmented, which is why it stays [[Vulnerable]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which animal should be next on the comeback list? Tell us below."
+  }
+ ],
+ "date": "DEC 21, 2026",
+ "out": "posts/2026-12-21/CAROUSELS/3-goodnews-giant-panda"
+}
