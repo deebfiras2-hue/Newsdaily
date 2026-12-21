@@ -91,7 +91,8 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta error 4/2207051 'Application request limit reached' at media_publish (18:00-style retry not attempted); container 18138277366750849 created, not published"
   },
   {
    "id": "c4",
