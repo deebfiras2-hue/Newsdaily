@@ -120,7 +120,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "media_publish: HTTP 403 OAuthException code=4 sub=2207051 msg=Application request limit reached ; carousel container 18138533191750849 FINISHED, not published",
+   "failed_at": "2026-12-22T16:03:50Z"
   },
   {
    "id": "c5",
