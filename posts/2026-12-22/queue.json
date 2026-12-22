@@ -93,7 +93,9 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "media_publish: Application request limit reached (code 4, subcode 2207051, is_transient false); carousel container 18138495076750849 created and FINISHED, not published",
+   "failed_at": "2026-12-22T13:03:52Z"
   },
   {
    "id": "c4",
