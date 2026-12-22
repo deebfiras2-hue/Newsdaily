@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 21-22",
+ "source": "Al Jazeera, DW, CNBC, ABC News, Guardian, Space.com",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 21-22",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Hackers, chips, a strike and a rocket.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22 \u00b7 AUSTRALIA",
+   "body": "Officials say a wave of **cyberattacks** came from [[offshore criminals]], not state actors. Woolworths, Australia Post and Bunnings were hit, say Al Jazeera and DW."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 21 \u00b7 US",
+   "body": "The **House** passed a package tightening **AI chip exports** to China by [[331-0]], CNBC reports. It now goes to **Trump**, who has not said if he will sign."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 21 \u00b7 CALIFORNIA",
+   "body": "**Thousands of Kaiser nurses** began a [[48-hour strike]] over **AI** use in hospitals, says ABC News. Kaiser says its hospitals stay open."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 21 \u00b7 ITALY",
+   "body": "**Sicily** approved a [[\u20ac500-a-month]] grant for 18-25-year-olds who stay on the island. The Guardian says it is capped at **2,000** recipients."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 21 \u00b7 SPACE",
+   "body": "**SpaceX** caught the booster of its giant **Starship** rocket with tower arms, Space.com reports. It was the first since [[March 2025]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 22, 2026",
+ "out": "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed"
+}

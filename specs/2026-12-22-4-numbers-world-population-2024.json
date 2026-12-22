@@ -1,0 +1,72 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN, 2024",
+ "source": "UN World Population Prospects 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The world has 3x more people than in 1950",
+   "highlight": [
+    "3x"
+   ],
+   "subline": "**UN data for 2024.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "In **2024** the world had about [[8.2 billion]] people. In **1950** it had about [[2.5 billion]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TOP TWO",
+   "body": "**India** (about 1.45 billion) and **China** (about 1.42 billion) are the biggest. Together they hold [[over a third]] of humanity."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PEAK",
+   "body": "The UN projects the population will peak near [[10.3 billion]] in the **mid-2080s**, then slowly decline."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "More people means more demand for **food, water, homes and jobs**. It also means more minds working on solutions."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Will a bigger world feel more crowded or more connected? Tell us below."
+  }
+ ],
+ "date": "DEC 22, 2026",
+ "out": "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024"
+}

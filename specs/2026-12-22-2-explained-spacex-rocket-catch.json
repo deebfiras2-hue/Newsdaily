@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 21",
+ "source": "Space.com, Via Satellite",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "How SpaceX caught a rocket out of the sky",
+   "highlight": [
+    "caught"
+   ],
+   "subline": "**The 236-foot booster that flew back by itself.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On **Dec 21**, SpaceX's Starship Flight 16 lifted off. About **6.5 minutes** later, the tower's giant arms, nicknamed [[\"chopsticks\"]], caught the returning booster in mid-air."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY ARMS, NOT LEGS",
+   "body": "The arms replace **landing legs**. Skipping the legs means a lighter rocket and a **faster reuse**. It is the first catch of a [[new V3 booster]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE COMEBACK",
+   "body": "It was the first booster catch since [[March 2025]]. The Flight 15 booster failed to return, so SpaceX added **extra fuel reserve** for the landing burns."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "The upper stage released [[24 Starlink satellites]]. SpaceX planned to try catching the **ship** too, after about **22.5 hours** in orbit."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Is catching rockets the future of space travel? Tell us below."
+  }
+ ],
+ "date": "DEC 22, 2026",
+ "out": "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch"
+}

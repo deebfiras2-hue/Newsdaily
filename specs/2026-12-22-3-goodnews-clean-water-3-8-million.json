@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "WHO, DEC 8",
+ "source": "WHO",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Clean water has saved 3.8 million lives",
+   "highlight": [
+    "3.8 million"
+   ],
+   "subline": "**WHO estimate for 2000 to 2023.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE REPORT",
+   "body": "The **World Health Organization** estimates better water, sanitation and hygiene saved [[3.8 million lives]] since 2000. That includes **285,000** in 2023 alone."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DROP",
+   "body": "Deaths linked to unsafe water, sanitation and hygiene fell by [[49%]] between **2000 and 2023**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "About [[1.2 million]] deaths were still linked to them in **2023**. WHO says progress has **slowed since 2015**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "One in three of those deaths were **children under five**. These are modelled **estimates**, not counted deaths."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "When did you last think about the water from your tap? Tell us below."
+  }
+ ],
+ "date": "DEC 22, 2026",
+ "out": "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million"
+}

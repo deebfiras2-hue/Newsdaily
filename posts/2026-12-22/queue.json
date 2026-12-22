@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-22T07:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/1.jpg",
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/2.jpg",
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/3.jpg",
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/4.jpg",
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/5.jpg",
+    "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids/6.jpg"
+   ],
+   "caption": "Elon Musk just put SpaceX stock in the accounts of 9 million kids 🚀\n\nThe Treasury says shares from SpaceX and Musk are now in active Trump Accounts.\nEach account got 2 shares, worth about $300 at Monday's close.\nIf all 70 million accounts are claimed, it tops $20 billion.\nMore shares are promised monthly.\n\nGift or gamble with kids' savings? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Axios (Dec 21, 2026), CBS News (Dec 21, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #spacex #elonmusk #trumpaccounts #investing #money #finance #stocks",
+   "story_date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+     "published": "2026-12-21"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+     "published": "2026-12-21"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-22T10:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/1.jpg",
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/2.jpg",
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/3.jpg",
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/4.jpg",
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/5.jpg",
+    "posts/2026-12-22/CAROUSELS/2-explained-spacex-rocket-catch/6.jpg"
+   ],
+   "caption": "SpaceX just caught a 236-foot rocket with giant metal arms 🤯\n\nStarship Flight 16 lifted off on Dec 21.\nAbout 6.5 minutes later, the tower's \"chopsticks\" caught the booster in mid-air.\nNo landing legs needed. It's the first catch since March 2025.\nNext up: catching the ship too.\n\nWould you watch this live? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Space.com (Dec 21, 2026), Via Satellite (Dec 21, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #spacex #starship #rocket #space #science #technology #elonmusk #nasa",
+   "story_date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+     "published": "2026-12-21"
+    },
+    {
+     "outlet": "Via Satellite",
+     "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
+     "published": "2026-12-21"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-22T13:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/1.jpg",
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/2.jpg",
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/3.jpg",
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/4.jpg",
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/5.jpg",
+    "posts/2026-12-22/CAROUSELS/3-goodnews-clean-water-3-8-million/6.jpg"
+   ],
+   "caption": "A glass of clean water has saved 3.8 million lives 💧\n\nThe WHO estimates better water, sanitation and hygiene saved 3.8 million lives since 2000.\nThat includes 285,000 in 2023 alone.\nDeaths linked to unsafe water are down 49%.\nBut about 1.2 million deaths in 2023 were still linked to it.\n\nWhat everyday thing do you never think about? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: WHO report (Dec 8, 2026), data 2000-2023\nPhotos: none\n\n#zoomedout #news #worldnews #water #health #who #globalhealth #sanitation #goodnews #development #sdg6",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+     "published": "2026-12-08"
+    },
+    {
+     "outlet": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/better-water-and-sanitation-have-saved-38-million-lives-since-2000-who-says",
+     "published": "2026-12-08"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-22T16:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/1.jpg",
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/2.jpg",
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/3.jpg",
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/4.jpg",
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/5.jpg",
+    "posts/2026-12-22/CAROUSELS/4-numbers-world-population-2024/6.jpg"
+   ],
+   "caption": "There are three times more people on Earth than in 1950 🌍\n\n2024: about 8.2 billion people.\n1950: about 2.5 billion.\nIndia (1.45 billion) and China (1.42 billion) are the biggest.\nThe UN projects a peak near 10.3 billion in the mid-2080s.\n\nBigger world: more crowded or more connected? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN, World Population Prospects 2024 (data year 2024)\nPhotos: none\n\n#zoomedout #news #worldnews #population #un #india #china #data #statistics #demographics #worldpopulation",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UN DESA",
+     "url": "https://population.un.org/wpp/",
+     "published": "2024-07-11"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-22T19:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-22/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "Five things you missed on Dec 21-22 🌍\n\nDec 22: Australia blames offshore criminals for a wave of cyberattacks.\nDec 21: US House passes AI chip export limits 331-0.\nDec 21: Kaiser nurses strike over AI in hospitals.\nDec 21: Sicily approves €500 a month for young people who stay.\nDec 21: SpaceX catches a Starship booster.\n\nWhich surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 22, 2026), DW (Dec 22, 2026), CNBC (Dec 21, 2026), ABC News (Dec 21, 2026), Guardian (Dec 21, 2026), Space.com (Dec 21, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #recap #australia #ai #sicily #spacex #nurses #chips #europe",
+   "story_date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/",
+     "published": "2026-12-22"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/",
+     "published": "2026-12-22"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "published": "2026-12-21"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/Technology/wireStory/thousands-kaiser-nurses-california-begin-48-hour-strike-139108902",
+     "published": "2026-12-21"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "published": "2026-12-21"
+    },
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+     "published": "2026-12-21"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

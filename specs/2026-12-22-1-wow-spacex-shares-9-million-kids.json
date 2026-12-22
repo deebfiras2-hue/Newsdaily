@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 21",
+ "source": "Axios, CBS News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Musk just gave 9 million kids SpaceX shares",
+   "highlight": [
+    "9 million"
+   ],
+   "subline": "**Free stock, deposited into kids' accounts.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "The US Treasury says shares donated by **SpaceX** and **Elon Musk** have landed in children's [[Trump Accounts]]. SpaceX says it reached **9.2 million** kids."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Only children whose parents have an **active account** got them. Each one received [[two shares]]: one from Musk, one from SpaceX."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT'S WORTH",
+   "body": "SpaceX closed Monday at **$151.77**, so two shares are worth about [[$300]]. If all **70 million** accounts are claimed, the total tops [[$20 billion]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Musk says SpaceX will keep donating shares **every month** as more parents enroll their kids."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Is this a generous gift, or a risky bet on one company? Tell us below."
+  }
+ ],
+ "date": "DEC 22, 2026",
+ "out": "posts/2026-12-22/CAROUSELS/1-wow-spacex-shares-9-million-kids"
+}
