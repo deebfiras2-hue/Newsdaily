@@ -1,0 +1,72 @@
+{
+ "out": "posts/2026-12-23/CAROUSELS/3-goodnews-leaded-petrol-gone",
+ "date": "DEC 23, 2026",
+ "category": "GOOD NEWS",
+ "tag": "DID YOU KNOW",
+ "source": "UNEP, 2021",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Every country has now banned leaded petrol",
+   "highlight": [
+    "banned"
+   ],
+   "subline": "**A 20-year global campaign that worked.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PROBLEM",
+   "body": "In 2002, [[117 countries]] still sold **leaded petrol** for cars, according to the UN Environment Programme (UNEP)."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CAMPAIGN",
+   "body": "UNEP and its partners spent [[about 20 years]] helping countries phase it out, one by one."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE LAST ONE",
+   "body": "In July 2021, filling stations in [[Algeria]] stopped selling it. In August 2021, UNEP declared the **era of leaded petrol over**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PAYOFF",
+   "body": "UNEP estimates this prevents over [[1.2 million premature deaths]] a year. It also puts the yearly savings at [[$2.45 trillion]]. (Some aircraft and racing fuels still contain lead.)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "What other global problem should get a 20-year campaign? Tell us below."
+  }
+ ]
+}

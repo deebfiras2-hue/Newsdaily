@@ -1,0 +1,82 @@
+{
+ "out": "posts/2026-12-23/CAROUSELS/5-recap-5-things-you-missed",
+ "date": "DEC 23, 2026",
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 22-23",
+ "source": "Guardian, Al Jazeera, AP, NYT",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 22-23",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Hollywood, space and a verdict.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22 · HOLLYWOOD",
+   "body": "**Clint Eastwood**, the Oscar-winning actor and director, died at [[96]] at his California ranch, the Guardian and Al Jazeera report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22 · ARGENTINA",
+   "body": "A court convicted [[six]] members of **Diego Maradona's** medical team over his 2020 death. Sentences run [[3 to 10 years]], the Guardian reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22 · USA",
+   "body": "Ex-Oakland mayor **Sheng Thao** was found guilty of [[all six]] bribery charges, say the Guardian and the New York Times."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22-23 · SPACE",
+   "body": "**SpaceX** completed the first [[double catch]] of its Starship rocket, AP and Al Jazeera report: the first full recovery of an orbital rocket system."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 22 · USA",
+   "body": "After meeting Israel's new PM **Gadi Eisenkot**, Trump said there is [[\"no immediate plan\"]] on Iran, the Guardian and Al Jazeera report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ]
+}

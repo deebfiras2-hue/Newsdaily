@@ -1,0 +1,72 @@
+{
+ "out": "posts/2026-12-23/CAROUSELS/4-numbers-food-waste-2022",
+ "date": "DEC 23, 2026",
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UNEP, 2022",
+ "source": "UNEP Food Waste Index 2024 (2022 data)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The world wasted 1 billion tonnes of food in 2022",
+   "highlight": [
+    "1 billion tonnes"
+   ],
+   "subline": "**UNEP Food Waste Index, 2022 data.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "In 2022 the world wasted [[1.05 billion tonnes]] of food. That is **19%** of all the food available to consumers."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "PER PERSON",
+   "body": "It works out to about [[132 kg]] of wasted food for every person on Earth, in a single year."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHERE IT HAPPENS",
+   "body": "**Households** wasted 631 million tonnes, or [[60%]] of the total. Food services wasted 290 million and retail 131 million."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CONTRAST",
+   "body": "The UN says about [[783 million]] people went hungry in the same period, while a fifth of the food available to consumers was wasted."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Will you throw away any food this Christmas? Tell us below."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "out": "posts/2026-12-23/CAROUSELS/1-wow-clint-eastwood-dies-96",
+ "date": "DEC 23, 2026",
+ "category": "HOLLYWOOD",
+ "tag": "TODAY",
+ "source": "Guardian, AP, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Clint Eastwood has died at 96",
+   "highlight": [
+    "96"
+   ],
+   "subline": "**The Hollywood legend spent eight decades on screen.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "A family spokesperson said **Clint Eastwood** died at his **ranch in Carmel, California**. The announcement came on [[Tuesday evening]]. He was [[96]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RISE",
+   "body": "He broke through in the TV western **Rawhide**, then became a star as the cigar-chewing [[Man With No Name]] in Sergio Leone's westerns."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DIRECTOR",
+   "body": "He reinvented himself behind the camera. **11 Oscar nominations.** Best director and best film for [[Unforgiven]] (1992) and [[Million Dollar Baby]] (2004)."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOU MAY NOT KNOW",
+   "body": "In 1951 he **survived a plane crash** after hitching a ride on a bomber. In the late 1980s he was elected [[mayor of Carmel]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which Clint Eastwood film is your favorite? Tell us below."
+  }
+ ]
+}
