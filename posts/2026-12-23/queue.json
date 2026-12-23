@@ -68,7 +68,11 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "posted",
+   "media_id": "17963551470294221",
+   "posted_at": "2026-12-23T10:03:32Z",
+   "permalink": "https://www.instagram.com/p/DhSXncjmPLw/",
+   "note": "publish call returned transient OAuthException code 2 but media is live; not re-published"
   },
   {
    "id": "c3",
