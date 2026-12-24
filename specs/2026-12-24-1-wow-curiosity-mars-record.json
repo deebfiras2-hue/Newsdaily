@@ -1,0 +1,74 @@
+{
+ "out": "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record",
+ "date": "DEC 24, 2026",
+ "category": "SPACE",
+ "tag": "TODAY",
+ "source": "NASA, IFLScience",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "posts/2026-12-24/src/curiosity-selfie.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "headline": "NASA's Curiosity just set a Mars record",
+   "highlight": [
+    "record"
+   ],
+   "subline": "**The longest-operating mission on the Martian surface.**",
+   "credit": "NASA/JPL-Caltech"
+  },
+  {
+   "type": "inner",
+   "photo": "posts/2026-12-24/src/curiosity-selfie.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On Dec 23, Curiosity reached [[sol 5,112]] on Mars, one more than **Opportunity's 5,111**. NASA says that makes it the longest-operating surface mission there.",
+   "credit": "NASA/JPL-Caltech"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE OLD RECORD",
+   "body": "Opportunity's last signal came on [[June 10, 2018]], during a global dust storm. A sol is a Martian day: **24 hours, 39 minutes.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "STILL CLIMBING",
+   "body": "Curiosity landed in Gale Crater on [[Aug 4, 2012]]. It is still climbing **Mount Sharp**, a mountain about 5 km tall, and is still in its bottom kilometer."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A RARE SELFIE",
+   "body": "NASA marked the milestone with its [[first selfie in five years]], stitched from **57 arm-camera images** taken in December."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Over the next 18 months, Curiosity is expected to reach the **Yardang Unit**, which may hold [[a gap in the mountain's geological record]]. Would you keep a rover going this long?"
+  }
+ ]
+}

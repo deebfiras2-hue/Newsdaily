@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-24T07:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/1.jpg",
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/2.jpg",
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/3.jpg",
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/4.jpg",
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/5.jpg",
+    "posts/2026-12-24/CAROUSELS/1-wow-curiosity-mars-record/6.jpg"
+   ],
+   "caption": "A rover on Mars just broke a 14-year record 🚀\n\nCuriosity hit sol 5,112 on Dec 23, one more than Opportunity's 5,111.\nNASA says that makes it the longest-operating mission on the Martian surface.\nIt landed in Gale Crater in 2012 and is still climbing Mount Sharp.\nIt even took its first selfie in five years.\n\nWould you keep a rover going this long? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA (Dec 23, 2026), IFLScience (Dec 23, 2026)\nPhotos: NASA/JPL-Caltech (public domain)\n\n#zoomedout #news #worldnews #nasa #mars #curiosity #space #marsrover #science #opportunity",
+   "story_date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "published": "2026-12-23"
+    },
+    {
+     "outlet": "IFLScience",
+     "url": "https://www.iflscience.com/curiosity-mars-rover-beats-opportunitys-record-to-become-longest-serving-spacecraft-on-another-planet-85514",
+     "published": "2026-12-23"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-24T10:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/1.jpg",
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/2.jpg",
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/3.jpg",
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/4.jpg",
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/5.jpg",
+    "posts/2026-12-24/CAROUSELS/2-explained-un-no-secretary-general/6.jpg"
+   ],
+   "caption": "The UN couldn't pick a new boss, so it named a caretaker 🌐\n\nCatherine Pollard of Guyana takes over Jan 1 until Feb 28.\nThe Security Council couldn't agree on a permanent Secretary-General.\nAl Jazeera reports it's the first time since 1961 the UN has failed to pick one in time.\nShe would be the first woman to lead the UN.\n\nShould one country be able to block the UN's top job? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 23, 2026), UN News (Dec 23, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #un #unitednations #explained #catherinepollard #guterres #securitycouncil #diplomacy",
+   "story_date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+     "published": "2026-12-23"
+    },
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org (UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General)",
+     "published": "2026-12-23"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-24T13:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen/1.jpg",
+    "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen/2.jpg",
+    "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen/3.jpg",
+    "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen/4.jpg",
+    "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen/5.jpg"
+   ],
+   "caption": "Polio once paralysed 350,000 people a year. Now it's in 2 countries 💉\n\nThis is a DID YOU KNOW, not breaking news.\nIn 1988 it hit over 125 countries, says the WHO.\nWild polio cases are down more than 99% since.\nWild types 2 and 3 are eradicated. Only Afghanistan and Pakistan still have wild polio.\n\nWhat disease should be next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: WHO, Global Polio Eradication Initiative (GPEI)\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #polio #who #vaccines #health #progress #didyouknow",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO, Global Polio Eradication Initiative (GPEI)",
+     "url": "",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-24T16:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024/1.jpg",
+    "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024/2.jpg",
+    "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024/3.jpg",
+    "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024/4.jpg",
+    "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024/5.jpg"
+   ],
+   "caption": "2.6 billion people still have no internet 🌐\n\nITU data for 2024:\n5.5 billion people online, 68% of the world.\nEurope 93%, Americas 87%, Asia-Pacific 66%, Africa 35%.\nHigh-income countries 93%, low-income countries 27%.\n\nCould you go a week offline? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ITU Facts and Figures 2024\nPhotos: none\n\n#zoomedout #news #worldnews #internet #itu #digitaldivide #technology #africa #data #numbers",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ITU Facts and Figures 2024",
+     "url": "",
+     "published": "evergreen"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-24T19:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/6.jpg",
+    "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed/7.jpg"
+   ],
+   "caption": "5 things you missed on Dec 23-24 🗞️\n\nDec 23: Trump signed a farm bill worth nearly $1.4 trillion.\nDec 23: US and China extended their trade truce to July 10, 2027.\nDec 23: A judge paused the order for 4,400+ Somali refugees to leave the US.\nDec 23: SpaceX says it capped Starlink speeds in Ukraine. Ukraine disputes it.\nDec 24: NASA planned a spacewalk to fix a space station cooling loop.\n\nWhich story matters most to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 24, 2026), Reuters (Dec 24, 2026), Guardian (Dec 23, 2026), NASA (Dec 22, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #dailyrecap #farmbill #uschina #starlink #nasa #spacewalk #todaynews",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+     "published": "2026-12-23"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "published": "2026-12-22"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

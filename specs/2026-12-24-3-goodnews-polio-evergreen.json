@@ -1,0 +1,62 @@
+{
+ "out": "posts/2026-12-24/CAROUSELS/3-goodnews-polio-evergreen",
+ "date": "DEC 24, 2026",
+ "category": "GOOD NEWS",
+ "tag": "DID YOU KNOW",
+ "source": "WHO, GPEI",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Polio once hit 350,000 people a year",
+   "highlight": [
+    "350,000"
+   ],
+   "subline": "**Today it survives in just two countries.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "1988",
+   "body": "When the global fight began, polio paralysed more than [[350,000 people]] a year in **over 125 countries**, according to the WHO."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE VACCINE",
+   "body": "Mass vaccination drives cut wild polio cases by [[more than 99%]] since 1988, says the Global Polio Eradication Initiative."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ERADICATED",
+   "body": "Two of the three wild poliovirus types are gone: **type 2 in 2015** and [[type 3 in 2019]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "TODAY",
+   "body": "Wild polio is still found in only [[Afghanistan and Pakistan]]. The WHO African region was certified **wild-polio-free in 2020**. What disease should be next? This is a DID YOU KNOW, not breaking news."
+  }
+ ]
+}

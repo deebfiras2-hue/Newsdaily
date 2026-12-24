@@ -1,0 +1,82 @@
+{
+ "out": "posts/2026-12-24/CAROUSELS/5-recap-5-things-you-missed",
+ "date": "DEC 24, 2026",
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 23-24",
+ "source": "Al Jazeera, Guardian, Reuters, NASA",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 23-24",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Farms, trade, refugees, Starlink and space.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 23 \u00b7 USA",
+   "body": "**Trump signed** a farm bill worth nearly [[$1.4 trillion]], which Reuters calls the first since 2018. Al Jazeera says it covers farmers and food programs through 2031."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 23 \u00b7 US-CHINA",
+   "body": "The US and China [[extended their trade truce]] by six months, to **July 10, 2027**. It was due to expire on Jan 10, say Al Jazeera and the Guardian."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 23 \u00b7 USA",
+   "body": "Judge Myong Joun [[paused an order]] for more than **4,400 Somali refugees** to leave the US or face deportation. The pause runs to at least Jan 8, Al Jazeera reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 23 \u00b7 UKRAINE",
+   "body": "SpaceX said it [[capped Starlink speeds]] in Ukraine over unauthorized drone use. **Ukraine disputes** that, say Al Jazeera and the Guardian."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 \u00b7 SPACE",
+   "body": "NASA planned a spacewalk on [[Dec 24]] to fix a space station cooling loop that shut down on Dec 21. **The crew is safe**, says NASA."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these stories matters most to you? Tell us below."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "out": "posts/2026-12-24/CAROUSELS/4-numbers-internet-offline-2024",
+ "date": "DEC 24, 2026",
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "ITU, 2024",
+ "source": "ITU Facts and Figures 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "2.6 billion people are still offline",
+   "highlight": [
+    "2.6 billion"
+   ],
+   "subline": "**The global internet divide, ITU data for 2024.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ONLINE IN 2024",
+   "body": "About [[5.5 billion people]] used the internet in 2024, or **68% of the world**, according to the UN's ITU. That leaves [[2.6 billion]] offline."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "SHARE ONLINE BY REGION, 2024",
+   "rows": [
+    [
+     "Europe",
+     "93%",
+     0.93,
+     false
+    ],
+    [
+     "Americas",
+     "87%",
+     0.87,
+     false
+    ],
+    [
+     "Asia-Pacific",
+     "66%",
+     0.66,
+     false
+    ],
+    [
+     "Africa",
+     "35%",
+     0.35,
+     true
+    ]
+   ],
+   "body": ""
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE INCOME GAP",
+   "body": "In high-income countries, [[93%]] of people are online. In **low-income countries** it is just [[27%]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "The ITU says billions are still cut off from online school, work and services. Could you go a week offline? Tell us below."
+  }
+ ]
+}
