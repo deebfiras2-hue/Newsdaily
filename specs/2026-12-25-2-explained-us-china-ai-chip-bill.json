@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 24",
+ "source": "Al Jazeera, Guardian, Reuters",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why the US is locking China out of AI chips",
+   "highlight": [
+    "AI chips"
+   ],
+   "subline": "**The chip export bill, explained.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Trump said on Dec 24 he will [[sign the bill]] and not veto it. The Export Controls Modernization Act passed the Senate unanimously, then the House **331-0**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT DOES",
+   "body": "It keeps a ban on exporting Nvidia's [[Blackwell chips]] and similar processors to China for **at least 18 months**, and requires ways to track where exported chips end up."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY NOW",
+   "body": "The Guardian says it was prompted by a [[scandal]] involving **Nvidia**, and it adds rules to **combat chip smuggling**. It also pushes allies like the [[Netherlands and Japan]] to restrict chipmaking equipment sales."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "CHINA'S REACTION",
+   "body": "Beijing warned of [[\"resolute countermeasures\"]] and accused the US of **\"weaponizing\" trade**. The EU said it is ready to take \"necessary steps\" to protect its interests."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "This comes a day after the US and China [[extended their trade truce]] six months. Trump says he expects to be **\"in good shape\"** with Beijing. Will the truce hold?"
+  }
+ ],
+ "date": "DEC 25, 2026",
+ "out": "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill"
+}

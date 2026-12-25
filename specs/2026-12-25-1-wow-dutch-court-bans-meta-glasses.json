@@ -1,0 +1,72 @@
+{
+ "category": "TECH",
+ "tag": "DEC 24",
+ "source": "Guardian, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A court just banned Meta's smart glasses",
+   "highlight": [
+    "banned"
+   ],
+   "subline": "**The ruling hits a product that sold over 7 million last year.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On Dec 24, an Amsterdam court ordered [[an immediate ban]] on selling Meta's smart glasses in the Netherlands. **Dutch privacy and consumer groups** brought the case."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE REASON",
+   "body": "The court said the camera glasses could lead to [[\"large-scale and structural\"]] privacy breaches, because they can **film people without them noticing**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE BIG IDEA",
+   "body": "The court said anyone must now wonder if [[\"any normal-looking pair of glasses\"]] is a Meta pair. People \"can **no longer be themselves** without inhibition.\""
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PENALTY",
+   "body": "Meta must also stop using recordings of people in the Netherlands to [[train AI]]. Fines start Jan 18: **€100,000 a day**, up to [[€10 million]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Meta says it **fundamentally disagrees** and will appeal. Do smart glasses with hidden cameras belong in public? Tell us below."
+  }
+ ],
+ "date": "DEC 25, 2026",
+ "out": "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses"
+}

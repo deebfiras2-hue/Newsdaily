@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 24-25",
+ "source": "Al Jazeera, DW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Libya's main airport reopens after 12 years",
+   "highlight": [
+    "12 years"
+   ],
+   "subline": "**Tripoli International is back, once the country's top hub.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On Dec 24, Libya's Tripoli-based authorities [[reopened Tripoli International Airport]] to commercial flights, on the country's **Independence Day**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT CLOSED",
+   "body": "The airport was badly damaged in [[2014]] in fighting between armed groups. Planes were destroyed and **a later fire destroyed the terminal**. Tripoli relied on Mitiga airport since."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S READY",
+   "body": "**Terminal 1** is ready, Prime Minister Dbeibah said. Al Jazeera reports it has room for [[6 million passengers a year]], with 37 check-in counters."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Work is starting on **Terminal 2**, which would lift capacity to [[20 million a year]]. Domestic flights, including to Benghazi, are expected from Dec 25."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "No international flights are announced yet, and Libya still has [[two rival governments]]. Would you be glad to see a long-closed airport open again? Tell us below."
+  }
+ ],
+ "date": "DEC 25, 2026",
+ "out": "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens"
+}

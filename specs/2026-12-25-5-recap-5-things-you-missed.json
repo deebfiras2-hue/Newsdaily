@@ -1,0 +1,72 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 24-25",
+ "source": "DW, Guardian, BBC, Reuters, AP, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 24-25",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Truce, space, AI, chips and an airport.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 · UKRAINE",
+   "body": "Putin and Zelenskyy both said the [[Christmas ceasefire]] was holding. Zelenskyy said Russia still violated it, but most areas were **calm**, says the Guardian."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 · SPACE",
+   "body": "Astronauts spent hours on a [[spacewalk]] to repair a **space station cooling system**. The BBC says the crew hit \"repeated problems\" with a stuck connector."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 · AI",
+   "body": "OpenAI's **Sam Altman** said AI has reached [[a turning point]] and urged stronger federal oversight, reports AP. He wants clearer direction from Washington."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 · US-CHINA",
+   "body": "Trump said he will [[sign the bill]] restricting China's access to advanced AI chips. **Beijing** threatened retaliation, say Reuters and Al Jazeera."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 · LIBYA",
+   "body": "Libya reopened [[Tripoli International Airport]] after **12 years** of closure, say Al Jazeera and DW. Which story surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 25, 2026",
+ "out": "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed"
+}

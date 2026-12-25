@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-25T07:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/1.jpg",
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/2.jpg",
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/3.jpg",
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/4.jpg",
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/5.jpg",
+    "posts/2026-12-25/CAROUSELS/1-wow-dutch-court-bans-meta-glasses/6.jpg"
+   ],
+   "caption": "A court just banned Meta's smart glasses in the Netherlands 👓\n\nAn Amsterdam court ordered an immediate ban on Dec 24.\nIt says the camera glasses can lead to \"large-scale and structural\" privacy breaches.\nMeta must also stop using Dutch residents' recordings to train AI.\nFines start Jan 18: €100,000 a day, up to €10 million. Meta will appeal.\n\nDo smart glasses with cameras belong in public? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Guardian (Dec 24, 2026), DW (Dec 24, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #meta #smartglasses #rayban #privacy #netherlands #ai #tech #technews #amsterdam",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881",
+     "published": "2026-12-24"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-25T10:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/1.jpg",
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/2.jpg",
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/3.jpg",
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/4.jpg",
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/5.jpg",
+    "posts/2026-12-25/CAROUSELS/2-explained-us-china-ai-chip-bill/6.jpg"
+   ],
+   "caption": "Why the US is locking China out of AI chips 🔒\n\nTrump says he will sign the Export Controls Modernization Act.\nCongress passed it unanimously: Senate by consent, House 331-0.\nIt keeps the ban on Nvidia Blackwell-class chips going to China for at least 18 months.\nBeijing warns of \"resolute countermeasures\".\n\nWill the US-China trade truce survive this? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 25, 2026), Guardian (Dec 25, 2026), Reuters (Dec 25, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #nvidia #ai #china #uschina #chips #semiconductors #tradewar #explained #tech",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com (Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation)",
+     "published": "2026-12-25"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-25T13:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/1.jpg",
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/2.jpg",
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/3.jpg",
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/4.jpg",
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/5.jpg",
+    "posts/2026-12-25/CAROUSELS/3-goodnews-tripoli-airport-reopens/6.jpg"
+   ],
+   "caption": "Libya's main airport just reopened after 12 years ✈️\n\nTripoli International Airport reopened to commercial flights on Dec 24.\nIt was damaged in 2014 fighting and had been closed ever since.\nTerminal 1 is ready, with room for 6 million passengers a year.\nTerminal 2 is next, aiming for 20 million a year.\n\nWould you be glad to see a long-closed airport open again? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Al Jazeera (Dec 25, 2026), DW (Dec 25, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #libya #tripoli #airport #goodnews #aviation #travel #africa #northafrica #positivenews",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+     "published": "2026-12-25"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-25T16:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSELS/4-numbers-road-deaths-2021/1.jpg",
+    "posts/2026-12-25/CAROUSELS/4-numbers-road-deaths-2021/2.jpg",
+    "posts/2026-12-25/CAROUSELS/4-numbers-road-deaths-2021/3.jpg",
+    "posts/2026-12-25/CAROUSELS/4-numbers-road-deaths-2021/4.jpg",
+    "posts/2026-12-25/CAROUSELS/4-numbers-road-deaths-2021/5.jpg"
+   ],
+   "caption": "1.19 million people died on the world's roads in 2021 🚗\n\nThat is 15 deaths per 100,000 people, says the WHO.\nDeaths are down 5% since 2010.\nBut pedestrian deaths rose 3% to 274,000, and cyclist deaths rose nearly 20% to 71,000.\nOver 90% happen in low- and middle-income countries.\n\nHave roads where you live gotten safer? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: WHO Global status report on road safety 2023 (data year 2021)\nPhotos: none\n\n#zoomedout #news #worldnews #roadsafety #who #statistics #data #worldinnumbers #traffic #health #pedestrians #cycling",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "WHO",
+     "url": "https://www.who.int/news/item/13-12-2023-despite-notable-progress-road-safety-remains-urgent-global-issue",
+     "published": "2023-12-13"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-25T19:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-25/CAROUSELS/5-recap-5-things-you-missed/6.jpg"
+   ],
+   "caption": "5 things you missed on Dec 24-25 📰\n\nDec 24: Christmas ceasefire holding in Ukraine, say Putin and Zelenskyy.\nDec 24: space station cooling repair spacewalk hits \"repeated problems\".\nDec 24: Sam Altman urges stronger federal AI oversight.\nDec 24: Trump to sign the AI chip export bill.\nDec 24: Libya reopens Tripoli airport after 12 years.\n\nWhich story surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: DW, Guardian, BBC, Reuters, AP, Al Jazeera (Dec 24-25, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #dailyrecap #ukraine #spacewalk #openai #nvidia #libya #todaynews",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com (Christmas Eve spacewalk crew encounters 'repeated problems' during urgent repair)",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com (OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight)",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+     "published": "2026-12-25"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}
