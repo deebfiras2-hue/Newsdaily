@@ -67,7 +67,11 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "posted",
+   "media_id": "17882283546650691",
+   "posted_at": "2026-12-25T10:03:58Z",
+   "permalink": "https://www.instagram.com/p/DhXhPCcjeir/",
+   "note": "Live post has 5 of 6 slides: slide 6 (6.jpg) was left out by a publishing-script bug (final line without newline was skipped). Not deletable via Graph API; not re-posted to avoid a duplicate."
   },
   {
    "id": "c3",
