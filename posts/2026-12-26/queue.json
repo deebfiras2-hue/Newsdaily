@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "evergreen",
+   "time_utc": "2026-12-26T07:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon/1.jpg",
+    "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon/2.jpg",
+    "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon/3.jpg",
+    "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon/4.jpg",
+    "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon/5.jpg"
+   ],
+   "caption": "Cleopatra lived closer to the Moon landing than to the pyramids 🏛️\n\nThe Great Pyramid was built around 2560 BC.\nCleopatra died in 30 BC, about 2,500 years later.\nThe Moon landing was in 1969, about 2,000 years after her.\nAncient Egypt lasted that long.\n\nWhich timeline fact blows your mind? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Egyptology and NASA records (evergreen fact, dates approximate)\nPhotos: none\n\n#zoomedout #news #worldnews #cleopatra #egypt #pyramids #history #didyouknow #moonlanding #facts #ancienthistory #mindblown",
+   "story_date": "evergreen",
+   "sources": [],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-26T10:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/1.jpg",
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/2.jpg",
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/3.jpg",
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/4.jpg",
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/5.jpg",
+    "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers/6.jpg"
+   ],
+   "caption": "Why New York is hitting pause on giant data centers ⚡\n\nGov. Kathy Hochul signed a new data center law on Dec 24.\nIt extends a pause on new hyperscale data centers, the huge buildings behind AI.\nThey use enormous amounts of electricity.\nThe law also ends certain tax breaks. It takes effect from Jan 1, 2027, reports say.\n\nShould AI data centers face limits? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Guardian (Dec 25, 2026), ABC7 NY (Dec 24, 2026), Spectrum News (Dec 24, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #newyork #datacenters #ai #energy #hochul #tech #technews #electricity #climate #usnews",
+   "story_date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "ABC7 NY",
+     "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
+     "published": "2026-12-24"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-26T13:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/1.jpg",
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/2.jpg",
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/3.jpg",
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/4.jpg",
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/5.jpg",
+    "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing/6.jpg"
+   ],
+   "caption": "The ozone layer is on track to fully heal 🌍\n\nIn 1987, the world signed the Montreal Protocol to ban ozone-killing chemicals.\nA UN-backed assessment (2022) says about 99% of them are phased out.\nRecovery is expected around 2040 for most of the world, 2045 over the Arctic and 2066 over Antarctica.\n\nWhat problem should the world tackle next? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN / WMO Scientific Assessment of Ozone Depletion 2022, UNEP (evergreen)\nPhotos: none\n\n#zoomedout #news #worldnews #ozone #goodnews #positivenews #climate #environment #montrealprotocol #science #un #hope",
+   "story_date": "evergreen",
+   "sources": [],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-26T16:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/1.jpg",
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/2.jpg",
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/3.jpg",
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/4.jpg",
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/5.jpg",
+    "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent/6.jpg"
+   ],
+   "caption": "Two countries hold over a third of all humans 🌏\n\nIndia: about 1.45 billion people.\nChina: about 1.42 billion.\nWorld total: about 8.16 billion.\nThat is roughly 35% of everyone alive, per UN estimates for 2024.\n\nWhich country's number surprises you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN World Population Prospects 2024 (mid-2024 estimates, rounded)\nPhotos: none\n\n#zoomedout #news #worldnews #population #india #china #worldpopulation #un #data #numbers #geography #facts",
+   "story_date": "evergreen",
+   "sources": [],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-26T19:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/1.jpg",
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/2.jpg",
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/3.jpg",
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/4.jpg",
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/5.jpg",
+    "posts/2026-12-26/CAROUSELS/5-recap-week-in-5/6.jpg"
+   ],
+   "caption": "The week in 5: miners, Kyiv, AI and Cuba 📰\n\nDec 24: 26 miners rescued from a flooded Bolivian mine. One died.\nDec 25: Pope Leo and King Charles warn about AI.\nDec 25-26: Ukraine's Christmas ceasefire ends.\nDec 25-26: Trump doesn't rule out action on Cuba.\nDec 26: El Niño floods kill at least 17 in Ecuador.\n\nWhich story matters most to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Guardian, Reuters, Al Jazeera, DW, CGTN (dates as labelled)\nPhotos: none\n\n#zoomedout #news #worldnews #weekin5 #bolivia #ukraine #cuba #ecuador #elnino #ai #worldupdate #dailynews",
+   "story_date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+     "published": "2026-12-24"
+    },
+    {
+     "outlet": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+     "published": "2026-12-26"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716",
+     "published": "2026-12-25"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+     "published": "2026-12-26"
+    },
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630",
+     "published": "2026-12-26"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

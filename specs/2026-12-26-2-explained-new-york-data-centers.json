@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 24-25",
+ "source": "Guardian, ABC7 NY, Spectrum News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why New York is hitting pause on giant data centers",
+   "highlight": [
+    "pause"
+   ],
+   "subline": "**Gov. Hochul signed a new law on Dec 24.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "New York Governor Kathy Hochul signed a [[data center law]] on Dec 24. It extends a pause on **new hyperscale data centers**, the huge buildings that power AI."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "These sites use [[enormous amounts of electricity]]. New York wants to study the effect on **power bills, the grid and the climate** first."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT THE LAW DOES",
+   "body": "It also ends certain [[tax breaks]] for data centers, ABC7 reports. Larger sites must meet **renewable energy targets** later."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW IT STARTED",
+   "body": "In [[July 2026]], Hochul first launched the pause by executive order. New York called it the **first statewide** moratorium of its kind."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Rules take effect from [[Jan 1, 2027]], reports say. Exact size limits differ between reports, so check official text. Should AI data centers face limits? Tell us below."
+  }
+ ],
+ "date": "DEC 26, 2026",
+ "out": "posts/2026-12-26/CAROUSELS/2-explained-new-york-data-centers"
+}

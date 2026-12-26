@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "WORTH KNOWING",
+ "source": "UN / WMO Ozone Assessment 2022, UNEP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The ozone layer is on track to fully heal",
+   "highlight": [
+    "fully heal"
+   ],
+   "subline": "**A global treaty is working, say UN scientists.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PROBLEM",
+   "body": "In the 1980s, scientists found a [[hole in the ozone layer]] above Antarctica. Chemicals in sprays and fridges were **destroying our sunscreen from space**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FIX",
+   "body": "In [[1987]], countries signed the **Montreal Protocol** to ban those chemicals. It is the first UN treaty ratified by [[every country]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RESULT",
+   "body": "A UN-backed assessment (2022) says about [[99%]] of banned ozone-depleting substances have been **phased out**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TIMELINE",
+   "body": "The ozone layer is expected to recover to 1980 levels around [[2040]] for most of the world, [[2045]] over the Arctic and [[2066]] over Antarctica."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "It proves that [[global cooperation works]] when the science is clear. What problem should the world tackle next? Tell us below."
+  }
+ ],
+ "date": "DEC 26, 2026",
+ "out": "posts/2026-12-26/CAROUSELS/3-goodnews-ozone-layer-healing"
+}

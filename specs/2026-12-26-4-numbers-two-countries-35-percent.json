@@ -1,0 +1,104 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN, 2024",
+ "source": "UN World Population Prospects 2024 (mid-2024 estimates, rounded)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Two countries hold over a third of all humans",
+   "highlight": [
+    "third"
+   ],
+   "subline": "**India and China, UN estimates for 2024.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TOP TWO",
+   "body": "India has about [[1.45 billion]] people and China about [[1.42 billion]]. Together that is **roughly 2.87 billion**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE WORLD",
+   "body": "The UN estimated the world population at about [[8.16 billion]] in 2024. So India and China make up around [[35%]] of everyone alive."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "TOP 5 BY POPULATION, 2024",
+   "rows": [
+    [
+     "India",
+     "1.45 bn",
+     1.0,
+     true
+    ],
+    [
+     "China",
+     "1.42 bn",
+     0.98,
+     true
+    ],
+    [
+     "United States",
+     "345 m",
+     0.24,
+     false
+    ],
+    [
+     "Indonesia",
+     "283 m",
+     0.195,
+     false
+    ],
+    [
+     "Pakistan",
+     "251 m",
+     0.173,
+     false
+    ]
+   ],
+   "body": ""
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE GAP",
+   "body": "The United States is third with about [[345 million]]. That is **less than a quarter** of India's population."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SHIFT",
+   "body": "India passed China as the most populous country in [[2023]], per the UN. Which country's number surprises you most? Tell us below."
+  }
+ ],
+ "date": "DEC 26, 2026",
+ "out": "posts/2026-12-26/CAROUSELS/4-numbers-two-countries-35-percent"
+}

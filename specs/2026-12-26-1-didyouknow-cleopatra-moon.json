@@ -1,0 +1,62 @@
+{
+ "category": "DID YOU KNOW",
+ "tag": "EVERGREEN",
+ "source": "Egyptology and NASA records",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Cleopatra lived closer to the Moon landing than to the pyramids",
+   "highlight": [
+    "Moon landing"
+   ],
+   "subline": "**The Great Pyramid was already ancient in her day.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PYRAMID",
+   "body": "The Great Pyramid of Giza was built around [[2560 BC]] for pharaoh **Khufu**. It was the tallest human-made structure on Earth for about 3,800 years."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "CLEOPATRA",
+   "body": "Cleopatra VII died in [[30 BC]]. By then, the Great Pyramid had stood for roughly **2,500 years**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE MOON",
+   "body": "The first Moon landing was in [[1969]], about **2,000 years** after Cleopatra died. The pyramid gap is the bigger one."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TAKEAWAY",
+   "body": "Ancient Egypt lasted so long that Cleopatra's era was [[closer to us]] than to the pyramid builders. Which timeline fact blows your mind? Tell us below."
+  }
+ ],
+ "date": "DEC 26, 2026",
+ "out": "posts/2026-12-26/CAROUSELS/1-didyouknow-cleopatra-moon"
+}

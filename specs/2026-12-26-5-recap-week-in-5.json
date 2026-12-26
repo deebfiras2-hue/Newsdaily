@@ -1,0 +1,72 @@
+{
+ "category": "THE WEEK IN 5",
+ "tag": "DEC 24-26",
+ "source": "Guardian, Reuters, Al Jazeera, DW, CGTN",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The week in 5: miners, Kyiv, AI and Cuba",
+   "highlight": [
+    "week in 5"
+   ],
+   "subline": "**Five stories, each with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 24 \u00b7 BOLIVIA",
+   "body": "[[26 miners]] were rescued from a flooded gold mine after nearly **two days underground**, Reuters and the Guardian report. One miner died."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 25 \u00b7 AI WARNINGS",
+   "body": "**Pope Leo XIV** and **King Charles** both used Christmas messages to warn about [[AI]], the Guardian and DW report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 25-26 \u00b7 UKRAINE",
+   "body": "Russia and Ukraine's [[Christmas ceasefire]] ended. Kyiv's mayor says a **missile attack** hit the city, reports Al Jazeera."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 25-26 \u00b7 CUBA",
+   "body": "Trump [[did not rule out]] military action against Cuba, says DW. Al Jazeera reports a **US warship** was spotted off the coast."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 26 \u00b7 ECUADOR",
+   "body": "Floods and landslides linked to [[El Ni\u00f1o]] killed at least **17 people**, Al Jazeera and DW report. Which story matters most to you? Tell us below."
+  }
+ ],
+ "date": "DEC 26, 2026",
+ "out": "posts/2026-12-26/CAROUSELS/5-recap-week-in-5"
+}
