@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 26",
+ "source": "AP, PBS, NBC, WHO",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Why Congo's Ebola outbreak is so dangerous",
+   "highlight": [
+    "so dangerous"
+   ],
+   "subline": "**Deaths passed 7,000 on Dec 26.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Congo's Health Ministry says [[7,021 people]] have died out of **13,946 confirmed cases**, AP reports. The outbreak was declared on [[May 15]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT'S DIFFERENT",
+   "body": "It is caused by the [[Bundibugyo]] species of Ebola. The WHO says there is **no approved vaccine or treatment** for it."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT'S HARD TO STOP",
+   "body": "Violence in eastern Congo hinders the response. More than [[130 attacks]] on **health facilities** were reported since May."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW BAD IS IT",
+   "body": "It is Congo's [[fastest-growing]] Ebola outbreak. It is the **second deadliest ever**, after West Africa's 2014-16 outbreak with [[11,000+ deaths]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "**Vaccine trials** have started in Congo, but results are not yet known. Is the world paying enough attention? Tell us below."
+  }
+ ],
+ "date": "DEC 27, 2026",
+ "out": "posts/2026-12-27/CAROUSELS/2-explained-congo-ebola-outbreak"
+}

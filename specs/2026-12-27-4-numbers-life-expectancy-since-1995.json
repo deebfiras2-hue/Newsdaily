@@ -1,0 +1,94 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UN, 2024",
+ "source": "UN World Population Prospects 2024",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "We now live 8 years longer than in 1995",
+   "highlight": [
+    "8 years"
+   ],
+   "subline": "**Global life expectancy, UN data for 2024.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "Global life expectancy at birth reached [[73.3 years]] in 2024, the UN says. That is up **8.4 years since 1995**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WORLD LIFE EXPECTANCY AT BIRTH (YEARS)",
+   "body": "",
+   "rows": [
+    [
+     "1995 (approx.)",
+     "64.9",
+     0.838,
+     false
+    ],
+    [
+     "2019",
+     "72.6",
+     0.938,
+     false
+    ],
+    [
+     "2021",
+     "70.9",
+     0.916,
+     false
+    ],
+    [
+     "2024",
+     "73.3",
+     0.947,
+     true
+    ],
+    [
+     "2054 (UN proj.)",
+     "77.4",
+     1.0,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DIP",
+   "body": "COVID-19 pulled it down. In 2020-21 it fell to [[70.9 years]], from **72.6 in 2019**. Since 2022 nearly all countries are back at **pre-pandemic levels**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FUTURE",
+   "body": "The UN projects about [[77.4 years]] by 2054. These are world averages and projections. Does this surprise you? Tell us below."
+  }
+ ],
+ "date": "DEC 27, 2026",
+ "out": "posts/2026-12-27/CAROUSELS/4-numbers-life-expectancy-since-1995"
+}

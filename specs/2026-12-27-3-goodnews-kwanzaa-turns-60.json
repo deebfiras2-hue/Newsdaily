@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 26",
+ "source": "AP, Axios, Fox LiveNOW",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Kwanzaa just turned 60 years old",
+   "highlight": [
+    "60"
+   ],
+   "subline": "**The seven-day holiday runs until Jan 1.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE START",
+   "body": "Kwanzaa began on [[Dec 26]] and runs through **Jan 1, 2027**. It was created in the 1960s by **Maulana Karenga**, reports say."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "SEVEN DAYS",
+   "body": "Each day honors one principle. They include [[unity]], **self-determination**, [[creativity]] and **faith**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW MANY CELEBRATE",
+   "body": "A Pew survey released this month finds [[3%]] of U.S. adults and **19% of Black adults** celebrate it, Axios reports."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THIS WEEK",
+   "body": "Detroit's Wright Museum hosts [[five days]] of free family events from **Dec 26-30**. Which family tradition do you love most? Tell us below."
+  }
+ ],
+ "date": "DEC 27, 2026",
+ "out": "posts/2026-12-27/CAROUSELS/3-goodnews-kwanzaa-turns-60"
+}

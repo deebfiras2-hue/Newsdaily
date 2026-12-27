@@ -1,0 +1,72 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 26-27",
+ "source": "Guardian, Al Jazeera, DW, Euronews, AP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 26-27",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 26 \u00b7 NIGERIA",
+   "body": "At least [[20 women]] died in a **stampede** at a Christmas food distribution in Bauchi, AP and CBS report. It was the second such Christmas crush."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 25-26 \u00b7 PAKISTAN",
+   "body": "Pakistan [[closed Al Jazeera's]] Islamabad bureau and banned the network. The government cites **expired permits**; Al Jazeera calls it an attack on press freedom."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 26 \u00b7 ECUADOR",
+   "body": "Floods and landslides linked to **El Ni\u00f1o** killed at least [[17 people]] in Ecuador, Euronews and Arab News report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 26 \u00b7 NORTH KOREA",
+   "body": "State media says [[Kim Jong Un]] opened a **ski resort** near the Chinese border with his daughter, as part of a push for tourism."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 27 \u00b7 AUSTRALIA",
+   "body": "The season's [[first cyclone]] is heading for Queensland. Victoria and South Australia face **catastrophic fire danger**. Which story stood out? Tell us below."
+  }
+ ],
+ "date": "DEC 27, 2026",
+ "out": "posts/2026-12-27/CAROUSELS/5-recap-5-things-you-missed"
+}
