@@ -97,7 +97,10 @@
     }
    ],
    "verified": true,
-   "status": "ready"
+   "status": "posted",
+   "media_id": "",
+   "posted_at": "2026-12-28T13:03:45Z",
+   "permalink": ""
   },
   {
    "id": "c4",
