@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "2026 REVIEW",
+ "source": "Merck, Moderna, CBS News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A cancer vaccine made for one person",
+   "highlight": [
+    "one person"
+   ],
+   "subline": "**A 2026 Phase 3 result, not yet approved.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TRIAL",
+   "body": "In a Phase 3 trial of [[1,137 patients]] with skin cancer (melanoma) removed by surgery, Merck and Moderna tested a vaccine made **individually for each patient**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RESULT",
+   "body": "Added to Keytruda, it cut the risk of the cancer returning or death by [[49%]] in a prespecified analysis, the companies report. That is **the first Phase 3 win** of its kind."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW IT WORKS",
+   "body": "Each dose is made from the patient's own tumor, one person at a time. CBS News featured it in its Dec 27 look at **2026's good news**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "It is **not yet approved** by the FDA, and results are company-reported. It is also being tested on lung, bladder and kidney cancers. Would you want a vaccine made just for you? Tell us below."
+  }
+ ],
+ "date": "DEC 28, 2026",
+ "out": "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine"
+}

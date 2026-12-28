@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-28T07:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency/1.jpg",
+    "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency/2.jpg",
+    "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency/3.jpg",
+    "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency/4.jpg",
+    "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency/5.jpg"
+   ],
+   "caption": "Serbia's student movement just won the presidency 🗳️\n\nStudent-backed Radomir Saicic won Serbia's early presidential election on Dec 27.\nThe electoral commission's preliminary count gives him about 84.7%, with 98.5% of polling stations counted.\nThe ruling Serbian Progressive Party did not field a candidate.\nFinal official results are still pending.\n\nWhat do you make of Serbia's result? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: AP (Dec 27, 2026), Euronews (Dec 28, 2026), NBC News (Dec 27, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #serbia #balkans #election #students #europe #politics #belgrade #democracy",
+   "story_date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
+     "published": "2026-12-27"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+     "published": "2026-12-28"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572",
+     "published": "2026-12-27"
+    },
+    {
+     "outlet": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-27/student-movement-says-its-candidate-radomir-saicic-won-serbias-presidential-election",
+     "published": "2026-12-27"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "monday-map",
+   "time_utc": "2026-12-28T10:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries/1.jpg",
+    "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries/2.jpg",
+    "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries/3.jpg",
+    "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries/4.jpg",
+    "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries/5.jpg"
+   ],
+   "caption": "The 10 most visited countries on Earth 🗺️\n\nFrance is No. 1 with 100 million international arrivals.\nSpain (85.2M) and the US (66.5M) complete the podium.\nItaly, Turkiye, Mexico, the UK, Germany, Greece and Austria round out the top 10.\nAll figures: UN Tourism, 2023.\n\nWhich country would you add to your list? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UN Tourism World Tourism Barometer (May 2024), 2023 data\nPhotos: none\n\n#zoomedout #news #worldnews #mondaymap #travel #tourism #france #spain #europe #unwto #geography",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "UN Tourism",
+     "url": "https://www.unwto.org/unwto-tourism-dashboard",
+     "published": "2024-05-01"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-28T13:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine/1.jpg",
+    "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine/2.jpg",
+    "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine/3.jpg",
+    "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine/4.jpg",
+    "posts/2026-12-28/CAROUSELS/3-goodnews-personalized-cancer-vaccine/5.jpg"
+   ],
+   "caption": "A cancer vaccine made for just one person 💉\n\nIn a Phase 3 trial of 1,137 patients with surgically removed melanoma, Merck and Moderna tested a vaccine made individually for each patient.\nAdded to Keytruda, it cut the risk of recurrence or death by 49% in a prespecified analysis, the companies report.\nIt is not yet approved and the results are company-reported.\n\nWould you want a treatment made just for you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: Merck/Moderna (Aug 19, 2026), CBS News (Dec 27, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #goodnews #cancer #health #science #mrna #moderna #medicine #positivenews",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "Merck/Moderna (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20260819675697/en/",
+     "published": "2026-08-19"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
+     "published": "2026-12-27"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-28T16:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000/1.jpg",
+    "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000/2.jpg",
+    "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000/3.jpg",
+    "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000/4.jpg",
+    "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000/5.jpg"
+   ],
+   "caption": "The world now has over 3,300 billionaires 💰\n\nUBS counts 3,302 billionaires in 2026, up 13% in a year.\nThat passes 3,000 for the first time.\nTheir combined wealth is close to $20 trillion.\nWomen billionaires rose from 374 to 447.\n\nIs this a good sign or a bad one? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: UBS Billionaire Ambitions 2026 via Yahoo Finance (Dec 3, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #billionaires #wealth #economy #ubs #money #inequality #data #finance",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (UBS report)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/number-billionaires-tops-3-000-200852562.html",
+     "published": "2026-12-03"
+    },
+    {
+     "outlet": "Hearst TV",
+     "url": "https://www.wisn.com/article/global-billionaire-population-passes-3000/74722835",
+     "published": "2026-12-27"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-28T19:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed/6.jpg"
+   ],
+   "caption": "5 things you missed on Dec 27-28 🌍\n\nDec 27: astronauts replaced a failed coolant pump on the ISS.\nDec 26-28: 21 died in a crowd crush at a concert in Cameroon.\nDec 27: Ukraine says it struck Russia using only its own missiles.\nDec 27-28: atmospheric river storms head for California.\nDec 28: Japan executed two death-row inmates.\n\nWhich story stood out to you? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: NASA, Space.com (Dec 27), BBC (Dec 28), Reuters/US News (Dec 27), Weather.com (Dec 27), RTE (Dec 28)\nPhotos: none\n\n#zoomedout #news #worldnews #iss #nasa #cameroon #ukraine #california #japan #recap #dailynews",
+   "story_date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+     "published": "2026-12-27"
+    },
+    {
+     "outlet": "BBC via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/organisers-detained-21-die-tiakola-011356837.html",
+     "published": "2026-12-28"
+    },
+    {
+     "outlet": "US News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-27/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says",
+     "published": "2026-12-27"
+    },
+    {
+     "outlet": "Weather.com",
+     "url": "https://weather.com/2026/12/27/forecast/regional/video/atmospheric-river-california-flash-flooding-san-francisco-sierra-mountain-snow",
+     "published": "2026-12-27"
+    },
+    {
+     "outlet": "RTE",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604150-japan-death-sentences/",
+     "published": "2026-12-28"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

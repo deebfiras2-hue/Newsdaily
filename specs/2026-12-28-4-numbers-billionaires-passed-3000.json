@@ -1,0 +1,76 @@
+{
+ "category": "THE WORLD IN NUMBERS",
+ "tag": "UBS, 2026",
+ "source": "UBS Billionaire Ambitions 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "There are now over 3,300 billionaires",
+   "highlight": [
+    "3,300"
+   ],
+   "subline": "**UBS Billionaire Ambitions report, 2026.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "The world's billionaire count passed 3,000 for the first time. UBS counts [[3,302]] in 2026, up **13% in a year**, the biggest jump in five years."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "BILLIONAIRES WORLDWIDE",
+   "body": "",
+   "rows": [
+    [
+     "2017",
+     "2,158",
+     0.654,
+     false
+    ],
+    [
+     "2026",
+     "3,302",
+     1.0,
+     true
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE MONEY",
+   "body": "Their combined wealth is close to [[$20 trillion]]. The US holds about **44% of that wealth** and a third of all billionaires."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO IS RISING",
+   "body": "More than [[300]] people became billionaires this year. Women billionaires rose from **374 to 447**. Asia-Pacific is home to over 1,200. Is this a good sign or a bad one? Tell us below."
+  }
+ ],
+ "date": "DEC 28, 2026",
+ "out": "posts/2026-12-28/CAROUSELS/4-numbers-billionaires-passed-3000"
+}

@@ -1,0 +1,126 @@
+{
+ "category": "MONDAY MAP",
+ "tag": "UN TOURISM, 2023",
+ "source": "UN Tourism World Tourism Barometer (May 2024)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The 10 most visited countries on Earth",
+   "highlight": [
+    "10 most visited"
+   ],
+   "subline": "**International arrivals, UN Tourism, 2023.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "TOP 5 - MILLION ARRIVALS (2023)",
+   "body": "",
+   "rows": [
+    [
+     "1  France",
+     "100.0",
+     1.0,
+     true
+    ],
+    [
+     "2  Spain",
+     "85.2",
+     0.852,
+     false
+    ],
+    [
+     "3  United States",
+     "66.5",
+     0.665,
+     false
+    ],
+    [
+     "4  Italy",
+     "57.2",
+     0.572,
+     false
+    ],
+    [
+     "5  Turkiye",
+     "55.2",
+     0.552,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NO. 6-10 - MILLION ARRIVALS (2023)",
+   "body": "",
+   "rows": [
+    [
+     "6  Mexico",
+     "42.2",
+     0.422,
+     false
+    ],
+    [
+     "7  United Kingdom",
+     "37.2",
+     0.372,
+     false
+    ],
+    [
+     "8  Germany",
+     "34.8",
+     0.348,
+     false
+    ],
+    [
+     "9  Greece",
+     "32.7",
+     0.327,
+     false
+    ],
+    [
+     "10  Austria",
+     "30.9",
+     0.309,
+     false
+    ]
+   ]
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE BIG PICTURE",
+   "body": "France alone drew [[100 million]] visitors in 2023. That is **3x more** than No. 10 Austria. At least seven of the top ten are in [[Europe]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "All figures are UN Tourism's 2023 ranking of international arrivals. Newer national data is out for some countries, but we keep **one year** for a fair comparison. Which country is missing from your list? Tell us below."
+  }
+ ],
+ "date": "DEC 28, 2026",
+ "out": "posts/2026-12-28/CAROUSELS/2-monday-map-most-visited-countries"
+}

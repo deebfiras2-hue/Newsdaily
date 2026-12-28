@@ -1,0 +1,72 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 27-28",
+ "source": "NASA, Space.com, BBC, Reuters, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 27-28",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 27 \u00b7 SPACE",
+   "body": "NASA astronauts Anil Menon and Joshua Kutryk [[swapped a failed coolant pump]] on the space station in a **6-hour spacewalk**. A third spacewalk is planned for Dec 29."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 26-28 \u00b7 CAMEROON",
+   "body": "[[21 people]] died in a crowd crush outside rapper Tiakola's concert in Yaounde. Organisers were **detained**, and the rest of his Africa tour is cancelled."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 27 \u00b7 UKRAINE",
+   "body": "Ukraine says it hit a Russian missile-parts plant using [[only Ukrainian-made missiles]] for the first time, **Zelenskiy said**, per Reuters."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 27-28 \u00b7 CALIFORNIA",
+   "body": "A series of **atmospheric river storms** is heading for California. Forecasters warn of flooding and [[feet of Sierra snow]]. Totals may change."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 28 \u00b7 JAPAN",
+   "body": "Japan executed [[two death-row inmates]], including the 2016 care-home attacker Satoshi Uematsu. Which story stood out? Tell us below."
+  }
+ ],
+ "date": "DEC 28, 2026",
+ "out": "posts/2026-12-28/CAROUSELS/5-recap-5-things-you-missed"
+}

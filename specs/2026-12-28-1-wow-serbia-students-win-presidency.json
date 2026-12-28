@@ -1,0 +1,62 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 27",
+ "source": "AP, Euronews, NBC News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Serbia's students just won the presidency",
+   "highlight": [
+    "won"
+   ],
+   "subline": "**Radomir Saicic, Dec 27 election.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RESULT",
+   "body": "Student-backed [[Radomir Saicic]] won Serbia's early presidential vote on Dec 27. Preliminary results from the electoral commission give him about [[84.7%]] with **98.5% of polling stations counted**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RUNNER-UP",
+   "body": "The student movement's own count has him at **86.6%**, and Socialist Party leader Ivica Dacic at [[9%]]. Official final results are still pending."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT'S HUGE",
+   "body": "The ruling Serbian Progressive Party **did not field a candidate**. The Student List had already won October's parliamentary election, AP and Euronews report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "Turnout was [[lower than in 2022]]. It is not yet clear how the students' plenums will shape policy. Does a student-led government give you hope? Tell us below."
+  }
+ ],
+ "date": "DEC 28, 2026",
+ "out": "posts/2026-12-28/CAROUSELS/1-wow-serbia-students-win-presidency"
+}
