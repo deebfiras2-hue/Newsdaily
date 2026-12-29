@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 28",
+ "source": "DW, Japan Times, FIS",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Women just made Four Hills history",
+   "highlight": [
+    "history"
+   ],
+   "subline": "**First women's event, Dec 28.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FIRST",
+   "body": "The 75th Four Hills Tournament is the [[first to feature women]] competing alongside the men, DW reports. The opening event was in **Oberstdorf, Germany**, on Dec 28."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE WINNER",
+   "body": "Norway's [[Eirin Maria Kvandal]] won with **294.8 points**, 3.6 ahead of Slovenia's Nika Prevc. Japan's Nozomi Maruyama took third with 288.6."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE ROAD AHEAD",
+   "body": "Three more events follow: **Garmisch-Partenkirchen** (Dec 31), **Innsbruck** (Jan 2) and **Bischofshofen** (Jan 5), per FIS. Women had only the two German legs until now."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "DW notes the women's prize money is [[a fraction of the men's]]. Should it be equal? Tell us below."
+  }
+ ],
+ "date": "DEC 29, 2026",
+ "out": "posts/2026-12-29/CAROUSELS/3-goodnews-women-four-hills"
+}

@@ -1,0 +1,62 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 29",
+ "source": "Al Jazeera, CNN, AP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "What is a bomb cyclone?",
+   "highlight": [
+    "bomb"
+   ],
+   "subline": "**The storm hitting the US East Coast.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE STORM",
+   "body": "A powerful nor'easter hammered the US East Coast on [[Dec 28-29]]. Al Jazeera reports **at least 3 dead**: falling trees killed two people in Virginia and one in New York."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY 'BOMB'?",
+   "body": "Meteorologists use the term when a storm's pressure drops about [[24 millibars in 24 hours]]. That rapid strengthening is called **bombogenesis**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "AND 'NOR'EASTER'?",
+   "body": "It is named for the **winds blowing from the northeast** off the Atlantic. Such coastal storms pull in cold air and ocean moisture, bringing [[heavy snow, wind and power cuts]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Reports say drivers were stranded in heavy snow. Check **local forecasts** and warnings, and avoid travel where officials ask. Have you ever lived through a bomb cyclone?"
+  }
+ ],
+ "date": "DEC 29, 2026",
+ "out": "posts/2026-12-29/CAROUSELS/2-explained-bomb-cyclone"
+}

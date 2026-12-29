@@ -1,0 +1,72 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 28-29",
+ "source": "Al Jazeera, Guardian, DW, CNN",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 28-29",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 28 · CUBA",
+   "body": "Trump said the US struck a [[Cuban naval shipyard]] near Havana. Cuba's president called it unjustified, and several governments condemned it. Trump says **\"all options\" remain on the table**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 28-29 · US STORM",
+   "body": "A bomb cyclone nor'easter hit the US East Coast. At least [[3 people died]] when trees fell in Virginia and New York, and drivers were **stranded in heavy snow**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 28 · GERMANY",
+   "body": "A building collapsed in Leverkusen. At least [[2 people died]] and several are missing. Fire officials believe **16 people** were inside."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 28 · BANGLADESH",
+   "body": "Ousted PM [[Sheikh Hasina]] was turned back at the India border. Dhaka says she **faces arrest** if she enters. She faces a death sentence at home."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 · AUSTRALIA",
+   "body": "Temperatures passed [[40C]] in Victoria and South Australia. Forecasters warned of **catastrophic fire danger** before a cool change. Which story surprised you most?"
+  }
+ ],
+ "date": "DEC 29, 2026",
+ "out": "posts/2026-12-29/CAROUSELS/5-recap-5-things-you-missed"
+}
