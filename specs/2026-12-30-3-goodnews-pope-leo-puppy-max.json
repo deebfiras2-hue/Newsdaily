@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 29",
+ "source": "Reuters, BBC, CBS News, Vatican News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Pope Leo just got a puppy named Max",
+   "highlight": [
+    "puppy"
+   ],
+   "subline": "**The Vatican confirmed it.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "MEET MAX",
+   "body": "The Vatican confirmed a [[6-month-old Chow Chow]] named **Max** has joined Pope Leo XIV's household, Reuters and BBC report."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A GIFT",
+   "body": "Max was **gifted** to the Pope and his household, CNN and People report. Headlines are already calling him [[\"Chowlelujah\"]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE FEEL-GOOD",
+   "body": "After a heavy news week, a puppy at the Vatican made headlines at **CBS, BBC, Reuters and NBC** on Dec 29. Sometimes the big picture is [[small and fluffy]]."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "If you could name a papal pet, what would you call it? Tell us below."
+  }
+ ],
+ "date": "DEC 30, 2026",
+ "out": "posts/2026-12-30/CAROUSELS/3-goodnews-pope-leo-puppy-max"
+}

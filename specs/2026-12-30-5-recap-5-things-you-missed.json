@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 29",
+ "source": "AP, CNBC, NBC News, Euronews, BBC, Reuters",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed on Dec 29",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 CUBA AT THE UN",
+   "body": "US and Cuban diplomats [[sparred at the United Nations]] over the US airstrikes on Cuba, AP reports. CNBC says the UN **condemned the strikes**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 MEASLES",
+   "body": "US measles cases are [[nearing 10,000]], AP and NBC report. CDC data show the **highest count in 35 years**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 MONGOLIA",
+   "body": "Mongolia enthroned an [[11-year-old]] as its top Buddhist leader, **drawing China's criticism**. (AP, BBC)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 ROMANIA",
+   "body": "Hundreds danced in [[real bearskins]] for Romania's centuries-old **Dancing Bears** New Year ritual. (AP, Euronews)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 VATICAN",
+   "body": "The Vatican confirmed [[Max]], a 6-month-old Chow Chow, joined **Pope Leo XIV's household**. (Reuters, BBC)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which of these surprised you most? Tell us below."
+  }
+ ],
+ "date": "DEC 30, 2026",
+ "out": "posts/2026-12-30/CAROUSELS/5-recap-5-things-you-missed"
+}

@@ -1,0 +1,62 @@
+{
+ "category": "IN NUMBERS",
+ "tag": "USGS",
+ "source": "USGS Water Science School",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Only about 3% of Earth's water is fresh",
+   "highlight": [
+    "3%"
+   ],
+   "subline": "**Source: USGS.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "About [[96.5%]] of all water on Earth is in the **oceans**. Only about **2.5-3%** is fresh water. (USGS)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "LOCKED AWAY",
+   "body": "Of that fresh water, roughly [[69%]] is frozen in **ice caps and glaciers**. (USGS)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S LEFT",
+   "body": "Most of the rest is **groundwater**. Rivers and lakes hold [[a tiny fraction]] of 1% of all the water on Earth. (USGS)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "The water you use every day is a very small slice of the planet's total. Do you think about how much you use? Tell us below."
+  }
+ ],
+ "date": "DEC 30, 2026",
+ "out": "posts/2026-12-30/CAROUSELS/4-numbers-earth-water"
+}
