@@ -1,0 +1,72 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "DEC 30",
+ "source": "Guardian, AP, Reuters, PBS, Phys.org",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed since Dec 29",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 ROSE PARADE",
+   "body": "The Rose Parade was [[postponed]] over a storm, the **first weather move** in its history. (Guardian, AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 GREECE",
+   "body": "Greece's under-15 social media ban takes effect [[Jan 1]], the **EU's first** nationwide ban. (AP, Al Jazeera)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 ROUTE 66",
+   "body": "Route 66 became a [[National Historic Trail]], covering about **2,400 miles**. (Guardian, AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 US FED",
+   "body": "Fed minutes show almost all officials saw [[further rate increases]] as likely appropriate. (Reuters, Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 29 \u00b7 SCIENCE",
+   "body": "Researchers logged [[2,000+ species]] living in US and Canadian homes, about **60% insects**. (PBS, Phys.org)"
+  }
+ ],
+ "date": "DEC 31, 2026",
+ "out": "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed"
+}

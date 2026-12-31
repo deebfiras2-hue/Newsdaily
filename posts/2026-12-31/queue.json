@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "slot": "wow",
+   "time_utc": "2026-12-31T07:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed/1.jpg",
+    "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed/2.jpg",
+    "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed/3.jpg",
+    "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed/4.jpg",
+    "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed/5.jpg"
+   ],
+   "caption": "The Rose Parade has never been postponed for weather. Until now 🌹\n\nOrganizers called off the New Year's Day parade in Pasadena.\nA powerful storm is heading for Southern California.\nAP says it is the first weather move in the parade's history.\nThe goal is now Saturday, Jan 2, but it is not confirmed.\n\nWould you still go? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (Dec 30, 2026), AP via PBS (Dec 30, 2026), CBS News, ABC News\nPhotos: none\n\n#zoomedout #news #worldnews #roseparade #pasadena #california #newyear #weather #storm #rosebowl #usa",
+   "story_date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "CBS News Los Angeles",
+     "url": "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+     "published": "2026-12-30"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c2",
+   "type": "carousel",
+   "slot": "explained",
+   "time_utc": "2026-12-31T10:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban/1.jpg",
+    "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban/2.jpg",
+    "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban/3.jpg",
+    "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban/4.jpg",
+    "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban/5.jpg"
+   ],
+   "caption": "How do you ban social media for a whole age group? Greece is about to find out 🇬🇷\n\nFrom Jan 1, kids under 15 can't hold accounts.\nPlatforms must verify ages, under a law passed in October.\nIt is the EU's first nationwide ban, AP reports.\nA first progress update is due Jan 15.\n\nShould more countries do this? 👇\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: AP via PBS NewsHour (Dec 30, 2026), Al Jazeera (Dec 30, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #greece #socialmedia #eu #kids #tech #parenting #internet #europe",
+   "story_date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+     "published": "2026-12-30"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c3",
+   "type": "carousel",
+   "slot": "good-news",
+   "time_utc": "2026-12-31T13:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail/1.jpg",
+    "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail/2.jpg",
+    "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail/3.jpg",
+    "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail/4.jpg",
+    "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail/5.jpg"
+   ],
+   "caption": "America's Main Street just got federal protection 🛣️\n\nRoute 66 is now a National Historic Trail.\nThe law covers roughly 2,400 miles across eight states.\nIt lands in the road's 100th year.\nBackers say it will help towns and families along the way.\n\nWhat is your dream road trip? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (Dec 30, 2026), AP via ABC News (Dec 30, 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #route66 #roadtrip #usa #history #goodnews #travel #nationalpark #americana",
+   "story_date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "AP via ABC News",
+     "url": "https://abcnews.com/US/wireStory/fabled-route-66-inspired-songs-road-trips-now-139269021",
+     "published": "2026-12-30"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c4",
+   "type": "carousel",
+   "slot": "numbers",
+   "time_utc": "2026-12-31T16:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/1.jpg",
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/2.jpg",
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/3.jpg",
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/4.jpg",
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/5.jpg",
+    "posts/2026-12-31/CAROUSELS/4-numbers-internet-offline/6.jpg"
+   ],
+   "caption": "6 billion people are online. 2.2 billion are not 🌐\n\nITU estimates about three-quarters of the world used the internet in 2025.\n94% in high-income countries. 23% in low-income countries.\n85% in cities. 58% in rural areas.\n\nWhat would you miss first if you were offline for a week? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: ITU, Measuring Digital Development: Facts and Figures 2025 (Nov 2025)\nPhotos: none\n\n#zoomedout #news #worldnews #internet #data #itu #digitaldivide #technology #connectivity #inequality #numbers",
+   "story_date": "evergreen",
+   "sources": [
+    {
+     "outlet": "ITU Facts and Figures 2025",
+     "url": "https://www.itu.int/hub/publication/d-ind-ict_mdd-2025-3/",
+     "published": "2025-11-17"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "c5",
+   "type": "carousel",
+   "slot": "recap",
+   "time_utc": "2026-12-31T19:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/1.jpg",
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/2.jpg",
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/3.jpg",
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/4.jpg",
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/5.jpg",
+    "posts/2026-12-31/CAROUSELS/5-recap-5-things-you-missed/6.jpg"
+   ],
+   "caption": "5 things you missed since Dec 29 🗞️\n\nThe Rose Parade was postponed over a storm (Dec 30).\nGreece's under-15 social media ban starts Jan 1 (Dec 30).\nRoute 66 became a National Historic Trail (Dec 30).\nFed minutes: almost all officials saw more rate hikes as likely (Dec 30).\n2,000+ species found living in US and Canadian homes (Dec 29).\n\nWhich one surprised you most? 👇\nSend this to someone who needs to see it.\nFollow @zoomed.out.365 for the big picture, every day 🌍\nSource: The Guardian (Dec 30, 2026), AP via PBS (Dec 30, 2026), Al Jazeera (Dec 30, 2026), Reuters via Business Standard (Dec 30, 2026), PBS NewsHour (Dec 29, 2026), Phys.org (Dec 2026)\nPhotos: none\n\n#zoomedout #news #worldnews #roseparade #greece #route66 #fed #science #recap #dailynews #usa",
+   "story_date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/science/beetles-spiders-and-flies-oh-my-scientists-find-2000-critter-species-sharing-our-homes",
+     "published": "2026-12-29"
+    }
+   ],
+   "verified": true,
+   "status": "ready"
+  }
+ ]
+}

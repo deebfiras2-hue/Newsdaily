@@ -1,0 +1,62 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 30",
+ "source": "The Guardian, AP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Route 66 just became a National Historic Trail",
+   "highlight": [
+    "National Historic Trail"
+   ],
+   "subline": "**On its 100th year.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 THE NEWS",
+   "body": "Route 66 won [[federal designation]] as a **National Historic Trail** as the road turns 100 this year. (Guardian, AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE SCALE",
+   "body": "The law creates a lasting federal framework for roughly [[2,400 miles]] across **eight states**, not just scattered pieces. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Backers say it will help towns, families and **Native American communities** along the way, and unite the [[National Park Service]] and preservation groups."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ONE OF A KIND",
+   "body": "Most historic trails follow foot, horse or wagon routes. Route 66 is a [[modern paved highway]], **unique** among them. What is your road-trip dream?"
+  }
+ ],
+ "date": "DEC 31, 2026",
+ "out": "posts/2026-12-31/CAROUSELS/3-goodnews-route-66-historic-trail"
+}

@@ -1,0 +1,62 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "DEC 30",
+ "source": "The Guardian, AP, CBS News, ABC News",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "The Rose Parade was postponed by weather for the first time",
+   "highlight": [
+    "first time"
+   ],
+   "subline": "**A storm forces a historic delay.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 30 \u00b7 PASADENA",
+   "body": "Organizers called off the **New Year's Day** Rose Parade as a [[powerful storm]] heads for Southern California. (Guardian, CBS)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A FIRST",
+   "body": "AP says it is the [[first time]] in the parade's history it has been moved to another day because of **weather**."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE RISK",
+   "body": "Forecasters warn of **5 to 9 inches** of rain and wind gusts up to [[45 mph]] around Pasadena. (AP, Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Organizers aim for [[Saturday, Jan 2]] but have **not confirmed** it. The Rose Bowl game is still set for Friday. (Guardian, ABC)"
+  }
+ ],
+ "date": "DEC 31, 2026",
+ "out": "posts/2026-12-31/CAROUSELS/1-wow-rose-parade-postponed"
+}

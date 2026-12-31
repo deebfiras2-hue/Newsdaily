@@ -1,0 +1,62 @@
+{
+ "category": "EXPLAINED",
+ "tag": "DEC 30",
+ "source": "AP, Al Jazeera",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Greece bans social media for under-15s from Jan 1",
+   "highlight": [
+    "under-15s"
+   ],
+   "subline": "**Here is how it works.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT CHANGES",
+   "body": "As of [[Jan 1]], children under 15 in Greece can no longer **hold social media accounts**. (AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO CHECKS",
+   "body": "[[Platforms]] must verify that account holders are at least 15 or turning 15 this year. Parliament voted the law in **October**. (AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A FIRST FOR THE EU",
+   "body": "Greece becomes the [[EU's first]] country with a **nationwide** ban. Australia began its under-16 ban in **Dec 2025**. (AP, Al Jazeera)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "Not instant: the ministry plans a first progress update on [[Jan 15]], then updates **every two weeks**. (Al Jazeera)"
+  }
+ ],
+ "date": "DEC 31, 2026",
+ "out": "posts/2026-12-31/CAROUSELS/2-explained-greece-social-media-ban"
+}
