@@ -1,0 +1,72 @@
+{
+ "category": "IN NUMBERS",
+ "tag": "WHO 2025",
+ "source": "WHO; GOV.UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Tobacco kills more than 7 million people every year",
+   "highlight": [
+    "7 million"
+   ],
+   "subline": "**Source: WHO.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NUMBER",
+   "body": "Tobacco kills [[more than 7 million]] people each year worldwide. (WHO fact sheet)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NOT JUST SMOKERS",
+   "body": "Second-hand smoke kills more than [[1.6 million]] people prematurely every year. (WHO)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO USES IT",
+   "body": "About [[1.2 billion]] people use tobacco. Roughly **80%** of them live in low- and middle-income countries. (WHO, 2025 report)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "CLOSE TO HOME",
+   "body": "In the UK, smoking kills about [[75,000]] people a year. That is why a **generational ban** began on Jan 1, 2027. (GOV.UK)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Fewer than **1 in 10** UK adults smoke today (GOV.UK). Could a generation grow up without cigarettes?"
+  }
+ ],
+ "date": "JAN 1, 2027",
+ "out": "posts/2027-01-01/CAROUSELS/4-numbers-tobacco"
+}

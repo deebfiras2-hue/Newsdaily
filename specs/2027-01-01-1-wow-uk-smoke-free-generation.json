@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "JAN 1",
+ "source": "The Guardian, GOV.UK, AFP",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "A UK law now bans cigarettes for anyone born after 2008",
+   "highlight": [
+    "bans cigarettes"
+   ],
+   "subline": "**The ban never expires.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1 \u00b7 UK",
+   "body": "Since **Friday**, shops across the UK cannot sell [[cigarettes or tobacco]] to anyone born on or after **Jan 1, 2009**. (Guardian, GOV.UK)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NEVER EXPIRES",
+   "body": "The cut-off date is fixed. So the ban [[never lapses]] as that generation ages: no one born after 2008 can ever be **legally sold** tobacco. (GOV.UK)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "A WORLD RARE",
+   "body": "The UK is the [[second country]] in the world with a generational ban, after the **Maldives**. (AFP, Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHO GETS FINED",
+   "body": "Smoking itself is **not** penalised. Sellers face a [[\u00a3200 fine]] on the spot, or prosecution. Vapes are not covered. (AFP, GOV.UK)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Smoking kills about **75,000** people a year in the UK. Should every country copy this law?"
+  }
+ ],
+ "date": "JAN 1, 2027",
+ "out": "posts/2027-01-01/CAROUSELS/1-wow-uk-smoke-free-generation"
+}

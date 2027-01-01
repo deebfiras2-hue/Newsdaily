@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 31",
+ "source": "The Guardian, Audubon Florida",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Flamingos are back in Florida after a very long absence",
+   "highlight": [
+    "back in Florida"
+   ],
+   "subline": "**And scientists hope for chicks.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 31 \u00b7 FLORIDA",
+   "body": "Wildlife groups are [[increasingly hopeful]] that a stable flamingo population will soon be **breeding** in the state. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "HOW BAD IT WAS",
+   "body": "By the early 1900s flamingos were hunted [[almost to extinction]] in Florida, mostly for their **pink feathers** used in women's hats. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE COMEBACK",
+   "body": "Audubon Florida's Feb 2024 census counted [[101 wild flamingos]]. Many were thought to be carried in by **Hurricane Idalia** in 2023."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE HOPE",
+   "body": "Conservationists say restored **Everglades** wetlands could give the birds a home. Proof of [[successful breeding]] would be the next milestone. (Guardian, Audubon)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "No breeding has been confirmed yet. Have you ever seen flamingos in the wild?"
+  }
+ ],
+ "date": "JAN 1, 2027",
+ "out": "posts/2027-01-01/CAROUSELS/3-goodnews-florida-flamingos"
+}

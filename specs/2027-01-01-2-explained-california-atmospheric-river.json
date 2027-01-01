@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "JAN 1",
+ "source": "The Guardian, CBS LA, ABC7, NOAA",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "What is the atmospheric river drenching California?",
+   "highlight": [
+    "atmospheric river"
+   ],
+   "subline": "**Explained in 60 seconds.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Southern California rang in the new year under a [[potentially catastrophic]] storm. Forecasters warn of **life-threatening** flooding from Los Angeles to San Diego. (Guardian, Dec 31)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT IT IS",
+   "body": "An atmospheric river is a **narrow band of moisture** in the sky. NOAA says an average one carries about as much water vapor as the [[Mississippi River]] at its mouth."
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY IT MATTERS",
+   "body": "Heavy rain and snow already caused **flash floods** and a [[tornado]] on Thursday, with evacuation orders issued. The worst was forecast for Thursday night. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOU MAY HAVE SEEN",
+   "body": "The same storm forced the [[Rose Parade]] to be postponed, a **first** for weather in its history. (AP, Dec 30)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Atmospheric rivers bring **30-50%** of annual West Coast rain and snow (NOAA), for better and worse. Have you ever lived through one?"
+  }
+ ],
+ "date": "JAN 1, 2027",
+ "out": "posts/2027-01-01/CAROUSELS/2-explained-california-atmospheric-river"
+}

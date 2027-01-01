@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "JAN 1",
+ "source": "Guardian, BBC, Al Jazeera, NYT, PBS",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed since Dec 30",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1 \u00b7 UK",
+   "body": "A UK law now bars tobacco sales to anyone [[born after 2008]]. (Guardian, GOV.UK)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 31 \u00b7 CALIFORNIA",
+   "body": "A [[potentially catastrophic]] storm hit Southern California, with evacuation orders and flood warnings. (Guardian, CBS LA)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 31 \u00b7 TARIFFS",
+   "body": "The US raised tariffs on Canadian cars from 25% to [[35%]]. (Al Jazeera, Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 31 \u00b7 KASHMIR",
+   "body": "An avalanche buried a village in Indian-administered Kashmir. At least [[60 feared dead]]. (BBC, Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "DEC 31 \u00b7 NEW YEAR",
+   "body": "Cities around the world [[welcomed 2027]] with fireworks and celebrations. (PBS, Al Jazeera)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Which story will still matter a month from now? Tell us below."
+  }
+ ],
+ "date": "JAN 1, 2027",
+ "out": "posts/2027-01-01/CAROUSELS/5-recap-5-things-you-missed"
+}
