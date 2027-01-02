@@ -38,3 +38,4 @@
 - Today: [posts/2026-12-30](posts/2026-12-30/captions.md)
 - Today: [posts/2026-12-31](posts/2026-12-31/captions.md)
 - Today: [posts/2027-01-01](posts/2027-01-01/captions.md)
+- Today: [posts/2027-01-02](posts/2027-01-02/captions.md)

@@ -1,0 +1,82 @@
+{
+ "category": "5 THINGS YOU MISSED",
+ "tag": "JAN 2",
+ "source": "Reuters, Al Jazeera, NPR, Guardian, NYT",
+ "date": "JAN 2, 2027",
+ "out": "posts/2027-01-02/CAROUSELS/5-recap-5-things-you-missed",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 things you missed since Jan 1",
+   "highlight": [
+    "5 things"
+   ],
+   "subline": "**Each story with its date.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 2 · IRAN",
+   "body": "The US and Israel launched [[new strikes on Iran]]. Iran fired missiles at Israel. Oil jumped. (Reuters, Al Jazeera)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1-2 · FRANCE",
+   "body": "Storm Éric left [[550,000]] homes without power in France and snarled New Year travel. (Al Jazeera, DW)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1 · CALIFORNIA",
+   "body": "A powerful storm forced the [[Rose Bowl]] to be postponed to Saturday, Jan 2. (NPR, ESPN)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1 · FLORIDA",
+   "body": "A JetBlue plane [[slid partially off the runway]] at Fort Lauderdale after a nose-gear failure. Passengers used slides. (Guardian, NYT)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JAN 1 · NEW YORK",
+   "body": "A protester [[splattered red paint]] on Van Gogh's The Starry Night at MoMA, police say. (NYT, ABC7)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "That's the news you may have missed. Which one matters most to you?"
+  }
+ ]
+}

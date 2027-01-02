@@ -1,0 +1,72 @@
+{
+ "category": "IN NUMBERS",
+ "tag": "UN 2024",
+ "source": "UN World Population Prospects 2024",
+ "date": "JAN 2, 2027",
+ "out": "posts/2027-01-02/CAROUSELS/4-numbers-five-countries-half-humanity",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "5 countries hold almost half of humanity",
+   "highlight": [
+    "almost half"
+   ],
+   "subline": "**Source: UN, 2024 estimates.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE TOP TWO",
+   "body": "India: [[1.45 billion]] people. China: [[1.42 billion]]. India overtook China as the most populous country in 2023. (UN, 2024)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "NEXT THREE",
+   "body": "United States: **345 million**. Indonesia: **283 million**. Pakistan: **251 million**. (UN, 2024)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ADD IT UP",
+   "body": "Together: about [[3.75 billion]] people, out of [[8.16 billion]] worldwide. That's roughly **46%**. (UN, 2024)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "JUST BEHIND",
+   "body": "Nigeria has about **233 million** people and Brazil about **212 million**. Rounded estimates. (UN, 2024)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Five countries, almost half of all people. Which number surprised you most?"
+  }
+ ]
+}

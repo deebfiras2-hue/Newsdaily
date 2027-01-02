@@ -1,0 +1,72 @@
+{
+ "category": "GOOD NEWS",
+ "tag": "DEC 31",
+ "source": "AP, Guardian",
+ "date": "JAN 2, 2027",
+ "out": "posts/2027-01-02/CAROUSELS/3-goodnews-congo-humanitarian-truce",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Congo's warring sides agree to a month-long truce",
+   "highlight": [
+    "month-long truce"
+   ],
+   "subline": "**To let Ebola aid reach the east.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE DEAL",
+   "body": "DR Congo's government and the FRN rebel alliance agreed a one-month [[\"humanitarian pause\"]] in the east. It began late Thursday, Dec 31. (Guardian, AP)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHY NOW",
+   "body": "An Ebola outbreak since May has caused [[14,324]] confirmed cases and more than **7,000 deaths**. Fighting has made aid delivery hard. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PROMISE",
+   "body": "Both sides pledge to let aid and people move freely and to [[cease hostilities on all active fronts]] in North and South Kivu. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CATCH",
+   "body": "The US, Qatar, Switzerland and Togo helped broker it. It is **only a month**, and some Ebola-hit areas may fall outside it. (Guardian, allAfrica)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "More than **5 million** people have been displaced by this conflict. Can a one-month pause become lasting peace?"
+  }
+ ]
+}

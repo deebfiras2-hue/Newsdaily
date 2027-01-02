@@ -1,0 +1,72 @@
+{
+ "category": "EXPLAINED",
+ "tag": "JAN 2",
+ "source": "Reuters, Guardian, Al Jazeera, DW",
+ "date": "JAN 2, 2027",
+ "out": "posts/2027-01-02/CAROUSELS/2-explained-us-israel-strikes-iran",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "US and Israel strike Iran again: what we know",
+   "highlight": [
+    "strike Iran again"
+   ],
+   "subline": "**Only what is confirmed so far.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "Early Saturday, Jan 2, the US and Israel launched [[new airstrikes on Iran]]. Explosions were reported in Tehran and Mashhad, and Trump said strikes had resumed. (Reuters, Guardian, DW)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "IRAN'S RESPONSE",
+   "body": "Iran [[fired missiles at Israel]], with blasts reported in Tel Aviv and Jerusalem. Gulf states are bracing for attacks. Reports on Iran's leadership being targeted are **unconfirmed**. (Al Jazeera)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT YOU MAY FEEL",
+   "body": "Oil [[jumped]] in offshore trading and bitcoin slid as the news broke. The ECB has cited the war's energy shock for raising rates three times in 2026. (MarketWatch, DW)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT'S NEXT",
+   "body": "The UK pulled embassy staff from Tehran before the strikes. US Democrats vow to use [[\"every tool\"]] to rein in the war. (CNBC, CNN)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "The situation is **moving fast**, and details may change. Has this conflict changed your daily life yet?"
+  }
+ ]
+}

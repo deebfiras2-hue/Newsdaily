@@ -1,0 +1,72 @@
+{
+ "category": "WAIT, WHAT?!",
+ "tag": "JAN 1",
+ "source": "Guardian, CNN, AP",
+ "date": "JAN 2, 2027",
+ "out": "posts/2027-01-02/CAROUSELS/1-wow-dassey-sentence-commuted",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "'Making a Murderer' Dassey gets a release date",
+   "highlight": [
+    "release date"
+   ],
+   "subline": "**Wisconsin's governor cut his life sentence.**"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "WHAT HAPPENED",
+   "body": "On Friday, Wisconsin Gov. Tony Evers commuted the life sentence of Brendan Dassey, featured in Netflix's 2015 series Making a Murderer. (Guardian, CNN)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE NEW DATE",
+   "body": "Dassey, 37, will now enter extended supervision in [[2036]]. Before, he couldn't even become eligible until [[2048]]. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE CASE",
+   "body": "He was **16** when he confessed to joining his uncle in the 2005 rape and murder of Teresa Halbach. His lawyers say he is [[intellectually impaired]] and was manipulated by police. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "THE PUSHBACK",
+   "body": "Halbach's family opposed early release. The original prosecutor called the move [[\"a slap in the face to all crime victims\"]]. (Guardian)"
+  },
+  {
+   "type": "inner",
+   "photo": null,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "YOUR TURN",
+   "body": "Evers leaves office Monday. A commutation **shortens** a sentence; it is not a pardon. Was this the right call?"
+  }
+ ]
+}
